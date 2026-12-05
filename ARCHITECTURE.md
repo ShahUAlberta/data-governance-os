@@ -1,0 +1,86 @@
+# DGOS Architecture
+
+This document records the design decisions behind DGOS so the structure stays coherent as it grows.
+
+## 1. Design principles
+
+1. **Traceable by construction.** Every artefact has a stable ID. Relationships are declared in the catalogue, not implied in prose. An auditor should be able to start anywhere (a regulation, a policy clause, a metric, an incident) and walk the chain in both directions.
+2. **Lifecycle first, framework second.** Practitioners think in stages (set up, write rules, roll out, run, measure, fix, improve), not in regulation chapters. Frameworks are mapped *onto* the lifecycle through the crosswalk.
+3. **Proportionate.** OSFI expects practices proportional to size, complexity and risk profile. Every standard defines a *baseline* tier (any institution) and an *enhanced* tier (D-SIBs and complex institutions).
+4. **Minimum viable governance, then mature.** Each stage has a "first 90 days" path so a new office can show value quickly, plus a maturity path to world-class.
+5. **Machine-readable core, human-readable surface.** YAML is the source of truth; Markdown docs explain; generated outputs (crosswalk, coverage) are never hand-edited.
+6. **Jurisdiction packs.** The core is regulator-neutral where possible. Canadian federal (OSFI, PIPEDA), Alberta, and future packs (e.g., Ontario FSRA, US) add requirements without changing the core structure.
+7. **Continuously current.** Each framework entry carries `status`, `effective` and `last_reviewed`. Regulatory change is itself a governed process (Stage 07).
+
+## 2. Artefact hierarchy
+
+| Level | Prefix | Approved by | Review cycle | Says |
+|---|---|---|---|---|
+| Policy | `POL-nn` | Board committee or executive risk committee | 2–3 years, or on material change | *Why* and *what*: principles, accountabilities, mandatory outcomes |
+| Standard | `STD-xxx-nn` | CDO / Head of Data Governance, endorsed by the Data Owner Council | Annual | *Minimum measurable requirements* |
+| Procedure | `PRC-xxx-nn` | Process owner | Annual or on change | *How*: step by step, with roles |
+| Guideline | `GDL-xxx-nn` | Data Governance Office | As needed | Recommended practice (not mandatory) |
+| Control | `CTL-xxx-nnn` | Control owner, validated by second line | Tested per frequency | The specific check that makes a requirement true |
+| Metric | `MET-xxx-nn` | Data Governance Office | Reported per cadence | KPI (performance) or KRI (risk) with thresholds |
+| Incident type | `INC-xxx-nn` | Data Governance Office and Operational Risk | Annual | A category of failure, with severity criteria |
+| Playbook | `PB-xxx-nn` | Incident owner | Annual and after each use | How to contain, resolve, report and learn |
+| Requirement | `REQ-<FW>-<ref>-nn` | n/a (external) | On framework change | A paraphrased obligation from a framework |
+
+### Domain codes (`xxx`)
+
+| Code | Domain | Primary DAMA-DMBOK knowledge area |
+|---|---|---|
+| GOV | Governance and operating model | Data Governance |
+| OWN | Ownership and stewardship | Data Governance |
+| DQ | Data quality | Data Quality |
+| MDL | Metadata, lineage and critical data elements | Metadata Management |
+| CLS | Classification and handling | Data Security |
+| PRV | Privacy and personal information | Data Security (+ Governance) |
+| RET | Records and retention | Document & Content Management |
+| SHR | Data sharing and third parties | Data Integration & Interoperability |
+| ARC | Architecture and design | Data Architecture; Data Modeling & Design |
+| RMD | Reference and master data | Reference & Master Data |
+| RPT | Risk data aggregation and reporting | Data Warehousing & BI |
+| AIM | Data for models and AI | (cross-cutting) |
+| OPS | Storage, operations and resilience | Data Storage & Operations |
+
+## 3. Catalogue data model
+
+```
+frameworks.yaml   1 ──< requirements.yaml
+requirements.yaml >──< controls.yaml        (controls.satisfies[])
+controls.yaml     >──  policies.yaml        (controls.policy, controls.standard)
+controls.yaml     >──< metrics.yaml         (controls.metrics[])
+controls.yaml     >──< incidents.yaml       (controls.incident_types[])
+incidents.yaml    1 ── playbook (docs/06-respond/playbooks/PB-*.md)
+```
+
+### Validation rules (enforced by `tools/dgos.py validate`)
+
+| Rule | Severity |
+|---|---|
+| Every ID is unique and matches its prefix pattern | error |
+| Every reference points to an existing ID | error |
+| Every requirement of an *applicable* framework is satisfied by ≥1 control | error |
+| Every control has ≥1 metric and a test procedure | error |
+| Every incident type has a playbook file | error |
+| Every control has a named owner role and frequency | error |
+| A requirement covered only by controls in `draft` status | warning |
+| A framework whose `last_reviewed` is older than 180 days | warning |
+
+## 4. Operating model reference (three lines)
+
+| Line | Role in data governance |
+|---|---|
+| 1st line: business and technology | Data owners (accountable), data stewards (operate), data custodians (technical) |
+| 2nd line: oversight | Data Governance Office (framework owner), Operational Risk (data risk oversight per E-21), Privacy Office, Information Security |
+| 3rd line: internal audit | Independent assurance over the framework and its operation |
+
+Where the Data Governance Office sits is a deliberate design choice (CDO in 1st line vs. 2nd-line oversight). [docs/01-establish/operating-model.md](docs/01-establish/operating-model.md) sets out the options and trade-offs.
+
+## 5. Conventions
+
+- Requirement summaries are paraphrased in our own words with a section reference. Never paste source text from copyrighted frameworks (DAMA-DMBOK, ISO).
+- Dates use ISO 8601. Canadian English spelling.
+- `status` values: `draft` → `review` → `approved` → `retired`.
+- Generated files carry a "do not edit" header.

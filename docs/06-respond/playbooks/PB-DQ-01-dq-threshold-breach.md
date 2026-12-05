@@ -1,0 +1,28 @@
+# PB-DQ-01 Critical data quality threshold breach
+
+**Incident type:** INC-DQ-01 · **Default severity:** S3 (S2 if customer, financial, regulatory or model impact) · **Controls:** CTL-DQ-001, CTL-DQ-002
+
+## 1. Detect and triage (hour 0–4)
+- Alert fires on a red breach. Steward confirms it is real (not a rule or load fault).
+- Identify downstream consumers using lineage: reports, models, customer processes.
+- Rate severity with the [matrix](../severity-matrix.md). If S2 or above, notify the data owner and Operational Risk.
+
+## 2. Contain (same day for S2)
+- Stop or flag downstream use: hold the report run, put a data-quality caveat on dashboards, pause the automated decision if customers could be harmed.
+- Record the containment decision and who made it.
+
+## 3. Diagnose
+- Root cause categories: source system defect · interface or ETL failure · manual entry · reference data change · upstream third party · rule defect.
+- Quantify affected records, period and value.
+
+## 4. Resolve
+- Correct data at source where possible; document any downstream correction.
+- Re-run DQ rules to verify; owner signs off.
+- If customers were affected, engage the customer remediation process.
+
+## 5. Close and learn
+- Close with root cause, fix, verification evidence.
+- Ask: should the threshold, the rule, or a preventive control change? Log the action in the improvement backlog.
+
+## Closure criteria
+Rule back to green for 3 consecutive runs; root cause recorded; preventive action logged or justified as not needed.

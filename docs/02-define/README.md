@@ -1,0 +1,30 @@
+# 02 · Define
+
+**Question:** What are the rules?
+
+## Policy architecture
+
+```
+POL-01 Enterprise Data Governance Policy   (umbrella, board-level)
+ ├── POL-02 Data Risk Management            ├── POL-07 Metadata, Lineage and CDEs
+ ├── POL-03 Data Quality                    ├── POL-08 Data Sharing and Third-Party Data
+ ├── POL-04 Classification and Handling     ├── POL-09 Data for Models and AI
+ ├── POL-05 Privacy and Personal Information└── POL-10 Reference and Master Data
+ └── POL-06 Records and Retention
+        each ──► Standards (STD-) ──► Procedures (PRC-) ──► Controls (CTL-)
+```
+
+Keep policies short (principles, accountabilities, mandatory outcomes) and put the measurable detail in standards, so standards can change annually without board re-approval.
+
+| ID | Title | Status |
+|---|---|---|
+| [POL-01](policies/POL-01-enterprise-data-governance.md) | Enterprise Data Governance Policy | draft |
+| [POL-03](policies/POL-03-data-quality.md) | Data Quality Policy | draft |
+| [STD-OWN-01](standards/STD-OWN-01-ownership-stewardship.md) | Data Ownership and Stewardship Standard | draft |
+| [STD-DQ-01](standards/STD-DQ-01-data-quality-cde.md) | Data Quality Standard for CDEs | draft |
+
+The full list with status is in [catalogue/policies.yaml](../../catalogue/policies.yaml).
+
+## Policy lifecycle
+
+Draft (DGO) → Consult (owners, Privacy, InfoSec, ORM, Legal) → Endorse (Data Owner Council) → Approve (committee per hierarchy) → Publish and attest → Monitor → Review on cycle or on trigger (regulatory change, incident, audit finding).

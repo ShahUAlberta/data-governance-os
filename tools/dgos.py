@@ -1,0 +1,225 @@
+#!/usr/bin/env python3
+"""DGOS catalogue tool.
+
+Usage:
+  python tools/dgos.py validate     # check integrity and coverage; exit 1 on errors
+  python tools/dgos.py crosswalk    # regenerate docs/generated/crosswalk.md and .csv
+  python tools/dgos.py coverage     # print coverage summary by framework
+"""
+from __future__ import annotations
+
+import csv
+import datetime as dt
+import re
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+CAT = ROOT / "catalogue"
+GEN = ROOT / "docs" / "generated"
+PLAYBOOKS = ROOT / "docs" / "06-respond" / "playbooks"
+
+PATTERNS = {
+    "framework": r"^[A-Z0-9-]+$",
+    "requirement": r"^REQ-[A-Z0-9]+-[A-Za-z0-9.\-]+-\d{2}$",
+    "control": r"^CTL-[A-Z]{2,3}-\d{3}$",
+    "metric": r"^MET-[A-Z]{2,3}-\d{2}$",
+    "incident": r"^INC-[A-Z]{2,3}-\d{2}$",
+    "policy": r"^POL-\d{2}$",
+    "standard": r"^STD-[A-Z]{2,3}-\d{2}$",
+}
+STALE_DAYS = 180
+
+
+def load(name: str):
+    with open(CAT / f"{name}.yaml", encoding="utf-8") as f:
+        return yaml.safe_load(f)
+
+
+def catalogue():
+    pol = load("policies")
+    return {
+        "frameworks": load("frameworks")["frameworks"],
+        "requirements": load("requirements")["requirements"],
+        "controls": load("controls")["controls"],
+        "metrics": load("metrics")["metrics"],
+        "incidents": load("incidents")["incidents"],
+        "policies": pol["policies"],
+        "standards": pol.get("standards", []),
+    }
+
+
+def validate(c) -> int:
+    errors, warnings = [], []
+
+    def check_ids(items, kind):
+        seen = set()
+        for it in items:
+            i = it.get("id", "<missing>")
+            if i in seen:
+                errors.append(f"Duplicate {kind} id {i}")
+            seen.add(i)
+            if not re.match(PATTERNS[kind], i):
+                errors.append(f"{kind} id {i} does not match pattern {PATTERNS[kind]}")
+        return seen
+
+    fw = {f["id"]: f for f in c["frameworks"]}
+    check_ids(c["frameworks"], "framework")
+    req_ids = check_ids(c["requirements"], "requirement")
+    ctl_ids = check_ids(c["controls"], "control")
+    met_ids = check_ids(c["metrics"], "metric")
+    inc_ids = check_ids(c["incidents"], "incident")
+    pol_ids = check_ids(c["policies"], "policy")
+    std_ids = check_ids(c["standards"], "standard")
+
+    for r in c["requirements"]:
+        if r["framework"] not in fw:
+            errors.append(f"{r['id']}: unknown framework {r['framework']}")
+
+    covered = defaultdict(list)
+    for ct in c["controls"]:
+        cid = ct["id"]
+        for field in ("owner_role", "frequency", "test"):
+            if not ct.get(field):
+                errors.append(f"{cid}: missing {field}")
+        if not ct.get("metrics"):
+            errors.append(f"{cid}: no metric")
+        for m in ct.get("metrics", []):
+            if m not in met_ids:
+                errors.append(f"{cid}: unknown metric {m}")
+        for i in ct.get("incident_types", []):
+            if i not in inc_ids:
+                errors.append(f"{cid}: unknown incident type {i}")
+        if ct.get("policy") and ct["policy"] not in pol_ids:
+            errors.append(f"{cid}: unknown policy {ct['policy']}")
+        if ct.get("standard") and ct["standard"] not in std_ids:
+            errors.append(f"{cid}: unknown standard {ct['standard']}")
+        for r in ct.get("satisfies", []):
+            if r not in req_ids:
+                errors.append(f"{cid}: unknown requirement {r}")
+            covered[r].append(ct)
+
+    for r in c["requirements"]:
+        f = fw.get(r["framework"], {})
+        if not covered.get(r["id"]):
+            msg = f"{r['id']}: not satisfied by any control"
+            (errors if f.get("applicable") else warnings).append(msg)
+        elif all(ct.get("status") == "draft" for ct in covered[r["id"]]):
+            warnings.append(f"{r['id']}: covered only by draft controls")
+
+    for inc in c["incidents"]:
+        pb = inc.get("playbook")
+        if not pb or not list(PLAYBOOKS.glob(f"{pb}*.md")):
+            errors.append(f"{inc['id']}: playbook {pb} not found in {PLAYBOOKS.relative_to(ROOT)}")
+
+    for p in c["policies"] + c["standards"]:
+        if p.get("path") and not (ROOT / p["path"]).exists():
+            errors.append(f"{p['id']}: document {p['path']} not found")
+
+    today = dt.date.today()
+    for f in c["frameworks"]:
+        lr = f.get("last_reviewed")
+        if isinstance(lr, str):
+            lr = dt.date.fromisoformat(lr)
+        if lr and (today - lr).days > STALE_DAYS:
+            warnings.append(f"{f['id']}: last reviewed {lr}, older than {STALE_DAYS} days")
+
+    for w in warnings:
+        print(f"WARN  {w}")
+    for e in errors:
+        print(f"ERROR {e}")
+    print(
+        f"\n{len(c['requirements'])} requirements, {len(c['controls'])} controls, "
+        f"{len(c['metrics'])} metrics, {len(c['incidents'])} incident types: "
+        f"{len(errors)} errors, {len(warnings)} warnings"
+    )
+    return 1 if errors else 0
+
+
+def crosswalk(c) -> None:
+    GEN.mkdir(parents=True, exist_ok=True)
+    fw = {f["id"]: f for f in c["frameworks"]}
+    by_req = defaultdict(list)
+    for ct in c["controls"]:
+        for r in ct.get("satisfies", []):
+            by_req[r].append(ct)
+
+    rows = []
+    for r in sorted(c["requirements"], key=lambda x: (x["framework"], x["id"])):
+        ctls = by_req.get(r["id"], [])
+        rows.append({
+            "framework": r["framework"],
+            "requirement": r["id"],
+            "ref": r["ref"],
+            "summary": r["summary"],
+            "controls": "; ".join(ct["id"] for ct in ctls),
+            "policies": "; ".join(sorted({ct["policy"] for ct in ctls if ct.get("policy")})),
+            "metrics": "; ".join(sorted({m for ct in ctls for m in ct.get("metrics", [])})),
+            "incidents": "; ".join(sorted({i for ct in ctls for i in ct.get("incident_types", [])})),
+        })
+
+    with open(GEN / "crosswalk.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
+        w.writeheader()
+        w.writerows(rows)
+
+    out = [
+        "<!-- GENERATED by tools/dgos.py crosswalk. Do not edit by hand. -->",
+        "# Regulatory and framework crosswalk",
+        "",
+        "Each row traces a paraphrased requirement to the controls, policies, metrics and incident types that address it. "
+        "Requirement text is an interpretation; consult the source.",
+        "",
+    ]
+    current = None
+    for row in rows:
+        if row["framework"] != current:
+            current = row["framework"]
+            out += ["", f"## {fw[current]['name']}", "",
+                    "| Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |",
+                    "|---|---|---|---|---|---|---|"]
+        out.append(
+            f"| {row['requirement']} | {row['ref']} | {row['summary']} | {row['controls'] or '**GAP**'} | "
+            f"{row['policies']} | {row['metrics']} | {row['incidents']} |"
+        )
+
+    out += ["", "## Control register", "",
+            "| Control | Title | Type | Owner | Frequency | Satisfies |", "|---|---|---|---|---|---|"]
+    for ct in c["controls"]:
+        out.append(f"| {ct['id']} | {ct['title']} | {ct['type']} | {ct['owner_role']} | {ct['frequency']} | "
+                   f"{', '.join(ct.get('satisfies', []))} |")
+    (GEN / "crosswalk.md").write_text("\n".join(out) + "\n", encoding="utf-8")
+    print(f"Wrote {GEN.relative_to(ROOT)}/crosswalk.md and crosswalk.csv ({len(rows)} rows)")
+
+
+def coverage(c) -> None:
+    covered = {r for ct in c["controls"] for r in ct.get("satisfies", [])}
+    stats = defaultdict(lambda: [0, 0])
+    for r in c["requirements"]:
+        stats[r["framework"]][1] += 1
+        stats[r["framework"]][0] += r["id"] in covered
+    print(f"{'Framework':<14}{'Covered':>8}{'Total':>7}{'%':>6}")
+    for k, (a, t) in sorted(stats.items()):
+        print(f"{k:<14}{a:>8}{t:>7}{100 * a // t:>5}%")
+
+
+def main() -> int:
+    if len(sys.argv) != 2 or sys.argv[1] not in {"validate", "crosswalk", "coverage"}:
+        print(__doc__)
+        return 2
+    c = catalogue()
+    cmd = sys.argv[1]
+    if cmd == "validate":
+        return validate(c)
+    if cmd == "crosswalk":
+        crosswalk(c)
+    else:
+        coverage(c)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

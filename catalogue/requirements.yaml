@@ -1,0 +1,91 @@
+# Paraphrased obligations. 'ref' points to the source section; read the source before relying on it.
+# Slice 1 (v0.1): ownership, accountability, critical data and data quality.
+requirements:
+  # --- OSFI E-21 ---
+  - id: REQ-OSFI-E21-4.7-01
+    framework: OSFI-E21
+    ref: "s.4.7 Data risk management"
+    domain: GOV
+    summary: "Manage data risk as part of the operational risk framework, across the whole data lifecycle (collection, storage, processing, use, sharing, disposal)."
+  - id: REQ-OSFI-E21-4.7-02
+    framework: OSFI-E21
+    ref: "s.4.7 Data risk management"
+    domain: OWN
+    summary: "Assign clear accountability for data, so that someone answers for the risk and quality of each important data set."
+  - id: REQ-OSFI-E21-4.7-03
+    framework: OSFI-E21
+    ref: "s.4.7 Data risk management"
+    domain: DQ
+    summary: "Keep data accurate, complete and fit for its intended use, with processes to detect and fix quality problems."
+  - id: REQ-OSFI-E21-1.2-01
+    framework: OSFI-E21
+    ref: "s.1.2–1.4 Governance (business functions, oversight, assurance)"
+    domain: GOV
+    summary: "Operate data risk under clear three-lines roles: first line owns the risk, second line oversees independently, third line provides assurance."
+
+  # --- BCBS 239 ---
+  - id: REQ-BCBS239-P1-01
+    framework: BCBS-239
+    ref: "Principle 1 Governance"
+    domain: GOV
+    summary: "Board and senior management oversee a strong governance framework for risk data aggregation and reporting."
+  - id: REQ-BCBS239-P3-01
+    framework: BCBS-239
+    ref: "Principle 3 Accuracy and integrity"
+    domain: DQ
+    summary: "Produce accurate and reliable risk data, largely automated, with reconciliation and controls to limit error."
+  - id: REQ-BCBS239-P4-01
+    framework: BCBS-239
+    ref: "Principle 4 Completeness"
+    domain: DQ
+    summary: "Capture and aggregate all material risk data across the group, and identify any gaps."
+
+  # --- PIPEDA ---
+  - id: REQ-PIPEDA-4.1-01
+    framework: PIPEDA
+    ref: "Schedule 1, Principle 4.1 Accountability"
+    domain: OWN
+    summary: "Designate individuals accountable for personal information under the organization's control, and put policies and practices in place to give effect to the principles."
+  - id: REQ-PIPEDA-4.6-01
+    framework: PIPEDA
+    ref: "Schedule 1, Principle 4.6 Accuracy"
+    domain: DQ
+    summary: "Keep personal information as accurate, complete and up to date as needed for the purposes it is used for."
+
+  # --- NIST CSF 2.0 ---
+  - id: REQ-NISTCSF2-GVRR-01
+    framework: NIST-CSF2
+    ref: "GV.RR Roles, Responsibilities, and Authorities"
+    domain: OWN
+    summary: "Establish, communicate and enforce roles, responsibilities and authorities, including leadership accountability."
+  - id: REQ-NISTCSF2-IDAM-01
+    framework: NIST-CSF2
+    ref: "ID.AM-07"
+    domain: MDL
+    summary: "Maintain inventories of data and the related metadata for designated data types."
+
+  # --- NIST Privacy Framework ---
+  - id: REQ-NISTPF-GVPO-01
+    framework: NIST-PF
+    ref: "GV.PO-P Governance Policies, Processes, and Procedures"
+    domain: GOV
+    summary: "Establish and maintain organizational policies, processes and procedures for managing privacy risk, with defined roles."
+
+  # --- OSFI E-23 ---
+  - id: REQ-OSFI-E23-D-01
+    framework: OSFI-E23
+    ref: "D. Model lifecycle: design and data"
+    domain: AIM
+    summary: "Ensure data used to build and run models is fit for use: accurate, relevant, traceable and representative, with its quality documented."
+
+  # --- DAMA-DMBOK ---
+  - id: REQ-DMBOK-DG-01
+    framework: DAMA-DMBOK
+    ref: "Data Governance knowledge area"
+    domain: GOV
+    summary: "Exercise authority and control (planning, monitoring, enforcement) over data assets through defined decision rights and bodies."
+  - id: REQ-DMBOK-DQ-01
+    framework: DAMA-DMBOK
+    ref: "Data Quality knowledge area"
+    domain: DQ
+    summary: "Define quality requirements by business need, measure against them, and run a continuous improvement cycle."

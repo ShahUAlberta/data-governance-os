@@ -1,0 +1,67 @@
+# Policy architecture. One umbrella policy plus subordinate policies; each with standards.
+policies:
+  - id: POL-01
+    title: Enterprise Data Governance Policy
+    approver: Board Risk Committee
+    status: draft
+    path: docs/02-define/policies/POL-01-enterprise-data-governance.md
+    standards: [STD-GOV-01, STD-OWN-01]
+  - id: POL-02
+    title: Data Risk Management Policy
+    approver: Executive Risk Committee
+    status: planned
+    standards: [STD-GOV-02]
+  - id: POL-03
+    title: Data Quality Policy
+    approver: Executive Risk Committee
+    status: draft
+    path: docs/02-define/policies/POL-03-data-quality.md
+    standards: [STD-DQ-01]
+  - id: POL-04
+    title: Data Classification and Handling Policy
+    approver: Executive Risk Committee
+    status: planned
+  - id: POL-05
+    title: Privacy and Personal Information Policy
+    approver: Board Risk Committee
+    status: planned
+  - id: POL-06
+    title: Records and Data Retention Policy
+    approver: Executive Risk Committee
+    status: planned
+  - id: POL-07
+    title: Metadata, Lineage and Critical Data Elements Policy
+    approver: Executive Risk Committee
+    status: planned
+    standards: [STD-MDL-01]
+  - id: POL-08
+    title: Data Sharing and Third-Party Data Policy
+    approver: Executive Risk Committee
+    status: planned
+  - id: POL-09
+    title: Data for Models and AI Policy
+    approver: Executive Risk Committee
+    status: planned
+  - id: POL-10
+    title: Reference and Master Data Policy
+    approver: Executive Risk Committee
+    status: planned
+
+standards:
+  - id: STD-GOV-01
+    title: Data Governance Bodies and Decision Rights Standard
+    status: draft
+  - id: STD-GOV-02
+    title: Data Risk Assessment Standard
+    status: planned
+  - id: STD-OWN-01
+    title: Data Ownership and Stewardship Standard
+    status: draft
+    path: docs/02-define/standards/STD-OWN-01-ownership-stewardship.md
+  - id: STD-DQ-01
+    title: Data Quality Standard for Critical Data Elements
+    status: draft
+    path: docs/02-define/standards/STD-DQ-01-data-quality-cde.md
+  - id: STD-MDL-01
+    title: Critical Data Element Identification and Inventory Standard
+    status: draft

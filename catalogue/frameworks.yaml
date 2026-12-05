@@ -1,0 +1,119 @@
+# Framework register. Status as of last_reviewed. Not legal advice.
+frameworks:
+  - id: DAMA-DMBOK
+    name: "DAMA-DMBOK: Data Management Body of Knowledge (2nd ed., revised)"
+    issuer: DAMA International
+    type: body-of-knowledge
+    status: in-force
+    applicable: true
+    jurisdiction: global
+    notes: "Organising taxonomy for DGOS. Copyrighted text: paraphrase only."
+    last_reviewed: 2026-12-05
+
+  - id: OSFI-E21
+    name: "Guideline E-21: Operational Risk Management and Resilience"
+    issuer: OSFI
+    type: prudential-guideline
+    status: in-force
+    effective: 2026-09-01
+    applicable: true
+    jurisdiction: CA-federal
+    url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/operational-risk-management
+    notes: "Full adherence expected by Sept 1, 2026. Section 4.7 sets data risk management expectations; defines data risk across collection, storage, processing, use, sharing and disposal."
+    last_reviewed: 2026-12-05
+
+  - id: OSFI-B13
+    name: "Guideline B-13: Technology and Cyber Risk Management"
+    issuer: OSFI
+    type: prudential-guideline
+    status: in-force
+    applicable: true
+    jurisdiction: CA-federal
+    last_reviewed: 2026-12-05
+
+  - id: OSFI-B10
+    name: "Guideline B-10: Third-Party Risk Management"
+    issuer: OSFI
+    type: prudential-guideline
+    status: in-force
+    applicable: true
+    jurisdiction: CA-federal
+    last_reviewed: 2026-12-05
+
+  - id: OSFI-E23
+    name: "Guideline E-23: Model Risk Management (2027)"
+    issuer: OSFI
+    type: prudential-guideline
+    status: issued-not-yet-effective
+    effective: 2027-05-01
+    applicable: true
+    jurisdiction: CA-federal
+    url: https://www.osfi-bsif.gc.ca/node/1893
+    notes: "Final Sept 11, 2025. Applies to all FRFIs incl. AI/ML models; data inputs are in scope of the model lifecycle."
+    last_reviewed: 2026-12-05
+
+  - id: OSFI-CG
+    name: "Corporate Governance Guideline"
+    issuer: OSFI
+    type: prudential-guideline
+    status: in-force
+    applicable: true
+    jurisdiction: CA-federal
+    last_reviewed: 2026-12-05
+
+  - id: BCBS-239
+    name: "Principles for effective risk data aggregation and risk reporting"
+    issuer: Basel Committee on Banking Supervision
+    type: international-standard
+    status: in-force
+    applicable: true
+    jurisdiction: global
+    notes: "Expected of D-SIBs; good practice for all deposit-taking institutions."
+    last_reviewed: 2026-12-05
+
+  - id: PIPEDA
+    name: "Personal Information Protection and Electronic Documents Act, Part 1 (incl. Schedule 1 principles and Breach of Security Safeguards Regulations)"
+    issuer: Parliament of Canada / OPC
+    type: statute
+    status: in-force
+    applicable: true
+    jurisdiction: CA-federal
+    last_reviewed: 2026-12-05
+
+  - id: BILL-C36
+    name: "Bill C-36: Protecting Privacy and Consumer Data Act (PPCDA)"
+    issuer: Parliament of Canada
+    type: proposed-statute
+    status: before-parliament
+    applicable: false
+    jurisdiction: CA-federal
+    notes: "Tabled June 15, 2026. Would replace PIPEDA Part 1 and the OPC's private-sector role with a new Commission. Tracked for horizon scanning; requirements not yet enforced by the validator."
+    last_reviewed: 2026-12-05
+
+  - id: AB-PIPA
+    name: "Alberta Personal Information Protection Act"
+    issuer: Province of Alberta
+    type: statute
+    status: in-force
+    applicable: false
+    jurisdiction: CA-AB
+    notes: "Jurisdiction pack: switch on for provincially regulated institutions (e.g., Alberta credit unions)."
+    last_reviewed: 2026-12-05
+
+  - id: NIST-CSF2
+    name: "NIST Cybersecurity Framework 2.0"
+    issuer: NIST
+    type: voluntary-framework
+    status: in-force
+    applicable: true
+    jurisdiction: global
+    last_reviewed: 2026-12-05
+
+  - id: NIST-PF
+    name: "NIST Privacy Framework"
+    issuer: NIST
+    type: voluntary-framework
+    status: in-force
+    applicable: true
+    jurisdiction: global
+    last_reviewed: 2026-12-05

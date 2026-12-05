@@ -1,0 +1,137 @@
+# Controls: the checks that make requirements true. Each links up (satisfies) and across (metrics, incidents).
+controls:
+  - id: CTL-GOV-001
+    title: Board-approved data governance policy in force and reviewed on cycle
+    domain: GOV
+    type: directive
+    policy: POL-01
+    standard: STD-GOV-01
+    owner_role: Chief Data Officer
+    frequency: annual
+    status: draft
+    test: "Confirm POL-01 approval minutes, version and next review date; confirm review occurred within cycle."
+    evidence: ["Committee minutes", "Policy register entry"]
+    metrics: [MET-GOV-01]
+    incident_types: []
+    satisfies: [REQ-OSFI-E21-4.7-01, REQ-BCBS239-P1-01, REQ-NISTPF-GVPO-01, REQ-DMBOK-DG-01]
+
+  - id: CTL-GOV-002
+    title: Data Owner Council meets on schedule with quorum and tracked decisions
+    domain: GOV
+    type: directive
+    policy: POL-01
+    standard: STD-GOV-01
+    owner_role: Head of Data Governance
+    frequency: quarterly
+    status: draft
+    test: "Sample the last 4 meetings: quorum met, decisions and actions logged, overdue actions escalated."
+    evidence: ["Agendas", "Decision log", "Action tracker"]
+    metrics: [MET-GOV-02]
+    incident_types: []
+    satisfies: [REQ-OSFI-E21-1.2-01, REQ-BCBS239-P1-01, REQ-DMBOK-DG-01]
+
+  - id: CTL-OWN-001
+    title: Every critical data domain has a named, accepted data owner
+    domain: OWN
+    type: preventive
+    policy: POL-01
+    standard: STD-OWN-01
+    procedure: PRC-OWN-01
+    owner_role: Head of Data Governance
+    frequency: quarterly
+    status: draft
+    test: "Reconcile domain register to the HR directory; confirm each owner signed acceptance and is still in role."
+    evidence: ["Data domain register", "Signed owner acceptances"]
+    metrics: [MET-OWN-01]
+    incident_types: [INC-OWN-01]
+    satisfies: [REQ-OSFI-E21-4.7-02, REQ-PIPEDA-4.1-01, REQ-NISTCSF2-GVRR-01, REQ-OSFI-E21-1.2-01]
+
+  - id: CTL-OWN-002
+    title: Data stewards assigned and trained for every critical data element
+    domain: OWN
+    type: preventive
+    policy: POL-01
+    standard: STD-OWN-01
+    owner_role: Data Owner
+    frequency: semi-annual
+    status: draft
+    test: "For a sample of CDEs, confirm a steward is assigned and completed steward training in the last 12 months."
+    evidence: ["CDE inventory", "LMS training records"]
+    metrics: [MET-OWN-02]
+    incident_types: [INC-OWN-01]
+    satisfies: [REQ-OSFI-E21-4.7-02, REQ-NISTCSF2-GVRR-01]
+
+  - id: CTL-MDL-001
+    title: Critical data elements identified, inventoried and described
+    domain: MDL
+    type: preventive
+    policy: POL-07
+    standard: STD-MDL-01
+    owner_role: Data Owner
+    frequency: semi-annual
+    status: draft
+    test: "Confirm every regulatory report and material model traces to inventoried CDEs with definition, owner and source system."
+    evidence: ["CDE inventory export", "Business glossary"]
+    metrics: [MET-MDL-01]
+    incident_types: [INC-DQ-02]
+    satisfies: [REQ-NISTCSF2-IDAM-01, REQ-BCBS239-P4-01, REQ-OSFI-E21-4.7-01]
+
+  - id: CTL-DQ-001
+    title: Automated data quality rules run on every CDE against approved thresholds
+    domain: DQ
+    type: detective
+    policy: POL-03
+    standard: STD-DQ-01
+    owner_role: Data Steward
+    frequency: daily
+    status: draft
+    test: "Confirm each CDE has rules for its required dimensions, thresholds approved by the owner, and results logged for the period."
+    evidence: ["DQ tool rule catalogue", "Run logs", "Threshold approvals"]
+    metrics: [MET-DQ-01, MET-DQ-02]
+    incident_types: [INC-DQ-01]
+    satisfies: [REQ-OSFI-E21-4.7-03, REQ-BCBS239-P3-01, REQ-PIPEDA-4.6-01, REQ-DMBOK-DQ-01]
+
+  - id: CTL-DQ-002
+    title: Data quality issues logged, prioritised and remediated within SLA
+    domain: DQ
+    type: corrective
+    policy: POL-03
+    standard: STD-DQ-01
+    owner_role: Data Owner
+    frequency: monthly
+    status: draft
+    test: "Sample closed issues: root cause recorded, fix verified, closed within SLA; overdue issues escalated to council."
+    evidence: ["Issue register", "Escalation records"]
+    metrics: [MET-DQ-03]
+    incident_types: [INC-DQ-01, INC-DQ-02]
+    satisfies: [REQ-OSFI-E21-4.7-03, REQ-BCBS239-P3-01, REQ-DMBOK-DQ-01]
+
+  - id: CTL-DQ-003
+    title: Regulatory and risk reports reconciled to source before submission
+    domain: RPT
+    type: detective
+    policy: POL-03
+    standard: STD-DQ-01
+    owner_role: Report Owner
+    frequency: per-report
+    status: draft
+    test: "For a sample of submissions, confirm reconciliation performed, breaks explained and signed off before filing."
+    evidence: ["Reconciliation workpapers", "Sign-off records"]
+    metrics: [MET-DQ-04]
+    incident_types: [INC-DQ-02]
+    satisfies: [REQ-BCBS239-P3-01, REQ-BCBS239-P4-01]
+
+  - id: CTL-AIM-001
+    title: Model development data assessed for fitness for use before approval
+    domain: AIM
+    type: preventive
+    policy: POL-09
+    standard: STD-DQ-01
+    owner_role: Model Owner
+    frequency: per-model
+    status: draft
+    test: "For a sample of approved models, confirm a data fitness assessment (quality, lineage, representativeness) is on file."
+    evidence: ["Model documentation", "Data fitness assessment"]
+    metrics: [MET-AIM-01]
+    incident_types: [INC-DQ-01]
+    satisfies: [REQ-OSFI-E23-D-01]

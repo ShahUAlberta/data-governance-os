@@ -1,0 +1,24 @@
+# PB-DQ-02 Regulatory or risk report data error
+
+**Incident type:** INC-DQ-02 · **Default severity:** S2 (S1 if filed and material) · **Controls:** CTL-DQ-003, CTL-MDL-001 · **Potentially reportable**
+
+## 1. Immediate (within 2 hours of discovery)
+- Report owner informs the data owner, Regulatory Reporting lead, Compliance and the DGO.
+- Establish: filed or not yet filed? Which return, which periods, which CDEs?
+
+## 2. Assess materiality (within 1 business day)
+- Quantify the misstatement against the return's materiality and any regulatory thresholds or ratios.
+- Compliance and Regulatory Affairs decide whether to notify the regulator and whether a resubmission is needed. Record the decision and rationale.
+
+## 3. Correct
+- Trace the error through lineage to its source CDE(s).
+- Correct, re-reconcile and obtain sign-off at the same level as the original submission.
+- Resubmit if required, through the regulator's normal channel.
+
+## 4. Root cause and prevention
+- Run [PB-DQ-01](PB-DQ-01-dq-threshold-breach.md) steps 3–5 for each source CDE.
+- Check whether the CDE was in the inventory and covered by DQ rules. If not, that is a CTL-MDL-001 gap: add it.
+- Update MET-DQ-04 and report at the next Executive Risk Committee.
+
+## Closure criteria
+Corrected filing accepted (if resubmitted); root cause fixed; inventory and rule gaps closed; regulator correspondence filed.
