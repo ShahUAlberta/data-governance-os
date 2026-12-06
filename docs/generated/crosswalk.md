@@ -58,7 +58,7 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
-| REQ-OSFI-E23-D-01 | D. Model lifecycle: design and data | Ensure data used to build and run models is fit for use: accurate, relevant, traceable and representative, with its quality documented. | CTL-AIM-001 | POL-09 | MET-AIM-01 | INC-DQ-01 |
+| REQ-OSFI-E23-D-01 | s.D.2 Components of the model lifecycle: Model data | Ensure data used to build and run models is fit for use: accurate, relevant, traceable and representative, with its quality documented. | CTL-AIM-001 | POL-09 | MET-AIM-01 | INC-DQ-01 |
 
 ## Personal Information Protection and Electronic Documents Act, Part 1 (incl. Schedule 1 principles and Breach of Security Safeguards Regulations)
 

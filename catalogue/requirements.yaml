@@ -93,7 +93,7 @@ requirements:
   # --- OSFI E-23 ---
   - id: REQ-OSFI-E23-D-01
     framework: OSFI-E23
-    ref: "D. Model lifecycle: design and data"
+    ref: "s.D.2 Components of the model lifecycle: Model data"
     domain: AIM
     summary: "Ensure data used to build and run models is fit for use: accurate, relevant, traceable and representative, with its quality documented."
 

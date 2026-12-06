@@ -35,4 +35,4 @@ Breaches create issues in the DQ issue register with severity per POL-03 §3. Is
 ## 5. Model and AI data (interim)
 Before approval, model owners complete a data fitness assessment covering quality against this standard, lineage to authoritative sources, representativeness and known limitations (supports OSFI E-23).
 
-This section is an interim measure until the model data standard (STD-AIM-01, planned) is written. OSFI E-23 §3.2 to §3.6 (effective 2027-05-01) also expect: biases in data understood and managed; controls over data cleansing, synthetic data and proxy data; production data consistent with development data; and monitoring of input data drift. These are not yet covered here.
+This section is an interim measure until the model data standard (STD-AIM-01, planned) is written. OSFI E-23 §D.2 (model lifecycle: model data, development, deployment and monitoring; effective 2027-05-01) also expects: biases in data understood and managed; controls over data cleansing, synthetic data and proxy data; production data consistent with development data; and monitoring of input data drift. These are not yet covered here.
