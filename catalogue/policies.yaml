@@ -85,3 +85,9 @@ standards:
   - id: STD-AIM-02
     title: AI Tool Data Use Standard
     status: planned
+
+procedures:
+  - id: PRC-OWN-01
+    title: Data Owner Appointment, Acceptance and Vacancy Procedure
+    parent: STD-OWN-01
+    status: planned

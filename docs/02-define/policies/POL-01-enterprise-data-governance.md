@@ -53,7 +53,7 @@ All data created, acquired, stored, processed, shared or disposed of by [Institu
 Exceptions are requested through the DGO, risk-assessed, approved by the data owner and the CDO (or the Executive Risk Committee if beyond appetite), limited to 12 months, and tracked to closure.
 
 ## 7. Monitoring and reporting
-Data risk is measured against the approved appetite. The CDO reports programme KPIs and data KRIs quarterly to the Executive Risk Committee and annually to the Board Risk Committee (MET-GOV-01, MET-OWN-01, MET-DQ-01, MET-DQ-04).
+Data risk is measured against the approved appetite. The CDO reports programme KPIs and data KRIs quarterly to the Executive Risk Committee and annually to the Board Risk Committee (MET-GOV-01, MET-GOV-03, MET-GOV-04, MET-OWN-01, MET-DQ-01, MET-DQ-04).
 
 ## 8. Related documents
 POL-02 to POL-10; STD-GOV-01; STD-GOV-03; STD-GOV-04; STD-ARC-01; STD-OWN-01; STD-DQ-01; STD-MDL-01. Standards marked planned in [catalogue/policies.yaml](../../../catalogue/policies.yaml) are not yet written.

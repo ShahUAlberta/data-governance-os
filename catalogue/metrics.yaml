@@ -18,6 +18,24 @@ metrics:
     cadence: quarterly
     audience: Data Owner Council
 
+  - id: MET-GOV-03
+    name: Data risk assessment currency
+    kind: KRI
+    formula: "Critical data domains with a data risk assessment recorded in the operational risk system within the last 12 months / total critical domains"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
+  - id: MET-GOV-04
+    name: Overdue data-related findings
+    kind: KRI
+    formula: "Open data-related internal audit, second-line and regulatory findings past their agreed remediation date"
+    target: "0"
+    thresholds: {green: "0", amber: "1-2", red: ">2"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
   - id: MET-OWN-01
     name: Ownership coverage
     kind: KRI
@@ -48,7 +66,7 @@ metrics:
   - id: MET-DQ-01
     name: CDE quality score
     kind: KRI
-    formula: "Weighted pass rate of DQ rules across all CDEs"
+    formula: "Weighted pass rate of DQ rules across all CDEs; each CDE weighted by its most critical use (see STD-DQ-01 s.2.1)"
     target: ">=98%"
     thresholds: {green: ">=98%", amber: ">=95%", red: "<95%"}
     cadence: daily
