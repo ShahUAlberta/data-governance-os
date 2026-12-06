@@ -5,7 +5,7 @@ policies:
     approver: Board Risk Committee
     status: draft
     path: docs/02-define/policies/POL-01-enterprise-data-governance.md
-    standards: [STD-GOV-01, STD-OWN-01]
+    standards: [STD-GOV-01, STD-OWN-01, STD-GOV-03, STD-GOV-04]
   - id: POL-02
     title: Data Risk Management Policy
     approver: Executive Risk Committee
@@ -16,7 +16,7 @@ policies:
     approver: Executive Risk Committee
     status: draft
     path: docs/02-define/policies/POL-03-data-quality.md
-    standards: [STD-DQ-01]
+    standards: [STD-DQ-01, STD-RPT-01]
   - id: POL-04
     title: Data Classification and Handling Policy
     approver: Executive Risk Committee
@@ -33,7 +33,7 @@ policies:
     title: Metadata, Lineage and Critical Data Elements Policy
     approver: Executive Risk Committee
     status: planned
-    standards: [STD-MDL-01]
+    standards: [STD-MDL-01, STD-ARC-01]
   - id: POL-08
     title: Data Sharing and Third-Party Data Policy
     approver: Executive Risk Committee
@@ -42,6 +42,7 @@ policies:
     title: Data for Models and AI Policy
     approver: Executive Risk Committee
     status: planned
+    standards: [STD-AIM-01, STD-AIM-02]
   - id: POL-10
     title: Reference and Master Data Policy
     approver: Executive Risk Committee
@@ -50,7 +51,7 @@ policies:
 standards:
   - id: STD-GOV-01
     title: Data Governance Bodies and Decision Rights Standard
-    status: draft
+    status: planned
   - id: STD-GOV-02
     title: Data Risk Assessment Standard
     status: planned
@@ -64,4 +65,23 @@ standards:
     path: docs/02-define/standards/STD-DQ-01-data-quality-cde.md
   - id: STD-MDL-01
     title: Critical Data Element Identification and Inventory Standard
-    status: draft
+    status: planned
+  # Planned standards added 2026-12-06 from the roadmap validation review (gaps named in OSFI E-21 s.4.7, E-23, the OSFI AI bulletin and BCBS 239 findings).
+  - id: STD-GOV-03
+    title: Data Incident Management and Escalation Standard
+    status: planned
+  - id: STD-GOV-04
+    title: Data Training and Literacy Standard
+    status: planned
+  - id: STD-ARC-01
+    title: Data Architecture Principles Standard
+    status: planned
+  - id: STD-RPT-01
+    title: Regulatory Reporting and End-User Computing Standard
+    status: planned
+  - id: STD-AIM-01
+    title: Model Data Standard
+    status: planned
+  - id: STD-AIM-02
+    title: AI Tool Data Use Standard
+    status: planned

@@ -4,7 +4,7 @@
 |---|---|
 | Owner | Chief Data Officer |
 | Approver | Executive Risk Committee |
-| Status | Draft v0.1 |
+| Status | Draft v0.2 (revised 2026-12-06) |
 | Review cycle | Every 2 years |
 | Satisfies | REQ-OSFI-E21-4.7-03, REQ-BCBS239-P3-01, REQ-BCBS239-P4-01, REQ-PIPEDA-4.6-01, REQ-DMBOK-DQ-01 |
 
@@ -19,6 +19,7 @@ Ensure data is accurate, complete, timely and fit for its intended uses, especia
 2.5 **Prevent.** Recurring issues are fixed at source; new systems and changes include DQ requirements by design.
 2.6 **Reconcile.** Regulatory and risk reports are reconciled to authoritative sources before submission.
 2.7 **Personal information.** Personal information is kept as accurate, complete and current as its purpose requires, and corrected when individuals show it is wrong.
+2.8 **Disclose limitations.** Known data quality limitations in critical risk, regulatory and management reports are quantified where possible, disclosed to report users, and tracked to remediation.
 
 ## 3. Remediation SLAs (default, calibrate to appetite)
 | Severity | Response | Fix or interim control |
