@@ -26,11 +26,24 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 | REQ-NISTCSF2-GVRR-01 | GV.RR Roles, Responsibilities, and Authorities | Establish, communicate and enforce roles, responsibilities and authorities, including leadership accountability. | CTL-OWN-001; CTL-OWN-002 | POL-01 | MET-OWN-01; MET-OWN-02 | INC-OWN-01 |
 | REQ-NISTCSF2-IDAM-01 | ID.AM-07 | Maintain inventories of data and the related metadata for designated data types. | CTL-MDL-001 | POL-07 | MET-MDL-01 | INC-DQ-02 |
 
-## NIST Privacy Framework
+## NIST Privacy Framework 1.0
 
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
 | REQ-NISTPF-GVPO-01 | GV.PO-P Governance Policies, Processes, and Procedures | Establish and maintain organizational policies, processes and procedures for managing privacy risk, with defined roles. | CTL-GOV-001 | POL-01 | MET-GOV-01 |  |
+
+## Guideline B-13: Technology and Cyber Risk Management
+
+| Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
+|---|---|---|---|---|---|---|
+| REQ-OSFI-B13-2.2-01 | s.2.2 Technology asset management | Keep a current, complete inventory of assets, including those that store or process the institution's information, categorised by criticality and with dependencies documented. DGOS covers the information (data) part of this inventory; technology asset management sits with IT. | CTL-MDL-001 | POL-07 | MET-MDL-01 | INC-DQ-02 |
+
+## Corporate Governance Guideline (2018)
+
+| Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
+|---|---|---|---|---|---|---|
+| REQ-OSFI-CG-II-01 | s.II The Board of Directors (role of the board); s.III Risk Governance | The board approves and oversees the institution's significant policies and frameworks, including the risk appetite framework, which senior management then puts into effect. | CTL-GOV-001 | POL-01 | MET-GOV-01 |  |
+| REQ-OSFI-CG-II-02 | s.II The Board and Senior Management; s.V Supervision | Senior management runs operations within authority delegated by the board and is accountable for operational policies and for how well risk is managed. | CTL-GOV-002; CTL-OWN-001 | POL-01 | MET-GOV-02; MET-OWN-01 | INC-OWN-01 |
 
 ## Guideline E-21: Operational Risk Management and Resilience
 
@@ -58,11 +71,11 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 
 | Control | Title | Type | Owner | Frequency | Satisfies |
 |---|---|---|---|---|---|
-| CTL-GOV-001 | Board-approved data governance policy in force and reviewed on cycle | directive | Chief Data Officer | annual | REQ-OSFI-E21-4.7-01, REQ-BCBS239-P1-01, REQ-NISTPF-GVPO-01, REQ-DMBOK-DG-01 |
-| CTL-GOV-002 | Data Owner Council meets on schedule with quorum and tracked decisions | directive | Head of Data Governance | quarterly | REQ-OSFI-E21-1.2-01, REQ-BCBS239-P1-01, REQ-DMBOK-DG-01 |
-| CTL-OWN-001 | Every critical data domain has a named, accepted data owner | preventive | Head of Data Governance | quarterly | REQ-OSFI-E21-4.7-02, REQ-PIPEDA-4.1-01, REQ-NISTCSF2-GVRR-01, REQ-OSFI-E21-1.2-01 |
+| CTL-GOV-001 | Board-approved data governance policy in force and reviewed on cycle | directive | Chief Data Officer | annual | REQ-OSFI-E21-4.7-01, REQ-BCBS239-P1-01, REQ-NISTPF-GVPO-01, REQ-DMBOK-DG-01, REQ-OSFI-CG-II-01 |
+| CTL-GOV-002 | Data Owner Council meets on schedule with quorum and tracked decisions | directive | Head of Data Governance | quarterly | REQ-OSFI-E21-1.2-01, REQ-BCBS239-P1-01, REQ-DMBOK-DG-01, REQ-OSFI-CG-II-02 |
+| CTL-OWN-001 | Every critical data domain has a named, accepted data owner | preventive | Head of Data Governance | quarterly | REQ-OSFI-E21-4.7-02, REQ-PIPEDA-4.1-01, REQ-NISTCSF2-GVRR-01, REQ-OSFI-E21-1.2-01, REQ-OSFI-CG-II-02 |
 | CTL-OWN-002 | Data stewards assigned and trained for every critical data element | preventive | Data Owner | semi-annual | REQ-OSFI-E21-4.7-02, REQ-NISTCSF2-GVRR-01 |
-| CTL-MDL-001 | Critical data elements identified, inventoried and described | preventive | Data Owner | semi-annual | REQ-NISTCSF2-IDAM-01, REQ-BCBS239-P4-01, REQ-OSFI-E21-4.7-01 |
+| CTL-MDL-001 | Critical data elements identified, inventoried and described | preventive | Data Owner | semi-annual | REQ-NISTCSF2-IDAM-01, REQ-BCBS239-P4-01, REQ-OSFI-E21-4.7-01, REQ-OSFI-B13-2.2-01 |
 | CTL-DQ-001 | Automated data quality rules run on every CDE against approved thresholds | detective | Data Steward | daily | REQ-OSFI-E21-4.7-03, REQ-BCBS239-P3-01, REQ-PIPEDA-4.6-01, REQ-DMBOK-DQ-01 |
 | CTL-DQ-002 | Data quality issues logged, prioritised and remediated within SLA | corrective | Data Owner | monthly | REQ-OSFI-E21-4.7-03, REQ-BCBS239-P3-01, REQ-DMBOK-DQ-01 |
 | CTL-DQ-003 | Regulatory and risk reports reconciled to source before submission | detective | Report Owner | per-report | REQ-BCBS239-P3-01, REQ-BCBS239-P4-01 |

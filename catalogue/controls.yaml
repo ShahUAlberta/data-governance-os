@@ -13,7 +13,7 @@ controls:
     evidence: ["Committee minutes", "Policy register entry"]
     metrics: [MET-GOV-01]
     incident_types: []
-    satisfies: [REQ-OSFI-E21-4.7-01, REQ-BCBS239-P1-01, REQ-NISTPF-GVPO-01, REQ-DMBOK-DG-01]
+    satisfies: [REQ-OSFI-E21-4.7-01, REQ-BCBS239-P1-01, REQ-NISTPF-GVPO-01, REQ-DMBOK-DG-01, REQ-OSFI-CG-II-01]
 
   - id: CTL-GOV-002
     title: Data Owner Council meets on schedule with quorum and tracked decisions
@@ -28,7 +28,7 @@ controls:
     evidence: ["Agendas", "Decision log", "Action tracker"]
     metrics: [MET-GOV-02]
     incident_types: []
-    satisfies: [REQ-OSFI-E21-1.2-01, REQ-BCBS239-P1-01, REQ-DMBOK-DG-01]
+    satisfies: [REQ-OSFI-E21-1.2-01, REQ-BCBS239-P1-01, REQ-DMBOK-DG-01, REQ-OSFI-CG-II-02]
 
   - id: CTL-OWN-001
     title: Every critical data domain has a named, accepted data owner
@@ -44,7 +44,7 @@ controls:
     evidence: ["Data domain register", "Signed owner acceptances"]
     metrics: [MET-OWN-01]
     incident_types: [INC-OWN-01]
-    satisfies: [REQ-OSFI-E21-4.7-02, REQ-PIPEDA-4.1-01, REQ-NISTCSF2-GVRR-01, REQ-OSFI-E21-1.2-01]
+    satisfies: [REQ-OSFI-E21-4.7-02, REQ-PIPEDA-4.1-01, REQ-NISTCSF2-GVRR-01, REQ-OSFI-E21-1.2-01, REQ-OSFI-CG-II-02]
 
   - id: CTL-OWN-002
     title: Data stewards assigned and trained for every critical data element
@@ -74,7 +74,7 @@ controls:
     evidence: ["CDE inventory export", "Business glossary"]
     metrics: [MET-MDL-01]
     incident_types: [INC-DQ-02]
-    satisfies: [REQ-NISTCSF2-IDAM-01, REQ-BCBS239-P4-01, REQ-OSFI-E21-4.7-01]
+    satisfies: [REQ-NISTCSF2-IDAM-01, REQ-BCBS239-P4-01, REQ-OSFI-E21-4.7-01, REQ-OSFI-B13-2.2-01]
 
   - id: CTL-DQ-001
     title: Automated data quality rules run on every CDE against approved thresholds

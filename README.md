@@ -66,10 +66,13 @@ Run `python tools/dgos.py validate` and it fails on any requirement with no cont
 | OSFI Guideline B-10: Third-Party Risk Management | Prudential guideline | Third-party data and data sharing |
 | OSFI Guideline E-23: Model Risk Management (effective May 1, 2027) | Prudential guideline | Data for models and AI |
 | OSFI Corporate Governance Guideline | Prudential guideline | Board and senior management accountability |
+| OSFI Integrity and Security Guideline | Prudential guideline | Data classification, confidentiality and access to sensitive data |
+| OSFI Technology Risk Bulletin: Generative and Agentic AI (July 2026) | Supervisory bulletin | Data rules for AI tools: approved sources, provenance, leakage |
 | BCBS 239: Principles for effective risk data aggregation and risk reporting | International standard | Risk data aggregation and reporting |
 | PIPEDA (Part 1) and Breach of Security Safeguards Regulations | Federal statute | Personal information |
 | Bill C-36: Protecting Privacy and Consumer Data Act (before Parliament) | Proposed statute | Horizon scanning: replaces PIPEDA Part 1 if passed |
-| Alberta PIPA | Provincial statute | Provincially regulated institutions (e.g., credit unions) |
+| Consumer-Driven Banking Act and proposed regulations | Federal statute (regulations pending) | Horizon scanning: consent, data sharing and records for open banking |
+| Alberta PIPA | Provincial statute | Provincially regulated private-sector institutions |
 | NIST Cybersecurity Framework 2.0 | Voluntary framework | Govern / Identify / Protect / Detect / Respond / Recover |
 | NIST Privacy Framework | Voluntary framework | Privacy risk engineering |
 

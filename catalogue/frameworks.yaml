@@ -27,18 +27,24 @@ frameworks:
     issuer: OSFI
     type: prudential-guideline
     status: in-force
+    effective: 2024-01-01
     applicable: true
     jurisdiction: CA-federal
-    last_reviewed: 2026-12-05
+    url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/technology-cyber-risk-management
+    notes: "Final July 2022. Data-relevant sections: technology asset inventory with criticality (s.2.2), backup and recovery (s.2.9), data identification and classification with discovery scans (s.3.1.4), cryptography (s.3.2.2), classification-driven data protection and loss prevention (s.3.2.5). E-21 s.4.7 points here for classification and protection. Classification requirements are planned for the classification and security release."
+    last_reviewed: 2026-12-06
 
   - id: OSFI-B10
     name: "Guideline B-10: Third-Party Risk Management"
     issuer: OSFI
     type: prudential-guideline
     status: in-force
+    effective: 2024-05-01
     applicable: true
     jurisdiction: CA-federal
-    last_reviewed: 2026-12-05
+    url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/third-party-risk-management-guideline
+    notes: "Final April 2023; transition ended 2024-05-01 (`effective`). Targeted amendment for consumer-driven banking announced November 2026, in effect immediately: institutions may rely on federal accreditation of participating entities instead of their own due diligence, but still manage residual risks such as data integrity and cyber. Data-relevant content: contract data provisions, records kept in Canada, subcontracting, concentration, cloud, data return on exit. Requirements are planned for the third-party and data sharing release; the validator warns until then."
+    last_reviewed: 2026-12-06
 
   - id: OSFI-E23
     name: "Guideline E-23: Model Risk Management (2027)"
@@ -49,17 +55,43 @@ frameworks:
     applicable: true
     jurisdiction: CA-federal
     url: https://www.osfi-bsif.gc.ca/node/1893
-    notes: "Final Sept 11, 2025. Applies to all FRFIs incl. AI/ML models; data inputs are in scope of the model lifecycle."
-    last_reviewed: 2026-12-05
+    notes: "Final 2025-09-11. Applies to all FRFIs incl. AI/ML models; data inputs are in scope of the model lifecycle (s.3.2 data expectations). No implementation FAQ found as of last review."
+    review_by: 2027-05-01
+    last_reviewed: 2026-12-06
 
   - id: OSFI-CG
-    name: "Corporate Governance Guideline"
+    name: "Corporate Governance Guideline (2018)"
     issuer: OSFI
     type: prudential-guideline
     status: in-force
     applicable: true
     jurisdiction: CA-federal
-    last_reviewed: 2026-12-05
+    url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/corporate-governance-guideline-2018
+    notes: "Published 2018-09-30. The board approves the risk appetite framework and significant policies; senior management runs operations within delegated authority and answers for the effectiveness of risk management. OSFI postponed a draft replacement (Corporate Governance and Accountability Guideline) in August 2025 and consulted on a Senior Leader Accountability regime from 2026-01-29 to 2026-10-31; watch for the final regime."
+    review_by: 2027-06-30
+    last_reviewed: 2026-12-06
+
+  - id: OSFI-IS
+    name: "Integrity and Security Guideline"
+    issuer: OSFI
+    type: prudential-guideline
+    status: in-force
+    applicable: true
+    jurisdiction: CA-federal
+    url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/integrity-security-guideline
+    notes: "Published 2024-01-31; applies to all FRFIs, risk-based. Principle 8 (s.4.4) expects data confidentiality, integrity and availability across the lifecycle; structured and unstructured data identified, classified and protected by access need, considering foreign interference; defined access to sensitive data, with detection and escalation of unauthorised access. Requirements are planned for the classification and security release; the validator warns until then."
+    last_reviewed: 2026-12-06
+
+  - id: OSFI-AI-BULLETIN
+    name: "Technology Risk Bulletin: Generative and Agentic Artificial Intelligence"
+    issuer: OSFI
+    type: supervisory-bulletin
+    status: in-force
+    applicable: true
+    jurisdiction: CA-federal
+    url: https://www.osfi-bsif.gc.ca/en/risks/technology-cyber-risk-management/technology-risk-bulletin/generative-agentic-artificial-intelligence-implications-technology-cyber-security-operational
+    notes: "Issued July 2026. Sound-practice guidance, not a guideline: applies B-13, E-21, B-10, the Corporate Governance Guideline and E-23 to generative and agentic AI. Data themes: classify data and track provenance and lineage; use only approved, trusted sources; keep sensitive data out of unapproved AI tools; guard against leakage through prompts, outputs, logs and vendors. Requirements are planned for the model and AI data release; the validator warns until then."
+    last_reviewed: 2026-12-06
 
   - id: BCBS-239
     name: "Principles for effective risk data aggregation and risk reporting"
@@ -68,8 +100,8 @@ frameworks:
     status: in-force
     applicable: true
     jurisdiction: global
-    notes: "Expected of D-SIBs; good practice for all deposit-taking institutions."
-    last_reviewed: 2026-12-05
+    notes: "Expected of D-SIBs; good practice for all deposit-taking institutions. UNVERIFIED: no current OSFI primary source confirming how OSFI applies the principles to D-SIBs and smaller institutions was found at last review (see docs/research/2026-12-06-roadmap-validation-report.md, A6)."
+    last_reviewed: 2026-12-06
 
   - id: PIPEDA
     name: "Personal Information Protection and Electronic Documents Act, Part 1 (incl. Schedule 1 principles and Breach of Security Safeguards Regulations)"
@@ -87,8 +119,22 @@ frameworks:
     status: before-parliament
     applicable: false
     jurisdiction: CA-federal
-    notes: "Tabled June 15, 2026. Would replace PIPEDA Part 1 and the OPC's private-sector role with a new Commission. Tracked for horizon scanning; requirements not yet enforced by the validator."
-    last_reviewed: 2026-12-05
+    url: https://www.parl.ca/legisinfo/en/bill/45-1/c-36
+    notes: "First reading 2026-06-15. At House of Commons second reading (debated 2026-11-30); committee stage not reached; no royal assent. Would replace PIPEDA Part 1 and the OPC's private-sector role with a new Commission. Tracked for horizon scanning; requirements not yet enforced by the validator."
+    review_by: 2027-03-31
+    last_reviewed: 2026-12-06
+
+  - id: CDBA
+    name: "Consumer-Driven Banking Act (S.C. 2026, c. 3, s. 224) and proposed Consumer-Driven Banking Regulations"
+    issuer: Parliament of Canada / Department of Finance
+    type: statute
+    status: enacted-regulations-pending
+    applicable: false
+    jurisdiction: CA-federal
+    url: https://laws-lois.justice.gc.ca/eng/acts/C-36.78/
+    notes: "Act enacted 2026. Regulations pre-published in Canada Gazette Part I on 2026-06-27; no final regulations (Part II) found at last review. Proposed duties include sharing consumer-authorised data with accredited participants, express consent records, at least 24 months of data on request, compliance records kept five years and breach reports to the Bank of Canada. Switch on when final regulations set start dates; planned for the third-party and data sharing release."
+    review_by: 2027-03-31
+    last_reviewed: 2026-12-06
 
   - id: AB-PIPA
     name: "Alberta Personal Information Protection Act"
@@ -97,8 +143,9 @@ frameworks:
     status: in-force
     applicable: false
     jurisdiction: CA-AB
-    notes: "Jurisdiction pack: switch on for provincially regulated institutions (e.g., Alberta credit unions)."
-    last_reviewed: 2026-12-05
+    notes: "Jurisdiction pack: switch on for provincially regulated private-sector institutions. Not for ATB Financial, which as a provincial Crown corporation falls under Alberta's ATIA. Alberta credit unions are widely said to be under PIPA rather than PIPEDA (UNVERIFIED with a primary source). Government consultation on modernising PIPA ran 2026-02-02 to 2026-05-01; no amending bill found."
+    review_by: 2027-06-30
+    last_reviewed: 2026-12-06
 
   - id: NIST-CSF2
     name: "NIST Cybersecurity Framework 2.0"
@@ -110,10 +157,12 @@ frameworks:
     last_reviewed: 2026-12-05
 
   - id: NIST-PF
-    name: "NIST Privacy Framework"
+    name: "NIST Privacy Framework 1.0"
     issuer: NIST
     type: voluntary-framework
     status: in-force
     applicable: true
     jurisdiction: global
-    last_reviewed: 2026-12-05
+    url: https://www.nist.gov/privacy-framework
+    notes: "Version 1.0 is final. Version 1.1 (realigned with CSF 2.0) is still an initial public draft (2025-04-14); remap when it is final."
+    last_reviewed: 2026-12-06

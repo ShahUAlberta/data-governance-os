@@ -23,6 +23,18 @@ requirements:
     domain: GOV
     summary: "Operate data risk under clear three-lines roles: first line owns the risk, second line oversees independently, third line provides assurance."
 
+  # --- OSFI Corporate Governance Guideline ---
+  - id: REQ-OSFI-CG-II-01
+    framework: OSFI-CG
+    ref: "s.II The Board of Directors (role of the board); s.III Risk Governance"
+    domain: GOV
+    summary: "The board approves and oversees the institution's significant policies and frameworks, including the risk appetite framework, which senior management then puts into effect."
+  - id: REQ-OSFI-CG-II-02
+    framework: OSFI-CG
+    ref: "s.II The Board and Senior Management; s.V Supervision"
+    domain: OWN
+    summary: "Senior management runs operations within authority delegated by the board and is accountable for operational policies and for how well risk is managed."
+
   # --- BCBS 239 ---
   - id: REQ-BCBS239-P1-01
     framework: BCBS-239
@@ -51,6 +63,13 @@ requirements:
     ref: "Schedule 1, Principle 4.6 Accuracy"
     domain: DQ
     summary: "Keep personal information as accurate, complete and up to date as needed for the purposes it is used for."
+
+  # --- OSFI B-13 ---
+  - id: REQ-OSFI-B13-2.2-01
+    framework: OSFI-B13
+    ref: "s.2.2 Technology asset management"
+    domain: MDL
+    summary: "Keep a current, complete inventory of assets, including those that store or process the institution's information, categorised by criticality and with dependencies documented. DGOS covers the information (data) part of this inventory; technology asset management sits with IT."
 
   # --- NIST CSF 2.0 ---
   - id: REQ-NISTCSF2-GVRR-01

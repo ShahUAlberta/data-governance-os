@@ -67,6 +67,8 @@ incidents.yaml    1 ── playbook (docs/06-respond/playbooks/PB-*.md)
 | Every control has a named owner role and frequency | error |
 | A requirement covered only by controls in `draft` status | warning |
 | A framework whose `last_reviewed` is older than 180 days | warning |
+| A framework whose `review_by` date has passed | warning |
+| An *applicable* framework with no requirements mapped | warning |
 
 ## 4. Operating model reference (three lines)
 
@@ -83,4 +85,5 @@ Where the Data Governance Office sits is a deliberate design choice (CDO in 1st 
 - Requirement summaries are paraphrased in our own words with a section reference. Never paste source text from copyrighted frameworks (DAMA-DMBOK, ISO).
 - Dates use ISO 8601. Canadian English spelling.
 - `status` values: `draft` → `review` → `approved` → `retired`.
+- Framework entries may carry `review_by` (ISO date): the date by which a tracked or changing framework must be checked again, typically a known trigger such as an effective date or the expected end of a consultation. The validator warns once it passes.
 - Generated files carry a "do not edit" header.

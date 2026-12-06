@@ -126,6 +126,16 @@ def validate(c) -> int:
             lr = dt.date.fromisoformat(lr)
         if lr and (today - lr).days > STALE_DAYS:
             warnings.append(f"{f['id']}: last reviewed {lr}, older than {STALE_DAYS} days")
+        rb = f.get("review_by")
+        if isinstance(rb, str):
+            rb = dt.date.fromisoformat(rb)
+        if rb and today > rb:
+            warnings.append(f"{f['id']}: review_by date {rb} has passed")
+
+    fw_with_reqs = {r["framework"] for r in c["requirements"]}
+    for f in c["frameworks"]:
+        if f.get("applicable") and f["id"] not in fw_with_reqs:
+            warnings.append(f"{f['id']}: applicable framework has no requirements mapped")
 
     for w in warnings:
         print(f"WARN  {w}")
