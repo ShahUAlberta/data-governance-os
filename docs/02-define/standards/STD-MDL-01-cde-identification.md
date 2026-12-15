@@ -62,6 +62,7 @@ Score each candidate element against these uses. An element is a CDE if it score
 | System of record and physical location (system, table, field) | ● | ● |
 | Classification (POL-04 scheme once approved) | ● | ● |
 | Consumers: reports, models and critical operations that use it | ● | ● |
+| For CDEs used by a critical operation: maximum tolerable data loss, maximum unavailability and latest restore test ([PRC-OPS-01](../../03-implement/PRC-OPS-01-critical-operations-data-mapping.md)) | ● | ● |
 | Data quality dimensions, rules and thresholds (STD-DQ-01) | ● | ● |
 | Lineage from source to each consuming report or model | Key hops (source, transformation, report) | Full lineage at field level, kept in a lineage tool |
 | Retention rule | ○ | ● |

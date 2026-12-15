@@ -134,3 +134,21 @@ metrics:
     thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
     cadence: quarterly
     audience: Model Risk Committee
+
+  - id: MET-OPS-01
+    name: Critical operations data mapping coverage
+    kind: KPI
+    formula: "Critical operations whose critical data is mapped with agreed data loss and unavailability tolerances, reviewed in the last 12 months / total critical operations"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
+  - id: MET-OPS-02
+    name: Critical data restore tests within tolerance
+    kind: KRI
+    formula: "Critical operations whose latest restore test (within 12 months) met their data loss and unavailability tolerances / total critical operations"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
+    cadence: quarterly
+    audience: Executive Risk Committee

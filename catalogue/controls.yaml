@@ -195,3 +195,19 @@ controls:
     metrics: [MET-AIM-01]
     incident_types: [INC-DQ-01]
     satisfies: [REQ-OSFI-E23-D-01]
+
+  - id: CTL-OPS-001
+    title: Critical data mapped to critical operations, with restore tests within disruption tolerance
+    domain: OPS
+    type: detective
+    policy: POL-02
+    standard: STD-GOV-02
+    procedure: PRC-OPS-01
+    owner_role: Head of Data Governance
+    frequency: annual
+    status: review
+    test: "For every critical operation, confirm its domains and CDEs are recorded in the domain register and CDE inventory with maximum tolerable data loss and unavailability agreed by the operation owner, reviewed within the last 12 months. For a sample of operations, confirm a restore test in the last 12 months recovered the critical data with integrity checks passed and actual data loss and time inside the recorded tolerance; confirm any failure was recorded as a data risk and escalated under POL-02 s.6.4, and that scenario testing included a data loss or corruption scenario."
+    evidence: ["Critical operations list with tolerances", "Domain register and CDE inventory extracts", "Restore test records", "Scenario test results", "Operational risk entries for gaps"]
+    metrics: [MET-OPS-01, MET-OPS-02]
+    incident_types: []
+    satisfies: [REQ-OSFI-E21-3.1-01, REQ-OSFI-E21-3.2-01, REQ-OSFI-E21-4.7-05, REQ-OSFI-B13-2.2-01]

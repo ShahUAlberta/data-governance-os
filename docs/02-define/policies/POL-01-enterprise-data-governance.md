@@ -47,7 +47,7 @@ All data created, acquired, stored, processed, shared or disposed of by [Institu
 5.9 Data is classified by sensitivity and protected in line with its classification across its lifecycle (POL-04). *(Control planned: classification and security release.)*
 5.10 Data incidents, including privacy breaches, are escalated and responded to under the data incident standard (STD-GOV-03), with severity-based timelines. *(Control planned: data risk release.)*
 5.11 Everyone who manages or oversees data, including owners, stewards and custodians, completes role-based training (STD-GOV-04). *(Control planned: data risk release; stewards already covered by CTL-OWN-002.)*
-5.12 Critical data is mapped to the critical operations it supports, so that data loss and corruption are considered when setting disruption tolerances. *(Control planned: data risk release.)*
+5.12 Critical data is mapped to the critical operations it supports, so that data loss and corruption are considered when setting disruption tolerances, and restore tests show it can be recovered within them (PRC-OPS-01, CTL-OPS-001).
 
 ## 6. Exceptions
 Exceptions are requested through the DGO, risk-assessed, approved by the data owner and the CDO (or the Executive Risk Committee if beyond appetite), limited to 12 months, and tracked to closure.

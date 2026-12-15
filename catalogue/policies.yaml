@@ -95,3 +95,8 @@ procedures:
     title: Data Owner Appointment, Acceptance and Vacancy Procedure
     parent: STD-OWN-01
     status: planned
+  - id: PRC-OPS-01
+    title: Critical Operations Data Mapping Procedure
+    parent: STD-GOV-02
+    status: draft
+    path: docs/03-implement/PRC-OPS-01-critical-operations-data-mapping.md

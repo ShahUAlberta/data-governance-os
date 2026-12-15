@@ -11,5 +11,11 @@
 | Scale | 6–12 months | Roll out to all critical domains; policies approved; tooling | All critical domains onboarded; policies approved |
 | Embed | 12–24 months | Governance by design in change and projects; attestation; audit-ready | Clean internal audit; maturity +1 level |
 
+## Procedures
+
+| ID | Title | Status |
+|---|---|---|
+| [PRC-OPS-01](PRC-OPS-01-critical-operations-data-mapping.md) | Critical Operations Data Mapping | draft |
+
 ## Domain onboarding playbook (planned)
 Step-by-step guide to onboarding a domain: kickoff → owner acceptance → CDE identification → definitions → lineage → DQ rules → thresholds → dashboard → BAU handover.

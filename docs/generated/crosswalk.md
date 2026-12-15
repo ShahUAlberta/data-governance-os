@@ -36,7 +36,7 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
-| REQ-OSFI-B13-2.2-01 | s.2.2 Technology asset management | Keep a current, complete inventory of assets, including those that store or process the institution's information, categorised by criticality and with dependencies documented. DGOS covers the information (data) part of this inventory; technology asset management sits with IT. | CTL-MDL-001 | POL-07 | MET-MDL-01 | INC-DQ-02 |
+| REQ-OSFI-B13-2.2-01 | s.2.2 Technology asset management | Keep a current, complete inventory of assets, including those that store or process the institution's information, categorised by criticality and with dependencies documented. DGOS covers the information (data) part of this inventory; technology asset management sits with IT. | CTL-MDL-001; CTL-OPS-001 | POL-02; POL-07 | MET-MDL-01; MET-OPS-01; MET-OPS-02 | INC-DQ-02 |
 
 ## Corporate Governance Guideline (2018)
 
@@ -51,10 +51,13 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 |---|---|---|---|---|---|---|
 | REQ-OSFI-E21-1.2-01 | s.1.2–1.4 Governance (business functions, oversight, assurance) | Operate data risk under clear three-lines roles: first line owns the risk, second line oversees independently, third line provides assurance. | CTL-GOV-002; CTL-GOV-003; CTL-GOV-006; CTL-OWN-001 | POL-01; POL-02 | MET-GOV-02; MET-GOV-03; MET-GOV-04; MET-GOV-06; MET-GOV-07; MET-OWN-01 | INC-OWN-01 |
 | REQ-OSFI-E21-2.2-01 | s.2.2 Operational risk appetite | Set an operational risk appetite, including data risk, with limits that are monitored and normally sit below the disruption tolerances for critical operations. | CTL-GOV-005; CTL-GOV-006 | POL-02 | MET-GOV-01; MET-GOV-06; MET-GOV-07 |  |
+| REQ-OSFI-E21-3.1-01 | s.3.1 Critical operations (identification and mapping) | Identify critical operations and map each one end to end, including the people, processes, technology, information, facilities and third parties it depends on. DGOS covers the information (data) part of the map. | CTL-OPS-001 | POL-02 | MET-OPS-01; MET-OPS-02 |  |
+| REQ-OSFI-E21-3.2-01 | s.3.2 Disruption tolerances; Annex A5 | Set a disruption tolerance for each critical operation under severe but plausible scenarios, and test the ability to stay within it. DGOS supplies the data inputs: how much data loss and unavailability the operation can tolerate, and evidence that critical data can be recovered within that. | CTL-OPS-001 | POL-02 | MET-OPS-01; MET-OPS-02 |  |
 | REQ-OSFI-E21-4.7-01 | s.4.7 Data risk management | Manage data risk as part of the operational risk framework, across the whole data lifecycle (collection, storage, processing, use, sharing, disposal). | CTL-GOV-001; CTL-GOV-003; CTL-GOV-005 | POL-01; POL-02 | MET-GOV-01; MET-GOV-03; MET-GOV-06 |  |
 | REQ-OSFI-E21-4.7-02 | s.4.7 Data risk management | Assign clear accountability for data, so that someone answers for the risk and quality of each important data set. | CTL-OWN-001; CTL-OWN-002 | POL-01 | MET-OWN-01; MET-OWN-02 | INC-OWN-01 |
 | REQ-OSFI-E21-4.7-03 | s.4.7 Data risk management | Keep data accurate, complete and fit for its intended use, with processes to detect and fix quality problems. | CTL-DQ-001; CTL-DQ-002 | POL-03 | MET-DQ-01; MET-DQ-02; MET-DQ-03 | INC-DQ-01; INC-DQ-02 |
 | REQ-OSFI-E21-4.7-04 | s.4.7 Data risk management (framework, strategy and programme) | Have a data risk management framework, strategy and programme, consistent with the operational risk framework, giving particular attention to data that supports critical operations, decision-making, personal information and proprietary information. | CTL-GOV-005; CTL-GOV-006 | POL-02 | MET-GOV-01; MET-GOV-06; MET-GOV-07 |  |
+| REQ-OSFI-E21-4.7-05 | s.4.7 Data risk management (integrity and availability over the lifecycle) | Keep critical data intact and available throughout its lifecycle, so it can be relied on and recovered when a critical operation needs it. Confidentiality is covered with classification and protection. | CTL-OPS-001 | POL-02 | MET-OPS-01; MET-OPS-02 |  |
 
 ## Guideline E-23: Model Risk Management (2027)
 
@@ -86,3 +89,4 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 | CTL-DQ-002 | Data quality issues logged, prioritised and remediated within SLA | corrective | Data Owner | monthly | REQ-OSFI-E21-4.7-03, REQ-BCBS239-P3-01, REQ-DMBOK-DQ-01 |
 | CTL-DQ-003 | Regulatory and risk reports reconciled to source before submission | detective | Report Owner | per-report | REQ-BCBS239-P3-01, REQ-BCBS239-P4-01 |
 | CTL-AIM-001 | Model development data assessed for fitness for use before approval | preventive | Model Owner | per-model | REQ-OSFI-E23-D-01 |
+| CTL-OPS-001 | Critical data mapped to critical operations, with restore tests within disruption tolerance | detective | Head of Data Governance | annual | REQ-OSFI-E21-3.1-01, REQ-OSFI-E21-3.2-01, REQ-OSFI-E21-4.7-05, REQ-OSFI-B13-2.2-01 |

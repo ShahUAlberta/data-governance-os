@@ -27,6 +27,21 @@ requirements:
     ref: "s.2.2 Operational risk appetite"
     domain: GOV
     summary: "Set an operational risk appetite, including data risk, with limits that are monitored and normally sit below the disruption tolerances for critical operations."
+  - id: REQ-OSFI-E21-3.1-01
+    framework: OSFI-E21
+    ref: "s.3.1 Critical operations (identification and mapping)"
+    domain: OPS
+    summary: "Identify critical operations and map each one end to end, including the people, processes, technology, information, facilities and third parties it depends on. DGOS covers the information (data) part of the map."
+  - id: REQ-OSFI-E21-3.2-01
+    framework: OSFI-E21
+    ref: "s.3.2 Disruption tolerances; Annex A5"
+    domain: OPS
+    summary: "Set a disruption tolerance for each critical operation under severe but plausible scenarios, and test the ability to stay within it. DGOS supplies the data inputs: how much data loss and unavailability the operation can tolerate, and evidence that critical data can be recovered within that."
+  - id: REQ-OSFI-E21-4.7-05
+    framework: OSFI-E21
+    ref: "s.4.7 Data risk management (integrity and availability over the lifecycle)"
+    domain: OPS
+    summary: "Keep critical data intact and available throughout its lifecycle, so it can be relied on and recovered when a critical operation needs it. Confidentiality is covered with classification and protection."
   - id: REQ-OSFI-E21-1.2-01
     framework: OSFI-E21
     ref: "s.1.2–1.4 Governance (business functions, oversight, assurance)"
