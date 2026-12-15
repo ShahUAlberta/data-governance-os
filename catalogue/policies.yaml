@@ -51,7 +51,8 @@ policies:
 standards:
   - id: STD-GOV-01
     title: Data Governance Bodies and Decision Rights Standard
-    status: planned
+    status: draft
+    path: docs/02-define/standards/STD-GOV-01-bodies-decision-rights.md
   - id: STD-GOV-02
     title: Data Risk Assessment Standard
     status: planned

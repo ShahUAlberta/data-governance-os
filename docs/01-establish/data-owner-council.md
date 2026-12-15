@@ -62,6 +62,8 @@ Board Risk Committee
 
 ## 6. Decision rights (RACI)
 
+This is the council's view. The full, authoritative decision rights matrix for all bodies is in [STD-GOV-01 §3](../02-define/standards/STD-GOV-01-bodies-decision-rights.md).
+
 | Decision | Council | Data owner | DGO | Exec Risk Cttee |
 |---|---|---|---|---|
 | Approve data standard | A | C | R | I |

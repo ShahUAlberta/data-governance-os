@@ -1,6 +1,6 @@
 # Operating model options
 
-Where the Data Governance Office (DGO) sits shapes everything that follows. There is no single right answer. Choose deliberately and record the rationale.
+Where the Data Governance Office (DGO) sits shapes everything that follows. There is no single right answer. Choose deliberately and record the rationale in an [operating model decision record](operating-model-decision-record.md) (worked example for option C).
 
 ## Placement options
 

@@ -86,4 +86,5 @@ Where the Data Governance Office sits is a deliberate design choice (CDO in 1st 
 - Dates use ISO 8601. Canadian English spelling.
 - `status` values: `draft` → `review` → `approved` → `retired`.
 - Framework entries may carry `review_by` (ISO date): the date by which a tracked or changing framework must be checked again, typically a known trigger such as an effective date or the expected end of a consultation. The validator warns once it passes.
+- Decision records (`ODR-nn`, for example the operating model choice) are documents in `docs/01-establish/`, not catalogue entries.
 - Generated files carry a "do not edit" header.
