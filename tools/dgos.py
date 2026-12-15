@@ -8,6 +8,7 @@ Usage:
   python tools/dgos.py selfcheck    # regenerate docs/generated/maturity-selfcheck.md and .csv
   python tools/dgos.py generate     # regenerate every generated output (crosswalk, scorecard, selfcheck)
   python tools/dgos.py coverage     # print coverage summary by framework
+  python tools/dgos.py trace ID     # print the traceability chain for any catalogue ID
 """
 from __future__ import annotations
 
@@ -431,7 +432,81 @@ def coverage(c) -> None:
         print(f"{k:<14}{a:>8}{t:>7}{100 * a // t:>5}%")
 
 
+def trace(c, item_id: str) -> int:
+    """Print the chain framework -> requirement -> control -> policy/standard/procedure -> metric -> incident -> playbook
+    for any catalogue ID, walking up and down from where it starts."""
+    fw = {f["id"]: f for f in c["frameworks"]}
+    req = {r["id"]: r for r in c["requirements"]}
+    ctl = {x["id"]: x for x in c["controls"]}
+    met = {m["id"]: m for m in c["metrics"]}
+    inc = {i["id"]: i for i in c["incidents"]}
+    docs = {d["id"]: d for d in c["policies"] + c["standards"] + c["procedures"]}
+
+    if item_id in ctl:
+        controls = [ctl[item_id]]
+    elif item_id in req:
+        controls = [x for x in ctl.values() if item_id in x.get("satisfies", [])]
+    elif item_id in fw:
+        rids = {r["id"] for r in req.values() if r["framework"] == item_id}
+        controls = [x for x in ctl.values() if rids & set(x.get("satisfies", []))]
+    elif item_id in met:
+        controls = [x for x in ctl.values() if item_id in x.get("metrics", [])]
+    elif item_id in inc:
+        controls = [x for x in ctl.values() if item_id in x.get("incident_types", [])]
+    elif item_id in docs or any(inc_["playbook"] == item_id for inc_ in inc.values()):
+        controls = [x for x in ctl.values()
+                    if item_id in (x.get("policy"), x.get("standard"), x.get("procedure"))
+                    or any(inc[i]["playbook"] == item_id for i in x.get("incident_types", []) if i in inc)]
+        d = docs.get(item_id)
+        if d:
+            print(f"{item_id} {d['title']} [{d.get('status', '?')}] {d.get('path', '(no document yet)')}")
+    else:
+        print(f"Unknown ID: {item_id}")
+        return 1
+
+    if item_id in fw:
+        f = fw[item_id]
+        print(f"{item_id} {f['name']} [{f.get('status')}, applicable: {f.get('applicable')}, last reviewed {f.get('last_reviewed')}]")
+        unmapped = [r for r in req.values() if r["framework"] == item_id
+                    and not any(r["id"] in x.get("satisfies", []) for x in ctl.values())]
+        for r in unmapped:
+            print(f"  ! {r['id']} has no control")
+    if item_id in met:
+        m = met[item_id]
+        print(f"{item_id} {m['name']} ({m['kind']}, {m['cadence']}, {m['audience']})\n  {m['formula']}")
+    if item_id in inc:
+        i = inc[item_id]
+        print(f"{item_id} {i['name']} (default {i['default_severity']}, playbook {i['playbook']})")
+    if item_id in req:
+        r = req[item_id]
+        print(f"{r['framework']} > {item_id} ({r['ref']})\n  {r['summary']}")
+    if not controls:
+        print("  No controls link to this ID.")
+        return 0
+    for x in controls:
+        print(f"\n{x['id']} {x['title']} [{x.get('status')}; {x.get('owner_role')}; {x.get('frequency')}]")
+        reqs = x.get("satisfies", [])
+        if item_id in fw:
+            reqs = [r for r in reqs if r in req and req[r]["framework"] == item_id]
+        for r in reqs:
+            rr = req.get(r, {})
+            print(f"  satisfies {rr.get('framework', '?')} > {r}")
+        for key in ("policy", "standard", "procedure"):
+            if x.get(key):
+                d = docs.get(x[key], {})
+                print(f"  {key:<9} {x[key]} {d.get('title', '')} [{d.get('status', '?')}]")
+        for m in x.get("metrics", []):
+            mm = met.get(m, {})
+            print(f"  metric    {m} {mm.get('name', '')} ({mm.get('kind', '')}, {mm.get('audience', '')})")
+        for i in x.get("incident_types", []):
+            ii = inc.get(i, {})
+            print(f"  incident  {i} {ii.get('name', '')} -> playbook {ii.get('playbook', '?')}")
+    return 0
+
+
 def main() -> int:
+    if len(sys.argv) == 3 and sys.argv[1] == "trace":
+        return trace(catalogue(), sys.argv[2])
     if len(sys.argv) != 2 or sys.argv[1] not in {"validate", "crosswalk", "scorecard", "selfcheck", "generate", "coverage"}:
         print(__doc__)
         return 2
