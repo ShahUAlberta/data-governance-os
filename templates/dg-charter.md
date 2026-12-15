@@ -64,7 +64,7 @@ Use the six principles in POL-01 §3. Add no more than two programme principles,
 | Tooling (catalogue, DQ, lineage) | [$] | [$] | [Technology budget] |
 | Training and change | [$] | [$] | [CDO budget] |
 
-See the funding note in the operating model (v0.2) for sizing guidance.
+See the [funding note](../docs/01-establish/operating-model.md#funding-note) for funding models, cost lines and the benefits case.
 
 ## 9. Reporting
 
