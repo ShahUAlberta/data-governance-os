@@ -2,6 +2,8 @@
 
 **Question:** What happens when something breaks?
 
+Data incidents are run under [STD-GOV-03](../02-define/standards/STD-GOV-03-data-incident-management.md), which sets timelines, escalation, the external notification register and post-incident review. Record each incident on the [incident report template](../../templates/data-incident-report.md).
+
 1. Identify the incident type in [catalogue/incidents.yaml](../../catalogue/incidents.yaml).
 2. Rate severity with the [severity matrix](severity-matrix.md).
 3. Run the playbook.

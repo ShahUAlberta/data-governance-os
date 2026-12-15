@@ -49,7 +49,7 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
-| REQ-OSFI-E21-1.2-01 | s.1.2–1.4 Governance (business functions, oversight, assurance) | Operate data risk under clear three-lines roles: first line owns the risk, second line oversees independently, third line provides assurance. | CTL-GOV-002; CTL-GOV-003; CTL-GOV-006; CTL-OWN-001 | POL-01; POL-02 | MET-GOV-02; MET-GOV-03; MET-GOV-04; MET-GOV-06; MET-GOV-07; MET-OWN-01 | INC-OWN-01 |
+| REQ-OSFI-E21-1.2-01 | s.1.2–1.4 Governance (business functions, oversight, assurance) | Operate data risk under clear three-lines roles: first line owns the risk, second line oversees independently, third line provides assurance. | CTL-GOV-002; CTL-GOV-003; CTL-GOV-006; CTL-OWN-001; CTL-GOV-007 | POL-01; POL-02 | MET-GOV-02; MET-GOV-03; MET-GOV-04; MET-GOV-06; MET-GOV-07; MET-GOV-08; MET-GOV-09; MET-OWN-01 | INC-DQ-01; INC-DQ-02; INC-OWN-01 |
 | REQ-OSFI-E21-2.2-01 | s.2.2 Operational risk appetite | Set an operational risk appetite, including data risk, with limits that are monitored and normally sit below the disruption tolerances for critical operations. | CTL-GOV-005; CTL-GOV-006 | POL-02 | MET-GOV-01; MET-GOV-06; MET-GOV-07 |  |
 | REQ-OSFI-E21-3.1-01 | s.3.1 Critical operations (identification and mapping) | Identify critical operations and map each one end to end, including the people, processes, technology, information, facilities and third parties it depends on. DGOS covers the information (data) part of the map. | CTL-OPS-001 | POL-02 | MET-OPS-01; MET-OPS-02 |  |
 | REQ-OSFI-E21-3.2-01 | s.3.2 Disruption tolerances; Annex A5 | Set a disruption tolerance for each critical operation under severe but plausible scenarios, and test the ability to stay within it. DGOS supplies the data inputs: how much data loss and unavailability the operation can tolerate, and evidence that critical data can be recovered within that. | CTL-OPS-001 | POL-02 | MET-OPS-01; MET-OPS-02 |  |
@@ -58,12 +58,19 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 | REQ-OSFI-E21-4.7-03 | s.4.7 Data risk management | Keep data accurate, complete and fit for its intended use, with processes to detect and fix quality problems. | CTL-DQ-001; CTL-DQ-002 | POL-03 | MET-DQ-01; MET-DQ-02; MET-DQ-03 | INC-DQ-01; INC-DQ-02 |
 | REQ-OSFI-E21-4.7-04 | s.4.7 Data risk management (framework, strategy and programme) | Have a data risk management framework, strategy and programme, consistent with the operational risk framework, giving particular attention to data that supports critical operations, decision-making, personal information and proprietary information. | CTL-GOV-005; CTL-GOV-006 | POL-02 | MET-GOV-01; MET-GOV-06; MET-GOV-07 |  |
 | REQ-OSFI-E21-4.7-05 | s.4.7 Data risk management (integrity and availability over the lifecycle) | Keep critical data intact and available throughout its lifecycle, so it can be relied on and recovered when a critical operation needs it. Confidentiality is covered with classification and protection. | CTL-OPS-001 | POL-02 | MET-OPS-01; MET-OPS-02 |  |
+| REQ-OSFI-E21-4.7-06 | s.4.7 Data risk management (breaches and incidents); s.2.3 event capture and root cause | Escalate and respond to data breaches and data incidents promptly, record them as operational risk events, find their root causes and act on the lessons. | CTL-GOV-007 | POL-01 | MET-GOV-08; MET-GOV-09 | INC-DQ-01; INC-DQ-02; INC-OWN-01 |
 
 ## Guideline E-23: Model Risk Management (2027)
 
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
 | REQ-OSFI-E23-D-01 | s.D.2 Components of the model lifecycle: Model data | Ensure data used to build and run models is fit for use: accurate, relevant, traceable and representative, with its quality documented. | CTL-AIM-001 | POL-09 | MET-AIM-01 | INC-DQ-01 |
+
+## Technology and Cyber Security Incident Reporting (Advisory)
+
+| Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
+|---|---|---|---|---|---|---|
+| REQ-OSFI-TCSIR-01 | Advisory: reporting requirements and timelines | Report a qualifying technology or cyber incident, including one that affects customer data, to OSFI (Technology Risk Division and Lead Supervisor) within 24 hours of confirming it, give regular updates until it is contained or resolved, and complete a post-incident review. DGOS covers the data incident steps that feed this report; the report itself is usually owned by Technology Risk. | CTL-GOV-007 | POL-01 | MET-GOV-08; MET-GOV-09 | INC-DQ-01; INC-DQ-02; INC-OWN-01 |
 
 ## Personal Information Protection and Electronic Documents Act, Part 1 (incl. Schedule 1 principles and Breach of Security Safeguards Regulations)
 
@@ -90,3 +97,4 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 | CTL-DQ-003 | Regulatory and risk reports reconciled to source before submission | detective | Report Owner | per-report | REQ-BCBS239-P3-01, REQ-BCBS239-P4-01 |
 | CTL-AIM-001 | Model development data assessed for fitness for use before approval | preventive | Model Owner | per-model | REQ-OSFI-E23-D-01 |
 | CTL-OPS-001 | Critical data mapped to critical operations, with restore tests within disruption tolerance | detective | Head of Data Governance | annual | REQ-OSFI-E21-3.1-01, REQ-OSFI-E21-3.2-01, REQ-OSFI-E21-4.7-05, REQ-OSFI-B13-2.2-01 |
+| CTL-GOV-007 | Data incidents logged, rated, escalated and notified externally within STD-GOV-03 timelines | detective | Head of Data Governance | quarterly | REQ-OSFI-E21-4.7-06, REQ-OSFI-TCSIR-01, REQ-OSFI-E21-1.2-01 |

@@ -12,6 +12,6 @@
 | [Data risk appetite statement](data-risk-appetite-statement.md) | 05 Monitor | draft |
 | Policy shell | 02 Define | planned |
 | Council agenda and decision log | 04 Operate | planned |
-| Incident report and post-incident review | 06 Respond | planned |
+| [Incident report and post-incident review](data-incident-report.md) | 06 Respond | draft |
 | [Maturity self-check (generated, short form)](../docs/generated/maturity-selfcheck.csv) | 07 Improve | draft |
 | Maturity assessment workbook (full) | 07 Improve | planned (v0.9) |

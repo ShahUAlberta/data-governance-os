@@ -73,7 +73,8 @@ standards:
   # Planned standards added 2026-12-06 from the roadmap validation review (gaps named in OSFI E-21 s.4.7, E-23, the OSFI AI bulletin and BCBS 239 findings).
   - id: STD-GOV-03
     title: Data Incident Management and Escalation Standard
-    status: planned
+    status: draft
+    path: docs/02-define/standards/STD-GOV-03-data-incident-management.md
   - id: STD-GOV-04
     title: Data Training and Literacy Standard
     status: planned

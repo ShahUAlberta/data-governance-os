@@ -10,7 +10,7 @@ One plain-language summary per framework is planned here: what it is, who it app
 | Regulatory obligations | OSFI E-21, B-13, B-10, E-23, Corporate Governance, Integrity and Security; PIPEDA; provincial packs | `REQ-` entries the validator enforces |
 | Supervisory standard | BCBS 239 | Risk data aggregation and reporting requirements |
 | Control vocabulary | NIST CSF 2.0, NIST Privacy Framework | Cross-referencing controls to widely understood outcomes |
-| Supervisory guidance | OSFI Generative and Agentic AI bulletin | Applies existing guidelines to AI; mapped with model and AI data |
+| Supervisory guidance | OSFI Generative and Agentic AI bulletin; OSFI Technology and Cyber Security Incident Reporting Advisory | AI bulletin applies existing guidelines to AI (mapped with model and AI data); the incident reporting advisory sets the 24-hour OSFI report (mapped in STD-GOV-03) |
 | Horizon | Bill C-36 (PPCDA), Consumer-Driven Banking Act regulations | Tracked but not enforced until in force; `review_by` sets the next check |
 
 Planned summaries: `dama-dmbok.md`, `osfi-e21.md`, `osfi-b13.md`, `osfi-b10.md`, `osfi-e23.md`, `osfi-corporate-governance.md`, `osfi-integrity-security.md`, `osfi-ai-bulletin.md`, `bcbs-239.md`, `pipeda.md`, `bill-c36-ppcda.md`, `consumer-driven-banking.md`, `alberta-pipa.md`, `nist-csf-2.md`, `nist-privacy-framework.md`.

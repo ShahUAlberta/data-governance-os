@@ -63,6 +63,24 @@ metrics:
     cadence: quarterly
     audience: Executive Risk Committee
 
+  - id: MET-GOV-08
+    name: Reportable data incidents notified on time
+    kind: KRI
+    formula: "Reportable data incidents whose external notices (OSFI 24-hour report, PIPEDA report, others in STD-GOV-03 s.5) were all made on time / reportable data incidents in period (100% if none)"
+    target: "100%"
+    thresholds: {green: "100%", amber: "n/a", red: "<100%"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
+  - id: MET-GOV-09
+    name: Severe data incidents contained within target
+    kind: KPI
+    formula: "S1 and S2 data incidents contained within the STD-GOV-03 s.3 target / S1 and S2 data incidents contained in period; report the count of S1 and S2 incidents alongside"
+    target: ">=90%"
+    thresholds: {green: ">=90%", amber: ">=75%", red: "<75%"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
   - id: MET-OWN-01
     name: Ownership coverage
     kind: KRI
