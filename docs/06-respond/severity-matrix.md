@@ -1,5 +1,7 @@
 # Data incident severity matrix
 
+This matrix forms part of [STD-GOV-03](../02-define/standards/STD-GOV-03-data-incident-management.md), which adds logging, containment and review timelines (§3) and the external notification register (§5).
+
 Rate on each impact dimension and take the **highest** rating.
 
 | Dimension | S1 Critical | S2 High | S3 Medium | S4 Low |

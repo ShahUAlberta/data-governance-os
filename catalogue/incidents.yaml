@@ -24,3 +24,12 @@ incidents:
     playbook: PB-DQ-02
     reportable: true
     reporting_note: "May require regulator notification and resubmission; engage Compliance and Regulatory Affairs."
+
+  - id: INC-PRV-01
+    name: Privacy breach
+    description: "Personal information under the institution's control (including held by a third party for it) is lost, or accessed, used or disclosed without authority, or a safeguard fails so that this could happen."
+    default_severity: S2
+    escalate_to_S1_if: "Reportable (real risk of significant harm) and many individuals affected, or highly sensitive information (financial account, government identifier, credentials) exposed to an unknown party"
+    playbook: PB-PRV-01
+    reportable: true
+    reporting_note: "Privacy Office decides on real risk of significant harm; if yes, report to the Privacy Commissioner and notify individuals and organisations that can reduce harm as soon as feasible (PIPEDA s.10.1, s.10.2). Record every breach for 24 months (s.10.3). Check the OSFI 24-hour advisory in parallel."

@@ -42,12 +42,12 @@ All data created, acquired, stored, processed, shared or disposed of by [Institu
 5.4 Data risks are assessed and recorded in the operational risk system of record.
 5.5 Data incidents are reported and managed per the data incident standard.
 5.6 Exceptions to this policy require a time-bound, documented exception approved per §6.
-5.7 A data risk management strategy and a programme to deliver it are approved, resourced and reviewed at least annually. *(Control planned: data risk release.)*
-5.8 Data architecture and infrastructure for critical data can collect, aggregate, trace the lineage of and report that data across the enterprise (STD-ARC-01). *(Control planned: data risk release for principles; lineage release for full lineage.)*
-5.9 Data is classified by sensitivity and protected in line with its classification across its lifecycle (POL-04). *(Control planned: classification and security release.)*
-5.10 Data incidents, including privacy breaches, are escalated and responded to under the data incident standard (STD-GOV-03), with severity-based timelines. *(Control planned: data risk release.)*
-5.11 Everyone who manages or oversees data, including owners, stewards and custodians, completes role-based training (STD-GOV-04). *(Control planned: data risk release; stewards already covered by CTL-OWN-002.)*
-5.12 Critical data is mapped to the critical operations it supports, so that data loss and corruption are considered when setting disruption tolerances. *(Control planned: data risk release.)*
+5.7 A data risk management strategy and a programme to deliver it are approved, resourced and reviewed at least annually, alongside the board-approved data risk appetite (POL-02, CTL-GOV-005).
+5.8 Data architecture and infrastructure for critical data can collect, aggregate, trace the lineage of and report that data across the enterprise (STD-ARC-01, CTL-ARC-001). Full lineage standards follow in the lineage release.
+5.9 Data is classified by sensitivity and protected in line with its classification across its lifecycle (POL-04). Until POL-04 is approved, CDEs use the interim scheme in STD-MDL-01 §6 (CTL-CLS-001).
+5.10 Data incidents, including privacy breaches, are escalated and responded to under the data incident standard (STD-GOV-03), with severity-based timelines and external notification checks (CTL-GOV-007).
+5.11 Everyone who manages or oversees data, including owners, stewards and custodians, completes role-based training (STD-GOV-04, CTL-GOV-008; stewards CTL-OWN-002).
+5.12 Critical data is mapped to the critical operations it supports, so that data loss and corruption are considered when setting disruption tolerances, and restore tests show it can be recovered within them (PRC-OPS-01, CTL-OPS-001).
 
 ## 6. Exceptions
 Exceptions are requested through the DGO, risk-assessed, approved by the data owner and the CDO (or the Executive Risk Committee if beyond appetite), limited to 12 months, and tracked to closure.

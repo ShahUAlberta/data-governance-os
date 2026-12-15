@@ -9,7 +9,8 @@ policies:
   - id: POL-02
     title: Data Risk Management Policy
     approver: Executive Risk Committee
-    status: planned
+    status: draft
+    path: docs/02-define/policies/POL-02-data-risk-management.md
     standards: [STD-GOV-02]
   - id: POL-03
     title: Data Quality Policy
@@ -55,7 +56,8 @@ standards:
     path: docs/02-define/standards/STD-GOV-01-bodies-decision-rights.md
   - id: STD-GOV-02
     title: Data Risk Assessment Standard
-    status: planned
+    status: draft
+    path: docs/02-define/standards/STD-GOV-02-data-risk-assessment.md
   - id: STD-OWN-01
     title: Data Ownership and Stewardship Standard
     status: draft
@@ -71,13 +73,16 @@ standards:
   # Planned standards added 2026-12-06 from the roadmap validation review (gaps named in OSFI E-21 s.4.7, E-23, the OSFI AI bulletin and BCBS 239 findings).
   - id: STD-GOV-03
     title: Data Incident Management and Escalation Standard
-    status: planned
+    status: draft
+    path: docs/02-define/standards/STD-GOV-03-data-incident-management.md
   - id: STD-GOV-04
     title: Data Training and Literacy Standard
-    status: planned
+    status: draft
+    path: docs/02-define/standards/STD-GOV-04-training-literacy.md
   - id: STD-ARC-01
     title: Data Architecture Principles Standard
-    status: planned
+    status: draft
+    path: docs/02-define/standards/STD-ARC-01-data-architecture-principles.md
   - id: STD-RPT-01
     title: Regulatory Reporting and End-User Computing Standard
     status: planned
@@ -93,3 +98,8 @@ procedures:
     title: Data Owner Appointment, Acceptance and Vacancy Procedure
     parent: STD-OWN-01
     status: planned
+  - id: PRC-OPS-01
+    title: Critical Operations Data Mapping Procedure
+    parent: STD-GOV-02
+    status: draft
+    path: docs/03-implement/PRC-OPS-01-critical-operations-data-mapping.md

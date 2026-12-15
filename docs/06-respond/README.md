@@ -2,6 +2,8 @@
 
 **Question:** What happens when something breaks?
 
+Data incidents are run under [STD-GOV-03](../02-define/standards/STD-GOV-03-data-incident-management.md), which sets timelines, escalation, the external notification register and post-incident review. Record each incident on the [incident report template](../../templates/data-incident-report.md).
+
 1. Identify the incident type in [catalogue/incidents.yaml](../../catalogue/incidents.yaml).
 2. Rate severity with the [severity matrix](severity-matrix.md).
 3. Run the playbook.
@@ -12,5 +14,6 @@
 | INC-OWN-01 Ownership gap on critical data | [PB-OWN-01](playbooks/PB-OWN-01-ownership-gap.md) |
 | INC-DQ-01 Critical DQ threshold breach | [PB-DQ-01](playbooks/PB-DQ-01-dq-threshold-breach.md) |
 | INC-DQ-02 Regulatory or risk report data error | [PB-DQ-02](playbooks/PB-DQ-02-regulatory-report-error.md) |
+| INC-PRV-01 Privacy breach | [PB-PRV-01](playbooks/PB-PRV-01-privacy-breach.md) |
 
-Planned incident types: critical operation disrupted by data loss or corruption, privacy breach (PIPEDA real risk of significant harm), unauthorised access or exfiltration, premature destruction or over-retention, lineage break, third-party data incident, model input drift, unapproved data sharing, master data duplication with customer impact, misclassification.
+Planned incident types: critical operation disrupted by data loss or corruption, unauthorised access or exfiltration, premature destruction or over-retention, lineage break, third-party data incident, model input drift, unapproved data sharing, master data duplication with customer impact, misclassification.

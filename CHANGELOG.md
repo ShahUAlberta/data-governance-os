@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.3.0 (2026-12-15)
+Data risk (OSFI E-21) slice.
+- Policies and standards: POL-02 Data Risk Management (nine data risk categories, appetite, escalation within 10 business days), STD-GOV-02 Data Risk Assessment (4×4 inherent rating, control effectiveness, residual rating, comparison to appetite, second-line challenge, six reassessment triggers), STD-GOV-03 Data Incident Management and Escalation (timelines by severity, external notification register, incident record, post-incident review), STD-GOV-04 Data Training and Literacy, STD-ARC-01 Data Architecture Principles (nine principles and sign-off); interim four-level classification scheme in STD-MDL-01 §6; procedure PRC-OPS-01 Critical Operations Data Mapping.
+- Requirements: full E-21 §4.7 set (framework and strategy, integrity and availability, incidents, training, architecture, classification), E-21 §2.2 appetite, §3.1 critical operations mapping and §3.2 disruption tolerances; PIPEDA s.10.1, s.10.2 and s.10.3 breach duties; OSFI Technology and Cyber Security Incident Reporting Advisory (24-hour report). 31 requirements.
+- Register: new `OSFI-TCSIR` entry; E-21 and PIPEDA re-checked 2026-12-15.
+- Controls and metrics: CTL-GOV-005 to 008, CTL-OPS-001, CTL-PRV-001, CTL-ARC-001, CTL-CLS-001; MET-GOV-06 to 10, MET-OPS-01 and 02, MET-PRV-01 and 02, MET-ARC-01, MET-CLS-01. 19 controls, 24 metrics.
+- Respond: privacy breach incident type INC-PRV-01 and playbook PB-PRV-01 (OSFI 24-hour check first, harm decision within 72 hours, 24-month register); DQ playbooks and severity matrix point to STD-GOV-03.
+- Templates: data risk appetite statement, data incident report and post-incident review, privacy breach register; CDE inventory gains data loss, unavailability and restore test columns.
+- Tooling: `dgos.py trace <ID>` prints the chain from any ID; thin DGOS Claude skill in `.claude/skills/dgos/`.
+
 ## v0.2.0 (2026-12-15)
 Establish stage complete (PR #7).
 - Standards: STD-GOV-01 Data Governance Bodies and Decision Rights (bodies, minimum rules, decision rights matrix, decision log, second-line independence, escalation) and STD-MDL-01 CDE Identification and Inventory (critical domain rules, seven-criterion CDE score, designation route, minimum metadata) written and set to draft.

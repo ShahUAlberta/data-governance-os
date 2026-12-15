@@ -1,0 +1,40 @@
+---
+name: dgos
+description: Use when working in the Data Governance OS (DGOS) repo, or when asked what covers a regulation, requirement, control, metric, incident or playbook, or to add or change a catalogue entry (REQ, CTL, MET, INC, POL, STD, PRC) the DGOS way.
+---
+
+# DGOS: working with the catalogue
+
+DGOS is a data governance toolkit for Canadian financial institutions. Its source of truth is the YAML in `catalogue/`; Markdown in `docs/` explains it; `docs/generated/` is produced by `tools/dgos.py` and is never edited by hand. This skill tells you how to use those, not what they say: always read the current files rather than relying on anything remembered.
+
+## Start of a session
+1. Follow `CLAUDE.md` (session agreement): read `ROADMAP.md`, the latest entries in `docs/project-log.md`, and `ARCHITECTURE.md`.
+2. Run `python tools/dgos.py validate`. Note the counts and warnings before you change anything.
+
+## Answer "what covers X?"
+Run `python tools/dgos.py trace <ID>` with any framework, requirement, control, metric, incident, policy, standard, procedure or playbook ID. It prints the chain:
+
+framework → requirement → control → policy / standard / procedure → metric → incident type → playbook
+
+Then open the documents it names (paths are in `catalogue/policies.yaml`; playbooks are in `docs/06-respond/playbooks/`). For a whole framework's coverage, use `python tools/dgos.py coverage` or `docs/generated/crosswalk.md`. If you don't know the ID, search `catalogue/*.yaml` for the topic word first.
+
+## Add or change a catalogue entry
+Follow `ARCHITECTURE.md` §2 (ID prefixes and domain codes) and §5 (conventions). In short:
+
+1. **Check the regulation first.** Before adding or changing a framework or requirement, search for its current status (in force, effective dates, amendments, bills) from the regulator's own site. Update the framework's `last_reviewed` (and `notes`, `review_by` where relevant) in `catalogue/frameworks.yaml`.
+2. **Paraphrase only.** Write requirement `summary` text in your own words with a section `ref`. Never paste text from DAMA-DMBOK, ISO or other copyrighted sources. Canadian English; ISO dates.
+3. **Close the chain in the same change.** A new requirement needs a control that `satisfies` it. A new control needs `owner_role`, `frequency`, a `test` someone could run, `evidence`, at least one metric, and links to its policy and standard. A new incident type needs a playbook file `PB-xxx-nn-*.md`. Use the next free number in the right domain.
+4. **Keep the docs in step.** Update the policy or standard's header table (Controls, Supports), any "planned" tags the change resolves, `docs/02-define/README.md` and `templates/README.md` lists, and the data risk appetite template if a new KRI belongs to a POL-02 category.
+5. **New controls start at `review`** when they are written to the same level as existing ones; use `draft` only when the content is a placeholder (it makes `validate` warn).
+6. Run `python tools/dgos.py validate` (must show 0 errors; explain any new warning), then `python tools/dgos.py generate` and commit the generated files. CI fails if they are stale.
+
+## Proportionality
+Standards give a **baseline** tier (any institution) and an **enhanced** tier (D-SIBs and complex institutions). When you add requirements to a standard, say which tier they belong to.
+
+## End of a session
+Follow `CLAUDE.md`: add a `docs/project-log.md` entry (date, what changed, decisions, open questions, next steps), mirror it in the project's Drive log if you have access, update `CHANGELOG.md` at a release milestone, and commit and push.
+
+## Don't
+- Edit anything in `docs/generated/` by hand.
+- Mark a framework `applicable: true` without requirements and controls ready, or the validator will fail or warn.
+- Present DGOS content as legal advice or as the regulator's own words.

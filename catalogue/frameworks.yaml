@@ -20,7 +20,7 @@ frameworks:
     jurisdiction: CA-federal
     url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/operational-risk-management
     notes: "Phased adherence: sections 1-2 on publication (2024-08-22); section 4, including section 4.7 data risk management, by 2025-09-01; full guideline (critical operations mapped, disruption tolerances set, scenario testing started) by 2026-09-01; scenario testing completed for all critical operations by 2027-09-01. `effective` records the full-adherence date. Section 4.7 sets data risk management expectations; defines data risk across collection, storage, processing, use, sharing and disposal."
-    last_reviewed: 2026-12-06
+    last_reviewed: 2026-12-15
 
   - id: OSFI-B13
     name: "Guideline B-13: Technology and Cyber Risk Management"
@@ -93,6 +93,18 @@ frameworks:
     notes: "Issued July 2026. Sound-practice guidance, not a guideline: applies B-13, E-21, B-10, the Corporate Governance Guideline and E-23 to generative and agentic AI. Data themes: classify data and track provenance and lineage; use only approved, trusted sources; keep sensitive data out of unapproved AI tools; guard against leakage through prompts, outputs, logs and vendors. Requirements are planned for the model and AI data release; the validator warns until then."
     last_reviewed: 2026-12-06
 
+  - id: OSFI-TCSIR
+    name: "Technology and Cyber Security Incident Reporting (Advisory)"
+    issuer: OSFI
+    type: supervisory-advisory
+    status: in-force
+    effective: 2021-08-13
+    applicable: true
+    jurisdiction: CA-federal
+    url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/technology-cyber-security-incident-reporting
+    notes: "Replaced the 2019 advisory. FRFIs report a technology or cyber security incident with a material effect to OSFI's Technology Risk Division and their Lead Supervisor within 24 hours of confirming it (or sooner), using OSFI's incident form; then regular updates (for example daily) until contained or resolved, and a post-incident review with lessons learned. Signs of reportability include impact to customer data, outages, invoking disaster recovery and reporting to the Privacy Commissioner or police; when unsure, consult the Lead Supervisor. Not reporting can lead to more supervisory oversight. Re-checked 2026-12-15: no newer version found."
+    last_reviewed: 2026-12-15
+
   - id: BCBS-239
     name: "Principles for effective risk data aggregation and risk reporting"
     issuer: Basel Committee on Banking Supervision
@@ -110,7 +122,8 @@ frameworks:
     status: in-force
     applicable: true
     jurisdiction: CA-federal
-    last_reviewed: 2026-12-05
+    notes: "Breach duties (s.10.1 to s.10.3 and the Breach of Security Safeguards Regulations, in force since 2018-11-01): report to the Privacy Commissioner and notify affected individuals as soon as feasible when a breach creates a real risk of significant harm; notify organisations that can reduce the harm; keep a record of every breach for 24 months. Re-checked 2026-12-15 against OPC guidance (modified 2025-08-11): no change. Bill C-36 would replace Part 1 (tracked separately)."
+    last_reviewed: 2026-12-15
 
   - id: BILL-C36
     name: "Bill C-36: Protecting Privacy and Consumer Data Act (PPCDA)"

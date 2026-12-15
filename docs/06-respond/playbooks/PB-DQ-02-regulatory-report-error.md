@@ -5,9 +5,9 @@
 ## 1. Immediate (within 2 hours of discovery)
 - Report owner informs the data owner, Regulatory Reporting lead, Compliance and the DGO.
 - Establish: filed or not yet filed? Which return, which periods, which CDEs?
-- **Notification check (within 4 hours of discovery).** Record the answer to each question, with who decided:
+- **Notification check (within 4 hours of discovery).** Record the answer to each question, with who decided, in the [incident report](../../../templates/data-incident-report.md) (STD-GOV-03 §5 lists the rules and clocks):
   - Could this be reportable to OSFI under the Technology and Cyber Security Incident Reporting Advisory (initial report within 24 hours when key systems, infrastructure or data are affected)? Engage Technology Risk and Compliance.
-  - Does it involve personal information, for example data disclosed to the wrong customer? Hand it to the Privacy Office to assess real risk of significant harm under PIPEDA. (A privacy breach playbook is planned.)
+  - Does it involve personal information, for example data disclosed to the wrong customer? Hand it to the Privacy Office to assess real risk of significant harm under PIPEDA. Run [PB-PRV-01](PB-PRV-01-privacy-breach.md) alongside this playbook.
   - Was it caused by a third party? Invoke the contract's incident notification terms and inform Third-Party Risk Management (OSFI B-10).
 
 ## 2. Assess materiality (within 1 business day)

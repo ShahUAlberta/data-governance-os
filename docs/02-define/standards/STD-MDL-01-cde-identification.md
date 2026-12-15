@@ -62,6 +62,7 @@ Score each candidate element against these uses. An element is a CDE if it score
 | System of record and physical location (system, table, field) | ● | ● |
 | Classification (POL-04 scheme once approved) | ● | ● |
 | Consumers: reports, models and critical operations that use it | ● | ● |
+| For CDEs used by a critical operation: maximum tolerable data loss, maximum unavailability and latest restore test ([PRC-OPS-01](../../03-implement/PRC-OPS-01-critical-operations-data-mapping.md)) | ● | ● |
 | Data quality dimensions, rules and thresholds (STD-DQ-01) | ● | ● |
 | Lineage from source to each consuming report or model | Key hops (source, transformation, report) | Full lineage at field level, kept in a lineage tool |
 | Retention rule | ○ | ● |
@@ -82,3 +83,21 @@ Score each candidate element against these uses. An element is a CDE if it score
 
 - CTL-MDL-001 tests that every regulatory report and material model traces to inventoried CDEs with definition, owner and source (MET-MDL-01).
 - CTL-OWN-001 tests that every critical domain in the register has an accepted owner, and that the council reviewed the register in the last 12 months (MET-OWN-01).
+- CTL-CLS-001 tests that every CDE carries a classification under §6 and that access to its system of record matches it (MET-CLS-01).
+
+## 6. Interim classification scheme (until POL-04)
+
+E-21 §4.7 expects data to be classified and protected. Until the classification policy (POL-04, planned for v0.7) is approved, every CDE is classified with this four-level scheme. If the institution already has an approved scheme, map it to these levels and use it instead.
+
+| Level | Meaning | Minimum access rule for the CDE's system of record |
+|---|---|---|
+| Public | Approved for release outside the institution | No restriction on read; change restricted to named roles |
+| Internal | For employees and contractors with a business need; limited harm if disclosed | Authenticated staff only |
+| Confidential | Customer, financial, personal or regulatory data whose disclosure would harm customers or the institution | Role-based access approved by the data owner; access reviewed at least annually |
+| Restricted | Highly sensitive: authentication data, full payment card or account credentials, government identifiers, material non-public information, bulk personal information | Named individuals approved by the data owner; access reviewed at least semi-annually; encrypted at rest and in transit |
+
+Rules:
+1. The data owner sets the level when the CDE is designated and records it in the CDE inventory (`classification`); the domain register records the highest level in the domain.
+2. Any CDE containing personal information is at least Confidential.
+3. A combination of Confidential elements that together identify people and their finances in bulk is Restricted.
+4. The custodian confirms that access to the system of record matches the level at designation and at each access review.

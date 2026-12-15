@@ -10,7 +10,7 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 |---|---|---|---|---|---|---|
 | REQ-BCBS239-P1-01 | Principle 1 Governance | Board and senior management oversee a strong governance framework for risk data aggregation and reporting. | CTL-GOV-001; CTL-GOV-002 | POL-01 | MET-GOV-01; MET-GOV-02; MET-GOV-04 |  |
 | REQ-BCBS239-P3-01 | Principle 3 Accuracy and integrity | Produce accurate and reliable risk data, largely automated, with reconciliation and controls to limit error. | CTL-DQ-001; CTL-DQ-002; CTL-DQ-003 | POL-03 | MET-DQ-01; MET-DQ-02; MET-DQ-03; MET-DQ-04 | INC-DQ-01; INC-DQ-02 |
-| REQ-BCBS239-P4-01 | Principle 4 Completeness | Capture and aggregate all material risk data across the group, and identify any gaps. | CTL-MDL-001; CTL-DQ-003 | POL-03; POL-07 | MET-DQ-04; MET-MDL-01 | INC-DQ-02 |
+| REQ-BCBS239-P4-01 | Principle 4 Completeness | Capture and aggregate all material risk data across the group, and identify any gaps. | CTL-MDL-001; CTL-DQ-003; CTL-ARC-001 | POL-01; POL-03; POL-07 | MET-ARC-01; MET-DQ-04; MET-MDL-01 | INC-DQ-02 |
 
 ## DAMA-DMBOK: Data Management Body of Knowledge (2nd ed., revised)
 
@@ -23,7 +23,7 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
-| REQ-NISTCSF2-GVRR-01 | GV.RR Roles, Responsibilities, and Authorities | Establish, communicate and enforce roles, responsibilities and authorities, including leadership accountability. | CTL-OWN-001; CTL-OWN-002 | POL-01 | MET-OWN-01; MET-OWN-02 | INC-OWN-01 |
+| REQ-NISTCSF2-GVRR-01 | GV.RR Roles, Responsibilities, and Authorities | Establish, communicate and enforce roles, responsibilities and authorities, including leadership accountability. | CTL-OWN-001; CTL-OWN-002; CTL-GOV-008 | POL-01 | MET-GOV-10; MET-OWN-01; MET-OWN-02 | INC-OWN-01 |
 | REQ-NISTCSF2-IDAM-01 | ID.AM-07 | Maintain inventories of data and the related metadata for designated data types. | CTL-MDL-001 | POL-07 | MET-MDL-01 | INC-DQ-02 |
 
 ## NIST Privacy Framework 1.0
@@ -36,23 +36,32 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
-| REQ-OSFI-B13-2.2-01 | s.2.2 Technology asset management | Keep a current, complete inventory of assets, including those that store or process the institution's information, categorised by criticality and with dependencies documented. DGOS covers the information (data) part of this inventory; technology asset management sits with IT. | CTL-MDL-001 | POL-07 | MET-MDL-01 | INC-DQ-02 |
+| REQ-OSFI-B13-2.2-01 | s.2.2 Technology asset management | Keep a current, complete inventory of assets, including those that store or process the institution's information, categorised by criticality and with dependencies documented. DGOS covers the information (data) part of this inventory; technology asset management sits with IT. | CTL-MDL-001; CTL-OPS-001 | POL-02; POL-07 | MET-MDL-01; MET-OPS-01; MET-OPS-02 | INC-DQ-02 |
 
 ## Corporate Governance Guideline (2018)
 
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
-| REQ-OSFI-CG-II-01 | s.II The Board of Directors (role of the board); s.III Risk Governance | The board approves and oversees the institution's significant policies and frameworks, including the risk appetite framework, which senior management then puts into effect. | CTL-GOV-001 | POL-01 | MET-GOV-01 |  |
-| REQ-OSFI-CG-II-02 | s.II The Board and Senior Management; s.V Supervision | Senior management runs operations within authority delegated by the board and is accountable for operational policies and for how well risk is managed. | CTL-GOV-002; CTL-GOV-004; CTL-OWN-001 | POL-01 | MET-GOV-02; MET-GOV-04; MET-GOV-05; MET-OWN-01 | INC-OWN-01 |
+| REQ-OSFI-CG-II-01 | s.II The Board of Directors (role of the board); s.III Risk Governance | The board approves and oversees the institution's significant policies and frameworks, including the risk appetite framework, which senior management then puts into effect. | CTL-GOV-001; CTL-GOV-005 | POL-01; POL-02 | MET-GOV-01; MET-GOV-06 |  |
+| REQ-OSFI-CG-II-02 | s.II The Board and Senior Management; s.V Supervision | Senior management runs operations within authority delegated by the board and is accountable for operational policies and for how well risk is managed. | CTL-GOV-002; CTL-GOV-006; CTL-GOV-004; CTL-OWN-001 | POL-01; POL-02 | MET-GOV-02; MET-GOV-04; MET-GOV-05; MET-GOV-06; MET-GOV-07; MET-OWN-01 | INC-OWN-01 |
 
 ## Guideline E-21: Operational Risk Management and Resilience
 
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
-| REQ-OSFI-E21-1.2-01 | s.1.2–1.4 Governance (business functions, oversight, assurance) | Operate data risk under clear three-lines roles: first line owns the risk, second line oversees independently, third line provides assurance. | CTL-GOV-002; CTL-GOV-003; CTL-OWN-001 | POL-01 | MET-GOV-02; MET-GOV-03; MET-GOV-04; MET-OWN-01 | INC-OWN-01 |
-| REQ-OSFI-E21-4.7-01 | s.4.7 Data risk management | Manage data risk as part of the operational risk framework, across the whole data lifecycle (collection, storage, processing, use, sharing, disposal). | CTL-GOV-001; CTL-GOV-003 | POL-01 | MET-GOV-01; MET-GOV-03 |  |
+| REQ-OSFI-E21-1.2-01 | s.1.2–1.4 Governance (business functions, oversight, assurance) | Operate data risk under clear three-lines roles: first line owns the risk, second line oversees independently, third line provides assurance. | CTL-GOV-002; CTL-GOV-003; CTL-GOV-006; CTL-OWN-001; CTL-GOV-007 | POL-01; POL-02 | MET-GOV-02; MET-GOV-03; MET-GOV-04; MET-GOV-06; MET-GOV-07; MET-GOV-08; MET-GOV-09; MET-OWN-01 | INC-DQ-01; INC-DQ-02; INC-OWN-01; INC-PRV-01 |
+| REQ-OSFI-E21-2.2-01 | s.2.2 Operational risk appetite | Set an operational risk appetite, including data risk, with limits that are monitored and normally sit below the disruption tolerances for critical operations. | CTL-GOV-005; CTL-GOV-006 | POL-02 | MET-GOV-01; MET-GOV-06; MET-GOV-07 |  |
+| REQ-OSFI-E21-3.1-01 | s.3.1 Critical operations (identification and mapping) | Identify critical operations and map each one end to end, including the people, processes, technology, information, facilities and third parties it depends on. DGOS covers the information (data) part of the map. | CTL-OPS-001 | POL-02 | MET-OPS-01; MET-OPS-02 |  |
+| REQ-OSFI-E21-3.2-01 | s.3.2 Disruption tolerances; Annex A5 | Set a disruption tolerance for each critical operation under severe but plausible scenarios, and test the ability to stay within it. DGOS supplies the data inputs: how much data loss and unavailability the operation can tolerate, and evidence that critical data can be recovered within that. | CTL-OPS-001 | POL-02 | MET-OPS-01; MET-OPS-02 |  |
+| REQ-OSFI-E21-4.7-01 | s.4.7 Data risk management | Manage data risk as part of the operational risk framework, across the whole data lifecycle (collection, storage, processing, use, sharing, disposal). | CTL-GOV-001; CTL-GOV-003; CTL-GOV-005 | POL-01; POL-02 | MET-GOV-01; MET-GOV-03; MET-GOV-06 |  |
 | REQ-OSFI-E21-4.7-02 | s.4.7 Data risk management | Assign clear accountability for data, so that someone answers for the risk and quality of each important data set. | CTL-OWN-001; CTL-OWN-002 | POL-01 | MET-OWN-01; MET-OWN-02 | INC-OWN-01 |
 | REQ-OSFI-E21-4.7-03 | s.4.7 Data risk management | Keep data accurate, complete and fit for its intended use, with processes to detect and fix quality problems. | CTL-DQ-001; CTL-DQ-002 | POL-03 | MET-DQ-01; MET-DQ-02; MET-DQ-03 | INC-DQ-01; INC-DQ-02 |
+| REQ-OSFI-E21-4.7-04 | s.4.7 Data risk management (framework, strategy and programme) | Have a data risk management framework, strategy and programme, consistent with the operational risk framework, giving particular attention to data that supports critical operations, decision-making, personal information and proprietary information. | CTL-GOV-005; CTL-GOV-006 | POL-02 | MET-GOV-01; MET-GOV-06; MET-GOV-07 |  |
+| REQ-OSFI-E21-4.7-05 | s.4.7 Data risk management (integrity and availability over the lifecycle) | Keep critical data intact and available throughout its lifecycle, so it can be relied on and recovered when a critical operation needs it. Confidentiality is covered with classification and protection. | CTL-OPS-001 | POL-02 | MET-OPS-01; MET-OPS-02 |  |
+| REQ-OSFI-E21-4.7-06 | s.4.7 Data risk management (breaches and incidents); s.2.3 event capture and root cause | Escalate and respond to data breaches and data incidents promptly, record them as operational risk events, find their root causes and act on the lessons. | CTL-GOV-007; CTL-PRV-001 | POL-01 | MET-GOV-08; MET-GOV-09; MET-PRV-01; MET-PRV-02 | INC-DQ-01; INC-DQ-02; INC-OWN-01; INC-PRV-01 |
+| REQ-OSFI-E21-4.7-07 | s.4.7 Data risk management (training) | Train the people who manage or oversee data so they can carry out their data responsibilities. | CTL-GOV-008 | POL-01 | MET-GOV-10 | INC-OWN-01 |
+| REQ-OSFI-E21-4.7-08 | s.4.7 Data risk management (architecture and infrastructure) | Have data architecture and infrastructure that can collect, aggregate, trace the lineage of and report critical data reliably. | CTL-ARC-001 | POL-01 | MET-ARC-01 |  |
+| REQ-OSFI-E21-4.7-09 | s.4.7 Data risk management (classification and protection) | Classify data by sensitivity and protect it, including its confidentiality, in line with that classification throughout its lifecycle. | CTL-CLS-001 | POL-01 | MET-CLS-01 | INC-PRV-01 |
 
 ## Guideline E-23: Model Risk Management (2027)
 
@@ -60,11 +69,20 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 |---|---|---|---|---|---|---|
 | REQ-OSFI-E23-D-01 | s.D.2 Components of the model lifecycle: Model data | Ensure data used to build and run models is fit for use: accurate, relevant, traceable and representative, with its quality documented. | CTL-AIM-001 | POL-09 | MET-AIM-01 | INC-DQ-01 |
 
+## Technology and Cyber Security Incident Reporting (Advisory)
+
+| Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
+|---|---|---|---|---|---|---|
+| REQ-OSFI-TCSIR-01 | Advisory: reporting requirements and timelines | Report a qualifying technology or cyber incident, including one that affects customer data, to OSFI (Technology Risk Division and Lead Supervisor) within 24 hours of confirming it, give regular updates until it is contained or resolved, and complete a post-incident review. DGOS covers the data incident steps that feed this report; the report itself is usually owned by Technology Risk. | CTL-GOV-007 | POL-01 | MET-GOV-08; MET-GOV-09 | INC-DQ-01; INC-DQ-02; INC-OWN-01; INC-PRV-01 |
+
 ## Personal Information Protection and Electronic Documents Act, Part 1 (incl. Schedule 1 principles and Breach of Security Safeguards Regulations)
 
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
-| REQ-PIPEDA-4.1-01 | Schedule 1, Principle 4.1 Accountability | Designate individuals accountable for personal information under the organization's control, and put policies and practices in place to give effect to the principles. | CTL-OWN-001 | POL-01 | MET-OWN-01 | INC-OWN-01 |
+| REQ-PIPEDA-10.1-01 | s.10.1(1)-(3), (6); Breach of Security Safeguards Regulations s.2-3 | When a breach of security safeguards involving personal information under the organisation's control creates a real risk of significant harm, report it to the Privacy Commissioner and notify the affected individuals as soon as feasible after determining that the breach occurred, judging the risk by the sensitivity of the information and the probability of misuse. | CTL-PRV-001 | POL-01 | MET-PRV-01; MET-PRV-02 | INC-PRV-01 |
+| REQ-PIPEDA-10.2-01 | s.10.2 | When individuals are notified of a breach, also notify any other organisation or government institution that may be able to reduce or mitigate the harm, as soon as feasible. | CTL-PRV-001 | POL-01 | MET-PRV-01; MET-PRV-02 | INC-PRV-01 |
+| REQ-PIPEDA-10.3-01 | s.10.3; Breach of Security Safeguards Regulations s.6 | Keep a record of every breach of security safeguards involving personal information, reportable or not, for at least 24 months after determining it occurred, and give it to the Commissioner on request. | CTL-PRV-001 | POL-01 | MET-PRV-01; MET-PRV-02 | INC-PRV-01 |
+| REQ-PIPEDA-4.1-01 | Schedule 1, Principle 4.1 Accountability | Designate individuals accountable for personal information under the organization's control, and put policies and practices in place to give effect to the principles. | CTL-OWN-001; CTL-PRV-001 | POL-01 | MET-OWN-01; MET-PRV-01; MET-PRV-02 | INC-OWN-01; INC-PRV-01 |
 | REQ-PIPEDA-4.6-01 | Schedule 1, Principle 4.6 Accuracy | Keep personal information as accurate, complete and up to date as needed for the purposes it is used for. | CTL-DQ-001 | POL-03 | MET-DQ-01; MET-DQ-02 | INC-DQ-01 |
 
 ## Control register
@@ -74,6 +92,8 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 | CTL-GOV-001 | Board-approved data governance policy in force and reviewed on cycle | directive | Chief Data Officer | annual | REQ-OSFI-E21-4.7-01, REQ-BCBS239-P1-01, REQ-NISTPF-GVPO-01, REQ-DMBOK-DG-01, REQ-OSFI-CG-II-01 |
 | CTL-GOV-002 | Data Owner Council meets on schedule with quorum and tracked decisions | directive | Head of Data Governance | quarterly | REQ-OSFI-E21-1.2-01, REQ-BCBS239-P1-01, REQ-DMBOK-DG-01, REQ-OSFI-CG-II-02 |
 | CTL-GOV-003 | Data risks for each critical data domain assessed and recorded in the operational risk system of record | detective | Data Owner | annual | REQ-OSFI-E21-4.7-01, REQ-OSFI-E21-1.2-01 |
+| CTL-GOV-005 | Data risk appetite statement approved by the board and data risk strategy approved by the ERC, both reviewed annually | directive | Chief Data Officer | annual | REQ-OSFI-CG-II-01, REQ-OSFI-E21-2.2-01, REQ-OSFI-E21-4.7-04, REQ-OSFI-E21-4.7-01 |
+| CTL-GOV-006 | Data KRIs monitored against appetite, with breaches escalated on time | detective | Head of Data Governance | quarterly | REQ-OSFI-E21-2.2-01, REQ-OSFI-E21-4.7-04, REQ-OSFI-E21-1.2-01, REQ-OSFI-CG-II-02 |
 | CTL-GOV-004 | Data governance charter approved, sponsored and reviewed annually | directive | Chief Data Officer | annual | REQ-OSFI-CG-II-02, REQ-DMBOK-DG-01 |
 | CTL-OWN-001 | Every critical data domain has a named, accepted data owner | preventive | Head of Data Governance | quarterly | REQ-OSFI-E21-4.7-02, REQ-PIPEDA-4.1-01, REQ-NISTCSF2-GVRR-01, REQ-OSFI-E21-1.2-01, REQ-OSFI-CG-II-02 |
 | CTL-OWN-002 | Data stewards assigned and trained for every critical data element | preventive | Data Owner | semi-annual | REQ-OSFI-E21-4.7-02, REQ-NISTCSF2-GVRR-01 |
@@ -82,3 +102,9 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 | CTL-DQ-002 | Data quality issues logged, prioritised and remediated within SLA | corrective | Data Owner | monthly | REQ-OSFI-E21-4.7-03, REQ-BCBS239-P3-01, REQ-DMBOK-DQ-01 |
 | CTL-DQ-003 | Regulatory and risk reports reconciled to source before submission | detective | Report Owner | per-report | REQ-BCBS239-P3-01, REQ-BCBS239-P4-01 |
 | CTL-AIM-001 | Model development data assessed for fitness for use before approval | preventive | Model Owner | per-model | REQ-OSFI-E23-D-01 |
+| CTL-OPS-001 | Critical data mapped to critical operations, with restore tests within disruption tolerance | detective | Head of Data Governance | annual | REQ-OSFI-E21-3.1-01, REQ-OSFI-E21-3.2-01, REQ-OSFI-E21-4.7-05, REQ-OSFI-B13-2.2-01 |
+| CTL-GOV-007 | Data incidents logged, rated, escalated and notified externally within STD-GOV-03 timelines | detective | Head of Data Governance | quarterly | REQ-OSFI-E21-4.7-06, REQ-OSFI-TCSIR-01, REQ-OSFI-E21-1.2-01 |
+| CTL-PRV-001 | Every privacy breach assessed for real risk of significant harm, notified when required and recorded for 24 months | detective | Chief Privacy Officer | quarterly | REQ-PIPEDA-10.1-01, REQ-PIPEDA-10.2-01, REQ-PIPEDA-10.3-01, REQ-OSFI-E21-4.7-06, REQ-PIPEDA-4.1-01 |
+| CTL-GOV-008 | Role-based data training completed on time by owners, custodians, executives and data risk staff | preventive | Head of Data Governance | semi-annual | REQ-OSFI-E21-4.7-07, REQ-NISTCSF2-GVRR-01 |
+| CTL-ARC-001 | Data architecture sign-off for changes affecting CDEs or critical operations' data | preventive | Chief Data Officer | quarterly | REQ-OSFI-E21-4.7-08, REQ-BCBS239-P4-01 |
+| CTL-CLS-001 | Every CDE classified under the interim scheme, with access to its system of record matching the level | preventive | Data Owner | semi-annual | REQ-OSFI-E21-4.7-09 |

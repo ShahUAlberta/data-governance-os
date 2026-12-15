@@ -45,6 +45,51 @@ metrics:
     cadence: quarterly
     audience: Executive Risk Committee
 
+  - id: MET-GOV-06
+    name: Data KRIs within appetite
+    kind: KRI
+    formula: "KRIs in the approved data risk appetite statement at green or amber at period end / total KRIs in the statement"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=85%", red: "<85%"}
+    cadence: quarterly
+    audience: Board Risk Committee
+
+  - id: MET-GOV-07
+    name: Appetite breach escalation timeliness
+    kind: KPI
+    formula: "KRI red breaches escalated to the ERC within 10 business days / KRI red breaches in period (100% if none)"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
+  - id: MET-GOV-08
+    name: Reportable data incidents notified on time
+    kind: KRI
+    formula: "Reportable data incidents whose external notices (OSFI 24-hour report, PIPEDA report, others in STD-GOV-03 s.5) were all made on time / reportable data incidents in period (100% if none)"
+    target: "100%"
+    thresholds: {green: "100%", amber: "n/a", red: "<100%"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
+  - id: MET-GOV-09
+    name: Severe data incidents contained within target
+    kind: KPI
+    formula: "S1 and S2 data incidents contained within the STD-GOV-03 s.3 target / S1 and S2 data incidents contained in period; report the count of S1 and S2 incidents alongside"
+    target: ">=90%"
+    thresholds: {green: ">=90%", amber: ">=75%", red: "<75%"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
+  - id: MET-GOV-10
+    name: Data role training completion
+    kind: KPI
+    formula: "Role holders in STD-GOV-04 s.1 (excluding stewards, see MET-OWN-02) with training complete and in date / total role holders"
+    target: ">=95%"
+    thresholds: {green: ">=95%", amber: ">=85%", red: "<85%"}
+    cadence: quarterly
+    audience: Data Owner Council
+
   - id: MET-OWN-01
     name: Ownership coverage
     kind: KRI
@@ -116,3 +161,57 @@ metrics:
     thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
     cadence: quarterly
     audience: Model Risk Committee
+
+  - id: MET-OPS-01
+    name: Critical operations data mapping coverage
+    kind: KPI
+    formula: "Critical operations whose critical data is mapped with agreed data loss and unavailability tolerances, reviewed in the last 12 months / total critical operations"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
+  - id: MET-OPS-02
+    name: Critical data restore tests within tolerance
+    kind: KRI
+    formula: "Critical operations whose latest restore test (within 12 months) met their data loss and unavailability tolerances / total critical operations"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
+  - id: MET-PRV-01
+    name: Privacy breach harm assessment timeliness
+    kind: KPI
+    formula: "Privacy breaches with a recorded real-risk-of-significant-harm decision within 72 hours of confirmation / privacy breaches confirmed in period (100% if none)"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
+  - id: MET-PRV-02
+    name: Reportable privacy breaches
+    kind: KRI
+    formula: "Privacy breaches assessed as creating a real risk of significant harm (reported to the Privacy Commissioner), rolling 12 months; report total individuals affected alongside"
+    target: "0"
+    thresholds: {green: "0", amber: "1-2", red: ">2"}
+    cadence: quarterly
+    audience: Board Risk Committee
+
+  - id: MET-ARC-01
+    name: Data architecture sign-off coverage
+    kind: KPI
+    formula: "Changes affecting CDEs or critical operations' data with data architecture sign-off before go-live / such changes gone live in period"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
+    cadence: quarterly
+    audience: Data Owner Council
+
+  - id: MET-CLS-01
+    name: CDE classification and access alignment
+    kind: KRI
+    formula: "Active CDEs with a classification recorded and an in-date access review matching the level / total active CDEs"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=95%", red: "<95%"}
+    cadence: quarterly
+    audience: Data Owner Council
