@@ -13,7 +13,7 @@ This standard sets how data incidents are recognised, logged, rated, escalated, 
 
 ## 1. Definitions
 - **Data incident:** an event, actual or suspected, in which data is inaccurate, incomplete, late, unavailable, lost, corrupted, disclosed, accessed, used or disposed of in a way that breaches a policy, standard, control threshold or legal duty. Incident types are in [catalogue/incidents.yaml](../../../catalogue/incidents.yaml).
-- **Privacy breach:** a data incident involving personal information under [Institution]'s control (PIPEDA calls this a breach of security safeguards). Run under the privacy breach playbook.
+- **Privacy breach:** a data incident involving personal information under [Institution]'s control (PIPEDA calls this a breach of security safeguards). Run under the privacy breach playbook [PB-PRV-01](../../06-respond/playbooks/PB-PRV-01-privacy-breach.md) (CTL-GOV-007 and CTL-PRV-001).
 - **Reportable incident:** an incident that meets an external notification rule in §5.
 - **Confirmed:** the point at which the incident lead, or anyone in §3's notify list, has reasonable grounds to believe the incident is real. External clocks start from confirmation or earlier, never from final severity.
 
@@ -44,7 +44,7 @@ Run the notification check for every confirmed incident, record each answer with
 | Rule | Applies when (summary) | Who notifies | Clock |
 |---|---|---|---|
 | OSFI Technology and Cyber Security Incident Reporting Advisory | A technology or cyber incident with a material effect on operations, infrastructure, data or systems. The advisory lists signs, including impact to customer data, a data centre or business outage, disaster recovery invoked, or a report to the Privacy Commissioner or police. When unsure, consult the Lead Supervisor | Technology Risk, with Compliance, to OSFI's Technology Risk Division and the Lead Supervisor, using OSFI's incident form | Initial report within 24 hours of confirming, or sooner if possible; regular updates until contained or resolved; post-incident review and lessons learned after closure |
-| PIPEDA breach of security safeguards | A breach involving personal information that creates a real risk of significant harm | Privacy Office, to the Privacy Commissioner, affected individuals and any organisation that can reduce the harm | As soon as feasible after determining the breach occurred; all breaches recorded and kept for 24 months (privacy breach playbook) |
+| PIPEDA breach of security safeguards | A breach involving personal information that creates a real risk of significant harm | Privacy Office, to the Privacy Commissioner, affected individuals and any organisation that can reduce the harm | As soon as feasible after determining the breach occurred; all breaches recorded and kept for 24 months (PB-PRV-01) |
 | Regulatory report error | A filed or about-to-be-filed regulatory return contains materially wrong data | Regulatory Reporting, with Compliance | Per the return's instructions and the regulator's expectations (PB-DQ-02) |
 | Third-party contract | A third party causes or is affected by the incident | Third-Party Risk Management, per the contract terms (OSFI B-10) | Contract notice period |
 | Other regimes, as they apply | For example FINTRAC, provincial privacy law (jurisdiction packs), Consumer-Driven Banking Act once in force | Compliance | Per the regime |

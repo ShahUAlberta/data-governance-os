@@ -170,3 +170,21 @@ metrics:
     thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
     cadence: quarterly
     audience: Executive Risk Committee
+
+  - id: MET-PRV-01
+    name: Privacy breach harm assessment timeliness
+    kind: KPI
+    formula: "Privacy breaches with a recorded real-risk-of-significant-harm decision within 72 hours of confirmation / privacy breaches confirmed in period (100% if none)"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
+  - id: MET-PRV-02
+    name: Reportable privacy breaches
+    kind: KRI
+    formula: "Privacy breaches assessed as creating a real risk of significant harm (reported to the Privacy Commissioner), rolling 12 months; report total individuals affected alongside"
+    target: "0"
+    thresholds: {green: "0", amber: "1-2", red: ">2"}
+    cadence: quarterly
+    audience: Board Risk Committee

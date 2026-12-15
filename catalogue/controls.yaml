@@ -224,5 +224,20 @@ controls:
     test: "Sample data incidents from the quarter, including every S1, every S2 and every reportable incident. For each, confirm it was logged, rated and escalated within the STD-GOV-03 s.3 timelines; the notification check was completed and recorded with decider and time; any OSFI report was made within 24 hours of confirmation with updates until closure; it was recorded in the operational risk event system where required; and S1/S2 incidents had a post-incident review within 30 days of closure with actions tracked. Reconcile the data incident log to technology, cyber and privacy incident logs for the quarter to find data incidents that were not logged."
     evidence: ["Data incident log extract", "Incident reports with notification checks", "OSFI and other notices sent", "Operational risk event entries", "Post-incident reviews and action tracker"]
     metrics: [MET-GOV-08, MET-GOV-09]
-    incident_types: [INC-OWN-01, INC-DQ-01, INC-DQ-02]
+    incident_types: [INC-OWN-01, INC-DQ-01, INC-DQ-02, INC-PRV-01]
     satisfies: [REQ-OSFI-E21-4.7-06, REQ-OSFI-TCSIR-01, REQ-OSFI-E21-1.2-01]
+
+  - id: CTL-PRV-001
+    title: Every privacy breach assessed for real risk of significant harm, notified when required and recorded for 24 months
+    domain: PRV
+    type: detective
+    policy: POL-01
+    standard: STD-GOV-03
+    owner_role: Chief Privacy Officer
+    frequency: quarterly
+    status: review
+    test: "Reconcile the privacy breach register to the data incident log, the cyber incident log and complaints for the quarter, and confirm every privacy breach is in the register. For a sample (all reportable breaches plus a sample of non-reportable ones), confirm the harm decision was recorded with reasons and decider within 72 hours of confirmation (or the delay explained); reportable breaches were reported to the Commissioner and individuals and relevant organisations notified as soon as feasible, with dates; non-reportable ones record a reason; the OSFI notification check was done; and entries are kept for at least 24 months."
+    evidence: ["Privacy breach register", "Harm assessments", "OPC reports and notices to individuals", "Incident and complaint logs used for reconciliation"]
+    metrics: [MET-PRV-01, MET-PRV-02]
+    incident_types: [INC-PRV-01]
+    satisfies: [REQ-PIPEDA-10.1-01, REQ-PIPEDA-10.2-01, REQ-PIPEDA-10.3-01, REQ-OSFI-E21-4.7-06, REQ-PIPEDA-4.1-01]

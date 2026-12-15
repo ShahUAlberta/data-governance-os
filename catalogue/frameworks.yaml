@@ -122,7 +122,8 @@ frameworks:
     status: in-force
     applicable: true
     jurisdiction: CA-federal
-    last_reviewed: 2026-12-05
+    notes: "Breach duties (s.10.1 to s.10.3 and the Breach of Security Safeguards Regulations, in force since 2018-11-01): report to the Privacy Commissioner and notify affected individuals as soon as feasible when a breach creates a real risk of significant harm; notify organisations that can reduce the harm; keep a record of every breach for 24 months. Re-checked 2026-12-15 against OPC guidance (modified 2025-08-11): no change. Bill C-36 would replace Part 1 (tracked separately)."
+    last_reviewed: 2026-12-15
 
   - id: BILL-C36
     name: "Bill C-36: Protecting Privacy and Consumer Data Act (PPCDA)"

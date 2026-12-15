@@ -53,6 +53,22 @@ requirements:
     domain: GOV
     summary: "Operate data risk under clear three-lines roles: first line owns the risk, second line oversees independently, third line provides assurance."
 
+  - id: REQ-PIPEDA-10.1-01
+    framework: PIPEDA
+    ref: "s.10.1(1)-(3), (6); Breach of Security Safeguards Regulations s.2-3"
+    domain: PRV
+    summary: "When a breach of security safeguards involving personal information under the organisation's control creates a real risk of significant harm, report it to the Privacy Commissioner and notify the affected individuals as soon as feasible after determining that the breach occurred, judging the risk by the sensitivity of the information and the probability of misuse."
+  - id: REQ-PIPEDA-10.2-01
+    framework: PIPEDA
+    ref: "s.10.2"
+    domain: PRV
+    summary: "When individuals are notified of a breach, also notify any other organisation or government institution that may be able to reduce or mitigate the harm, as soon as feasible."
+  - id: REQ-PIPEDA-10.3-01
+    framework: PIPEDA
+    ref: "s.10.3; Breach of Security Safeguards Regulations s.6"
+    domain: PRV
+    summary: "Keep a record of every breach of security safeguards involving personal information, reportable or not, for at least 24 months after determining it occurred, and give it to the Commissioner on request."
+
   # --- OSFI Technology and Cyber Security Incident Reporting Advisory ---
   - id: REQ-OSFI-TCSIR-01
     framework: OSFI-TCSIR
