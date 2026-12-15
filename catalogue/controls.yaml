@@ -45,6 +45,21 @@ controls:
     incident_types: []
     satisfies: [REQ-OSFI-E21-4.7-01, REQ-OSFI-E21-1.2-01]
 
+  - id: CTL-GOV-004
+    title: Data governance charter approved, sponsored and reviewed annually
+    domain: GOV
+    type: directive
+    policy: POL-01
+    standard: STD-GOV-01
+    owner_role: Chief Data Officer
+    frequency: annual
+    status: review
+    test: "Confirm the charter was approved by the Executive Risk Committee (or the body named in STD-GOV-01) within the last 12 months; confirm a named executive sponsor has signed it; confirm it sets objectives with owners, measures and due dates; confirm quarterly progress against those objectives was reported to the committee."
+    evidence: ["Committee minutes approving the charter", "Signed charter", "Quarterly progress reports"]
+    metrics: [MET-GOV-05]
+    incident_types: []
+    satisfies: [REQ-OSFI-CG-II-02, REQ-DMBOK-DG-01]
+
   - id: CTL-OWN-001
     title: Every critical data domain has a named, accepted data owner
     domain: OWN

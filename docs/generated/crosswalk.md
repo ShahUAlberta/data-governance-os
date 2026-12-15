@@ -16,7 +16,7 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
-| REQ-DMBOK-DG-01 | Data Governance knowledge area | Exercise authority and control (planning, monitoring, enforcement) over data assets through defined decision rights and bodies. | CTL-GOV-001; CTL-GOV-002 | POL-01 | MET-GOV-01; MET-GOV-02; MET-GOV-04 |  |
+| REQ-DMBOK-DG-01 | Data Governance knowledge area | Exercise authority and control (planning, monitoring, enforcement) over data assets through defined decision rights and bodies. | CTL-GOV-001; CTL-GOV-002; CTL-GOV-004 | POL-01 | MET-GOV-01; MET-GOV-02; MET-GOV-04; MET-GOV-05 |  |
 | REQ-DMBOK-DQ-01 | Data Quality knowledge area | Define quality requirements by business need, measure against them, and run a continuous improvement cycle. | CTL-DQ-001; CTL-DQ-002 | POL-03 | MET-DQ-01; MET-DQ-02; MET-DQ-03 | INC-DQ-01; INC-DQ-02 |
 
 ## NIST Cybersecurity Framework 2.0
@@ -43,7 +43,7 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
 | REQ-OSFI-CG-II-01 | s.II The Board of Directors (role of the board); s.III Risk Governance | The board approves and oversees the institution's significant policies and frameworks, including the risk appetite framework, which senior management then puts into effect. | CTL-GOV-001 | POL-01 | MET-GOV-01 |  |
-| REQ-OSFI-CG-II-02 | s.II The Board and Senior Management; s.V Supervision | Senior management runs operations within authority delegated by the board and is accountable for operational policies and for how well risk is managed. | CTL-GOV-002; CTL-OWN-001 | POL-01 | MET-GOV-02; MET-GOV-04; MET-OWN-01 | INC-OWN-01 |
+| REQ-OSFI-CG-II-02 | s.II The Board and Senior Management; s.V Supervision | Senior management runs operations within authority delegated by the board and is accountable for operational policies and for how well risk is managed. | CTL-GOV-002; CTL-GOV-004; CTL-OWN-001 | POL-01 | MET-GOV-02; MET-GOV-04; MET-GOV-05; MET-OWN-01 | INC-OWN-01 |
 
 ## Guideline E-21: Operational Risk Management and Resilience
 
@@ -74,6 +74,7 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 | CTL-GOV-001 | Board-approved data governance policy in force and reviewed on cycle | directive | Chief Data Officer | annual | REQ-OSFI-E21-4.7-01, REQ-BCBS239-P1-01, REQ-NISTPF-GVPO-01, REQ-DMBOK-DG-01, REQ-OSFI-CG-II-01 |
 | CTL-GOV-002 | Data Owner Council meets on schedule with quorum and tracked decisions | directive | Head of Data Governance | quarterly | REQ-OSFI-E21-1.2-01, REQ-BCBS239-P1-01, REQ-DMBOK-DG-01, REQ-OSFI-CG-II-02 |
 | CTL-GOV-003 | Data risks for each critical data domain assessed and recorded in the operational risk system of record | detective | Data Owner | annual | REQ-OSFI-E21-4.7-01, REQ-OSFI-E21-1.2-01 |
+| CTL-GOV-004 | Data governance charter approved, sponsored and reviewed annually | directive | Chief Data Officer | annual | REQ-OSFI-CG-II-02, REQ-DMBOK-DG-01 |
 | CTL-OWN-001 | Every critical data domain has a named, accepted data owner | preventive | Head of Data Governance | quarterly | REQ-OSFI-E21-4.7-02, REQ-PIPEDA-4.1-01, REQ-NISTCSF2-GVRR-01, REQ-OSFI-E21-1.2-01, REQ-OSFI-CG-II-02 |
 | CTL-OWN-002 | Data stewards assigned and trained for every critical data element | preventive | Data Owner | semi-annual | REQ-OSFI-E21-4.7-02, REQ-NISTCSF2-GVRR-01 |
 | CTL-MDL-001 | Critical data elements identified, inventoried and described | preventive | Data Owner | semi-annual | REQ-NISTCSF2-IDAM-01, REQ-BCBS239-P4-01, REQ-OSFI-B13-2.2-01 |

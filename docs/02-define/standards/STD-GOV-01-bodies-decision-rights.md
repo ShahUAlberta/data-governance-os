@@ -6,7 +6,7 @@
 | Approver | Data Owner Council (endorsed), Executive Risk Committee (decision rights in §3, because they delegate its authority) |
 | Status | Draft v0.1 (2026-12-15) |
 | Review cycle | Annual, or when the operating model changes |
-| Controls | CTL-GOV-001, CTL-GOV-002 |
+| Controls | CTL-GOV-001, CTL-GOV-002, CTL-GOV-004 |
 | Supports | REQ-OSFI-E21-1.2-01, REQ-OSFI-CG-II-01, REQ-OSFI-CG-II-02, REQ-BCBS239-P1-01, REQ-DMBOK-DG-01 |
 
 This standard sets the minimum requirements for the bodies that make data governance decisions, what each body may decide, and how decisions are recorded and escalated. The operating model choice behind it is recorded in the [operating model decision record](../../01-establish/operating-model-decision-record.md). How to stand up the council is in [data-owner-council.md](../../01-establish/data-owner-council.md).
@@ -105,4 +105,5 @@ The decision log is the evidence for CTL-GOV-002 and the source for MET-GOV-02.
 
 - CTL-GOV-001 tests that POL-01 is approved by the right body and reviewed on cycle (MET-GOV-01).
 - CTL-GOV-002 tests a sample of meetings for quorum, logged decisions and escalation of overdue actions (MET-GOV-02, MET-GOV-04).
+- CTL-GOV-004 tests that the data governance charter is approved by the ERC, has a named sponsor, is reviewed annually and reports progress against its objectives (MET-GOV-05).
 - Under the enhanced tier, the annual self-assessment in §2 is reviewed by Operational Risk.
