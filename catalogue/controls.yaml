@@ -8,12 +8,12 @@ controls:
     standard: STD-GOV-01
     owner_role: Chief Data Officer
     frequency: annual
-    status: draft
+    status: review
     test: "Confirm POL-01 approval minutes, version and next review date; confirm review occurred within cycle."
     evidence: ["Committee minutes", "Policy register entry"]
     metrics: [MET-GOV-01]
     incident_types: []
-    satisfies: [REQ-OSFI-E21-4.7-01, REQ-BCBS239-P1-01, REQ-NISTPF-GVPO-01, REQ-DMBOK-DG-01]
+    satisfies: [REQ-OSFI-E21-4.7-01, REQ-BCBS239-P1-01, REQ-NISTPF-GVPO-01, REQ-DMBOK-DG-01, REQ-OSFI-CG-II-01]
 
   - id: CTL-GOV-002
     title: Data Owner Council meets on schedule with quorum and tracked decisions
@@ -23,12 +23,27 @@ controls:
     standard: STD-GOV-01
     owner_role: Head of Data Governance
     frequency: quarterly
-    status: draft
+    status: review
     test: "Sample the last 4 meetings: quorum met, decisions and actions logged, overdue actions escalated."
     evidence: ["Agendas", "Decision log", "Action tracker"]
-    metrics: [MET-GOV-02]
+    metrics: [MET-GOV-02, MET-GOV-04]
     incident_types: []
-    satisfies: [REQ-OSFI-E21-1.2-01, REQ-BCBS239-P1-01, REQ-DMBOK-DG-01]
+    satisfies: [REQ-OSFI-E21-1.2-01, REQ-BCBS239-P1-01, REQ-DMBOK-DG-01, REQ-OSFI-CG-II-02]
+
+  - id: CTL-GOV-003
+    title: Data risks for each critical data domain assessed and recorded in the operational risk system of record
+    domain: GOV
+    type: detective
+    policy: POL-01
+    standard: STD-GOV-02
+    owner_role: Data Owner
+    frequency: annual
+    status: review
+    test: "For a sample of critical data domains, confirm a data risk assessment dated within the last 12 months is recorded in the operational risk system, with inherent and residual ratings, linked controls and second-line challenge evidenced; confirm material changes triggered a reassessment."
+    evidence: ["Operational risk system extract (RCSA or risk register)", "Second-line challenge records"]
+    metrics: [MET-GOV-03]
+    incident_types: []
+    satisfies: [REQ-OSFI-E21-4.7-01, REQ-OSFI-E21-1.2-01]
 
   - id: CTL-OWN-001
     title: Every critical data domain has a named, accepted data owner
@@ -39,12 +54,12 @@ controls:
     procedure: PRC-OWN-01
     owner_role: Head of Data Governance
     frequency: quarterly
-    status: draft
+    status: review
     test: "Reconcile domain register to the HR directory; confirm each owner signed acceptance and is still in role."
     evidence: ["Data domain register", "Signed owner acceptances"]
     metrics: [MET-OWN-01]
     incident_types: [INC-OWN-01]
-    satisfies: [REQ-OSFI-E21-4.7-02, REQ-PIPEDA-4.1-01, REQ-NISTCSF2-GVRR-01, REQ-OSFI-E21-1.2-01]
+    satisfies: [REQ-OSFI-E21-4.7-02, REQ-PIPEDA-4.1-01, REQ-NISTCSF2-GVRR-01, REQ-OSFI-E21-1.2-01, REQ-OSFI-CG-II-02]
 
   - id: CTL-OWN-002
     title: Data stewards assigned and trained for every critical data element
@@ -54,8 +69,8 @@ controls:
     standard: STD-OWN-01
     owner_role: Data Owner
     frequency: semi-annual
-    status: draft
-    test: "For a sample of CDEs, confirm a steward is assigned and completed steward training in the last 12 months."
+    status: review
+    test: "For a sample of CDEs, confirm a steward is assigned and completed steward training within 90 days of appointment and within the refresh period in STD-OWN-01 (24 months baseline, 12 months enhanced)."
     evidence: ["CDE inventory", "LMS training records"]
     metrics: [MET-OWN-02]
     incident_types: [INC-OWN-01]
@@ -69,12 +84,12 @@ controls:
     standard: STD-MDL-01
     owner_role: Data Owner
     frequency: semi-annual
-    status: draft
+    status: review
     test: "Confirm every regulatory report and material model traces to inventoried CDEs with definition, owner and source system."
     evidence: ["CDE inventory export", "Business glossary"]
     metrics: [MET-MDL-01]
     incident_types: [INC-DQ-02]
-    satisfies: [REQ-NISTCSF2-IDAM-01, REQ-BCBS239-P4-01, REQ-OSFI-E21-4.7-01]
+    satisfies: [REQ-NISTCSF2-IDAM-01, REQ-BCBS239-P4-01, REQ-OSFI-B13-2.2-01]
 
   - id: CTL-DQ-001
     title: Automated data quality rules run on every CDE against approved thresholds
@@ -84,7 +99,7 @@ controls:
     standard: STD-DQ-01
     owner_role: Data Steward
     frequency: daily
-    status: draft
+    status: review
     test: "Confirm each CDE has rules for its required dimensions, thresholds approved by the owner, and results logged for the period."
     evidence: ["DQ tool rule catalogue", "Run logs", "Threshold approvals"]
     metrics: [MET-DQ-01, MET-DQ-02]
@@ -99,7 +114,7 @@ controls:
     standard: STD-DQ-01
     owner_role: Data Owner
     frequency: monthly
-    status: draft
+    status: review
     test: "Sample closed issues: root cause recorded, fix verified, closed within SLA; overdue issues escalated to council."
     evidence: ["Issue register", "Escalation records"]
     metrics: [MET-DQ-03]
@@ -114,7 +129,7 @@ controls:
     standard: STD-DQ-01
     owner_role: Report Owner
     frequency: per-report
-    status: draft
+    status: review
     test: "For a sample of submissions, confirm reconciliation performed, breaks explained and signed off before filing."
     evidence: ["Reconciliation workpapers", "Sign-off records"]
     metrics: [MET-DQ-04]
@@ -129,7 +144,7 @@ controls:
     standard: STD-DQ-01
     owner_role: Model Owner
     frequency: per-model
-    status: draft
+    status: review
     test: "For a sample of approved models, confirm a data fitness assessment (quality, lineage, representativeness) is on file."
     evidence: ["Model documentation", "Data fitness assessment"]
     metrics: [MET-AIM-01]

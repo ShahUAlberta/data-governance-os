@@ -11,11 +11,11 @@
 | # | Step | Who | Timing |
 |---|---|---|---|
 | 1 | Confirm the gap and the affected domains and CDEs | DGO | Day 1 |
-| 2 | Name an interim owner (usually the departed owner's manager) | Sponsor executive | ≤ 10 business days |
+| 2 | Name an interim owner (usually the departed owner's manager) | Sponsor executive | ≤ 10 business days (enhanced tier: ≤ 5) |
 | 3 | Check open issues, risk acceptances and exceptions held by the departed owner; reassign each | DGO | ≤ 10 business days |
 | 4 | Nominate the permanent owner using the STD-OWN-01 §4 test | DGO + sponsor | ≤ 30 days |
 | 5 | Onboard the owner and obtain signed acceptance | DGO | ≤ 45 days |
-| 6 | Update the domain register and catalogue; close the incident | DGO | At acceptance |
+| 6 | Update the domain register, catalogue and accountability map (enhanced tier); close the incident | DGO | At acceptance |
 
 ## Closure criteria
 Accepted owner in role; all inherited items reassigned; MET-OWN-01 back to green.

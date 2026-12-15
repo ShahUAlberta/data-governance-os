@@ -30,6 +30,7 @@ PATTERNS = {
     "incident": r"^INC-[A-Z]{2,3}-\d{2}$",
     "policy": r"^POL-\d{2}$",
     "standard": r"^STD-[A-Z]{2,3}-\d{2}$",
+    "procedure": r"^PRC-[A-Z]{2,3}-\d{2}$",
 }
 STALE_DAYS = 180
 
@@ -49,6 +50,7 @@ def catalogue():
         "incidents": load("incidents")["incidents"],
         "policies": pol["policies"],
         "standards": pol.get("standards", []),
+        "procedures": pol.get("procedures", []),
     }
 
 
@@ -74,6 +76,12 @@ def validate(c) -> int:
     inc_ids = check_ids(c["incidents"], "incident")
     pol_ids = check_ids(c["policies"], "policy")
     std_ids = check_ids(c["standards"], "standard")
+    prc_ids = check_ids(c["procedures"], "procedure")
+
+    for p in c["policies"]:
+        for s in p.get("standards", []):
+            if s not in std_ids:
+                errors.append(f"{p['id']}: unknown standard {s}")
 
     for r in c["requirements"]:
         if r["framework"] not in fw:
@@ -97,6 +105,8 @@ def validate(c) -> int:
             errors.append(f"{cid}: unknown policy {ct['policy']}")
         if ct.get("standard") and ct["standard"] not in std_ids:
             errors.append(f"{cid}: unknown standard {ct['standard']}")
+        if ct.get("procedure") and ct["procedure"] not in prc_ids:
+            errors.append(f"{cid}: unknown procedure {ct['procedure']}")
         for r in ct.get("satisfies", []):
             if r not in req_ids:
                 errors.append(f"{cid}: unknown requirement {r}")
@@ -115,7 +125,7 @@ def validate(c) -> int:
         if not pb or not list(PLAYBOOKS.glob(f"{pb}*.md")):
             errors.append(f"{inc['id']}: playbook {pb} not found in {PLAYBOOKS.relative_to(ROOT)}")
 
-    for p in c["policies"] + c["standards"]:
+    for p in c["policies"] + c["standards"] + c["procedures"]:
         if p.get("path") and not (ROOT / p["path"]).exists():
             errors.append(f"{p['id']}: document {p['path']} not found")
 
@@ -126,6 +136,16 @@ def validate(c) -> int:
             lr = dt.date.fromisoformat(lr)
         if lr and (today - lr).days > STALE_DAYS:
             warnings.append(f"{f['id']}: last reviewed {lr}, older than {STALE_DAYS} days")
+        rb = f.get("review_by")
+        if isinstance(rb, str):
+            rb = dt.date.fromisoformat(rb)
+        if rb and today > rb:
+            warnings.append(f"{f['id']}: review_by date {rb} has passed")
+
+    fw_with_reqs = {r["framework"] for r in c["requirements"]}
+    for f in c["frameworks"]:
+        if f.get("applicable") and f["id"] not in fw_with_reqs:
+            warnings.append(f"{f['id']}: applicable framework has no requirements mapped")
 
     for w in warnings:
         print(f"WARN  {w}")

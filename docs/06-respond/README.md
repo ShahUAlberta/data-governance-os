@@ -13,4 +13,4 @@
 | INC-DQ-01 Critical DQ threshold breach | [PB-DQ-01](playbooks/PB-DQ-01-dq-threshold-breach.md) |
 | INC-DQ-02 Regulatory or risk report data error | [PB-DQ-02](playbooks/PB-DQ-02-regulatory-report-error.md) |
 
-Planned incident types: privacy breach (PIPEDA real risk of significant harm), unauthorised access or exfiltration, premature destruction or over-retention, lineage break, third-party data incident, model input drift, unapproved data sharing, master data duplication with customer impact, misclassification.
+Planned incident types: critical operation disrupted by data loss or corruption, privacy breach (PIPEDA real risk of significant harm), unauthorised access or exfiltration, premature destruction or over-retention, lineage break, third-party data incident, model input drift, unapproved data sharing, master data duplication with customer impact, misclassification.

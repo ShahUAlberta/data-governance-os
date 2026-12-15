@@ -4,7 +4,7 @@
 |---|---|
 | Parent policy | POL-01 §5.2 |
 | Approver | Data Owner Council |
-| Status | Draft v0.1 |
+| Status | Draft v0.2 (revised 2026-12-06) |
 | Controls | CTL-OWN-001, CTL-OWN-002 |
 
 ## 1. Role definitions and minimum requirements
@@ -15,6 +15,8 @@
 | Owner acceptance | Signed acceptance on appointment | Plus annual re-attestation |
 | Stewards per domain | ≥1 named steward | Lead steward plus element-level stewards for all CDEs |
 | Steward training | Within 90 days of appointment, refreshed every 2 years | Annually |
+| Owner and custodian training | Owners briefed on their accountabilities on appointment; custodians trained on the controls they operate (STD-GOV-04, planned) | Refreshed annually, with completion reported to the Data Owner Council |
+| Accountability map | Owner accountabilities recorded in the ownership register | A responsibility map linking each senior leader to the data domains and data risks they answer for, kept current with role changes |
 | Vacancy handling | Interim owner named within 10 business days | Within 5 business days, with an automatic HR-triggered alert |
 | Objectives | Data accountabilities documented in role description | Included in performance scorecard |
 
@@ -25,6 +27,7 @@
 4. Approve access and sharing for the domain's data where not delegated.
 5. Accept, or escalate, data risk for the domain.
 6. Attend the Data Owner Council, or delegate per its terms of reference.
+7. Identify which critical operations depend on the domain's critical data, and confirm the mapping at least annually (supports OSFI E-21 §3.1).
 
 ## 3. Steward responsibilities
 1. Maintain definitions and metadata in the catalogue.

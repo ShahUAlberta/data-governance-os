@@ -4,9 +4,9 @@
 |---|---|
 | Owner | Chief Data Officer |
 | Approver | Board Risk Committee |
-| Status | Draft v0.1 |
+| Status | Draft v0.2 (revised 2026-12-06 after roadmap validation review) |
 | Review cycle | Every 2 years, or on material regulatory change |
-| Satisfies | REQ-OSFI-E21-4.7-01, REQ-OSFI-E21-1.2-01, REQ-BCBS239-P1-01, REQ-NISTPF-GVPO-01, REQ-DMBOK-DG-01 |
+| Satisfies | REQ-OSFI-E21-4.7-01, REQ-OSFI-E21-1.2-01, REQ-BCBS239-P1-01, REQ-NISTPF-GVPO-01, REQ-DMBOK-DG-01, REQ-OSFI-CG-II-01, REQ-OSFI-CG-II-02 |
 
 ## 1. Purpose
 Establish how [Institution] governs data as a strategic asset and manages data risk, so that data is trustworthy, protected, used appropriately and compliant with legal and regulatory obligations.
@@ -25,14 +25,14 @@ All data created, acquired, stored, processed, shared or disposed of by [Institu
 ## 4. Accountabilities
 | Role | Accountability |
 |---|---|
-| Board Risk Committee | Approves this policy; oversees data risk within appetite |
-| Executive Risk Committee | Approves subordinate policies; receives data risk reporting; decides risk acceptance beyond council authority |
-| Chief Data Officer | Owns the framework; chairs the Data Owner Council; reports on programme effectiveness |
+| Board Risk Committee | Approves this policy and the data risk appetite statement (as part of the enterprise risk appetite framework); oversees data risk against that appetite |
+| Executive Risk Committee | Approves subordinate policies and the data risk strategy; receives data risk reporting; decides risk acceptance beyond council authority |
+| Chief Data Officer | Owns the framework, the data risk strategy and the programme that delivers it; chairs the Data Owner Council; reports on programme effectiveness |
 | Data Owner Council | Approves standards; resolves cross-domain issues; accepts data risk within delegated authority |
 | Data owners | Accountable for the quality, protection and appropriate use of data in their domain |
 | Data stewards | Operate governance processes for assigned data elements |
 | Data custodians | Operate technical controls in line with owner requirements |
-| Operational Risk (2nd line) | Independent oversight and challenge of data risk |
+| Operational Risk (2nd line) | Independent oversight and challenge of data risk. Its challenge role is kept separate from the CDO's delivery role: it reports through the CRO (or equivalent), not the CDO, wherever the Data Governance Office sits |
 | Internal Audit (3rd line) | Independent assurance over this framework |
 
 ## 5. Mandatory requirements
@@ -42,12 +42,18 @@ All data created, acquired, stored, processed, shared or disposed of by [Institu
 5.4 Data risks are assessed and recorded in the operational risk system of record.
 5.5 Data incidents are reported and managed per the data incident standard.
 5.6 Exceptions to this policy require a time-bound, documented exception approved per §6.
+5.7 A data risk management strategy and a programme to deliver it are approved, resourced and reviewed at least annually. *(Control planned: data risk release.)*
+5.8 Data architecture and infrastructure for critical data can collect, aggregate, trace the lineage of and report that data across the enterprise (STD-ARC-01). *(Control planned: data risk release for principles; lineage release for full lineage.)*
+5.9 Data is classified by sensitivity and protected in line with its classification across its lifecycle (POL-04). *(Control planned: classification and security release.)*
+5.10 Data incidents, including privacy breaches, are escalated and responded to under the data incident standard (STD-GOV-03), with severity-based timelines. *(Control planned: data risk release.)*
+5.11 Everyone who manages or oversees data, including owners, stewards and custodians, completes role-based training (STD-GOV-04). *(Control planned: data risk release; stewards already covered by CTL-OWN-002.)*
+5.12 Critical data is mapped to the critical operations it supports, so that data loss and corruption are considered when setting disruption tolerances. *(Control planned: data risk release.)*
 
 ## 6. Exceptions
 Exceptions are requested through the DGO, risk-assessed, approved by the data owner and the CDO (or the Executive Risk Committee if beyond appetite), limited to 12 months, and tracked to closure.
 
 ## 7. Monitoring and reporting
-The CDO reports programme KPIs and data KRIs quarterly to the Executive Risk Committee and annually to the Board Risk Committee (MET-GOV-01, MET-OWN-01, MET-DQ-01, MET-DQ-04).
+Data risk is measured against the approved appetite. The CDO reports programme KPIs and data KRIs quarterly to the Executive Risk Committee and annually to the Board Risk Committee (MET-GOV-01, MET-GOV-03, MET-GOV-04, MET-OWN-01, MET-DQ-01, MET-DQ-04).
 
 ## 8. Related documents
-POL-02 to POL-10; STD-GOV-01; STD-OWN-01; STD-DQ-01; STD-MDL-01.
+POL-02 to POL-10; STD-GOV-01; STD-GOV-03; STD-GOV-04; STD-ARC-01; STD-OWN-01; STD-DQ-01; STD-MDL-01. Standards marked planned in [catalogue/policies.yaml](../../../catalogue/policies.yaml) are not yet written.
