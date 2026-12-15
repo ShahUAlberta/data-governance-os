@@ -1,0 +1,5 @@
+leader_role,leader_name,effective_from,data_domains,data_risks,controls,bodies,delegate,acceptance_ref,last_confirmed
+EVP Retail Banking,[name],2026-01-15,Customer; Deposits,DR-0012; DR-0019,CTL-OWN-001; CTL-DQ-002,Data Owner Council (voting),VP Retail Operations,ACC-2026-003,2026-11-30
+Chief Financial Officer,[name],2025-06-01,Finance and General Ledger; Regulatory Reporting,DR-0004,CTL-DQ-003,Data Owner Council (voting),VP Financial Reporting,ACC-2026-001,2026-11-30
+Chief Risk Officer,[name],2024-09-01,Credit Risk; Market and Liquidity Risk,DR-0007; DR-0008,CTL-AIM-001,Data Owner Council (voting); Executive Risk Committee (chair),VP Enterprise Risk,ACC-2026-002,2026-11-30
+Chief Data Officer,[name],2026-03-01,(none: framework owner),DR-0001,CTL-GOV-001; CTL-GOV-002,Data Owner Council (chair),Head of Data Governance,n/a,2026-11-30

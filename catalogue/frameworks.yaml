@@ -69,7 +69,7 @@ frameworks:
     url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/corporate-governance-guideline-2018
     notes: "Published 2018-09-30. The board approves the risk appetite framework and significant policies; senior management runs operations within delegated authority and answers for the effectiveness of risk management. OSFI postponed a draft replacement (Corporate Governance and Accountability Guideline) in August 2025 and consulted on a Senior Leader Accountability regime from 2026-01-29 to 2026-10-31; watch for the final regime."
     review_by: 2027-06-30
-    last_reviewed: 2026-12-06
+    last_reviewed: 2026-12-15
 
   - id: OSFI-IS
     name: "Integrity and Security Guideline"

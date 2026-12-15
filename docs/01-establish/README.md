@@ -9,7 +9,8 @@
 | Operating model decision record (choice, second-line independence) | draft | [operating-model-decision-record.md](operating-model-decision-record.md) |
 | Governance bodies and decision rights | draft | [STD-GOV-01](../02-define/standards/STD-GOV-01-bodies-decision-rights.md) |
 | Data Owner Council | draft | [data-owner-council.md](data-owner-council.md) |
-| Roles and RACI (owner, steward, custodian, DGO) | in STD-OWN-01 | [STD-OWN-01](../02-define/standards/STD-OWN-01-ownership-stewardship.md) |
+| Roles and RACI (all roles, all lifecycle stages) | draft | [raci.md](raci.md); role definitions in [STD-OWN-01](../02-define/standards/STD-OWN-01-ownership-stewardship.md) |
+| Accountability map per senior leader (enhanced) | draft | [raci.md §5](raci.md#5-accountability-map-enhanced-tier), [template](../../templates/accountability-map.csv) |
 | Critical data domain register | planned | `templates/domain-register.csv` |
 
 **Minimum viable:** sponsor named, council chartered, owners accepted for the domains that feed regulatory reporting.
