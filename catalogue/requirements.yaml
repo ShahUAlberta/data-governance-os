@@ -17,6 +17,16 @@ requirements:
     ref: "s.4.7 Data risk management"
     domain: DQ
     summary: "Keep data accurate, complete and fit for its intended use, with processes to detect and fix quality problems."
+  - id: REQ-OSFI-E21-4.7-04
+    framework: OSFI-E21
+    ref: "s.4.7 Data risk management (framework, strategy and programme)"
+    domain: GOV
+    summary: "Have a data risk management framework, strategy and programme, consistent with the operational risk framework, giving particular attention to data that supports critical operations, decision-making, personal information and proprietary information."
+  - id: REQ-OSFI-E21-2.2-01
+    framework: OSFI-E21
+    ref: "s.2.2 Operational risk appetite"
+    domain: GOV
+    summary: "Set an operational risk appetite, including data risk, with limits that are monitored and normally sit below the disruption tolerances for critical operations."
   - id: REQ-OSFI-E21-1.2-01
     framework: OSFI-E21
     ref: "s.1.2–1.4 Governance (business functions, oversight, assurance)"

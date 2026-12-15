@@ -1,0 +1,59 @@
+# Data Risk Appetite Statement: template
+
+> Replace text in [brackets]. Approved by the [Board Risk Committee] under POL-02 §5, at least annually, as part of or consistent with the enterprise risk appetite framework. KRI thresholds below are DGOS starting points; the [Executive Risk Committee] approves the calibrated values (STD-GOV-01 §3).
+
+| Field | Value |
+|---|---|
+| Version and date | [v1.0, YYYY-MM-DD] |
+| Approved by | [Board Risk Committee], [date, minute reference] |
+| Proposed by | [Chief Data Officer], challenged by [Operational Risk] |
+| Next review | [YYYY-MM-DD] |
+| Tier | [Baseline / Enhanced] |
+
+## 1. Overall statement
+[Institution] relies on accurate, complete, timely and protected data to serve customers, run its critical operations, make decisions and meet its regulatory reporting obligations. It has a **low** appetite for data risk that could harm customers, misstate regulatory or board reports, or disrupt a critical operation beyond its tolerance. It accepts **moderate** data risk in non-critical data where the cost of control outweighs the harm, provided the risk is owned, assessed and visible.
+
+## 2. Appetite by category
+
+Appetite levels: **Low** (avoid; act at once on any breach), **Moderate** (accept within limits, with active treatment), **Higher** (accept, monitor).
+
+| POL-02 category | Appetite | Statement (edit to fit) | KRIs (DGOS ID) |
+|---|---|---|---|
+| 1 Quality | Low for CDEs; moderate elsewhere | Critical data meets owner-approved quality thresholds; quality failures in regulatory reports are not tolerated | MET-DQ-01, MET-DQ-03, MET-DQ-04 |
+| 2 Accountability | Low | Every critical domain has an accepted, in-role owner | MET-OWN-01 |
+| 3 Availability and loss | Low for data supporting critical operations | Data supporting a critical operation can be restored within that operation's disruption tolerance | Planned: critical operations mapping metric (v0.3 piece 2) |
+| 4 Integrity | Low | Unauthorised change to critical data is prevented or detected | Planned (v0.3 piece 2; v0.7) |
+| 5 Confidentiality and privacy | Low | No privacy breach with real risk of significant harm through a control failure we could have prevented | Planned: data incidents and privacy breach metrics (v0.3 pieces 3 and 4) |
+| 6 Traceability and aggregation | Low for critical reports; moderate elsewhere | Critical reports can be traced to source and aggregated on demand | Planned (v0.5) |
+| 7 Inappropriate use | Low | Data is used only for its approved purpose and fitness | MET-AIM-01 for model data; more planned (v0.4, v0.6) |
+| 8 Third-party data | Moderate | Third parties holding critical data are under contract terms that protect it | Planned (v0.8) |
+| 9 Retention and disposal | Moderate | Data is kept and disposed of on the approved schedule | Planned (v0.7) |
+| All | Low | Data risk is assessed and findings are fixed on time | MET-GOV-03, MET-GOV-04 |
+
+## 3. KRI limits
+
+Amber is the early warning trigger and red is outside appetite. A red KRI is escalated to the ERC within 10 business days (POL-02 §6.4). The default thresholds come from `catalogue/metrics.yaml`; calibrate them here.
+
+| KRI | Name | Amber (trigger) | Red (limit) | Calibrated value | Owner |
+|---|---|---|---|---|---|
+| MET-OWN-01 | Ownership coverage | < 100% | < 95% | [ ] | [CDO] |
+| MET-DQ-01 | CDE quality score | < 98% | < 95% | [ ] | [Data owners] |
+| MET-DQ-03 | DQ issue ageing | 1–3 | > 3 | [ ] | [Data owners] |
+| MET-DQ-04 | Regulatory report restatements | 1 | > 1 | [ ] | [CFO / CRO] |
+| MET-GOV-03 | Data risk assessment currency | < 100% | < 90% | [ ] | [DGO] |
+| MET-GOV-04 | Overdue data-related findings | 1–2 | > 2 | [ ] | [DGO] |
+
+For data supporting a critical operation, set limits so they are reached before the operation's disruption tolerance would be (POL-02 §5.4).
+
+## 4. Enhanced tier: limits by business unit
+Complete for at least categories 1, 3, 5 and 6.
+
+| Business unit or legal entity | Category | KRI | Red limit | Notes |
+|---|---|---|---|---|
+| [Retail Banking] | 1 Quality | MET-DQ-01 | [ ] | [ ] |
+| [Wealth] | 5 Confidentiality and privacy | [planned] | [ ] | [ ] |
+
+## 5. Reporting
+- **Baseline:** quarterly KRI report to the ERC after Operational Risk review; annual data risk report to the BRC.
+- **Enhanced:** quarterly KRI report to both the ERC and the BRC.
+- The board summary uses MET-GOV-06 (data KRIs within appetite) as the headline measure.

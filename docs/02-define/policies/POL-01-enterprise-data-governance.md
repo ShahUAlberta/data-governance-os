@@ -42,7 +42,7 @@ All data created, acquired, stored, processed, shared or disposed of by [Institu
 5.4 Data risks are assessed and recorded in the operational risk system of record.
 5.5 Data incidents are reported and managed per the data incident standard.
 5.6 Exceptions to this policy require a time-bound, documented exception approved per §6.
-5.7 A data risk management strategy and a programme to deliver it are approved, resourced and reviewed at least annually. *(Control planned: data risk release.)*
+5.7 A data risk management strategy and a programme to deliver it are approved, resourced and reviewed at least annually, alongside the board-approved data risk appetite (POL-02, CTL-GOV-005).
 5.8 Data architecture and infrastructure for critical data can collect, aggregate, trace the lineage of and report that data across the enterprise (STD-ARC-01). *(Control planned: data risk release for principles; lineage release for full lineage.)*
 5.9 Data is classified by sensitivity and protected in line with its classification across its lifecycle (POL-04). *(Control planned: classification and security release.)*
 5.10 Data incidents, including privacy breaches, are escalated and responded to under the data incident standard (STD-GOV-03), with severity-based timelines. *(Control planned: data risk release.)*

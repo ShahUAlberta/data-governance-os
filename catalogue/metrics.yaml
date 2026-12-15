@@ -45,6 +45,24 @@ metrics:
     cadence: quarterly
     audience: Executive Risk Committee
 
+  - id: MET-GOV-06
+    name: Data KRIs within appetite
+    kind: KRI
+    formula: "KRIs in the approved data risk appetite statement at green or amber at period end / total KRIs in the statement"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=85%", red: "<85%"}
+    cadence: quarterly
+    audience: Board Risk Committee
+
+  - id: MET-GOV-07
+    name: Appetite breach escalation timeliness
+    kind: KPI
+    formula: "KRI red breaches escalated to the ERC within 10 business days / KRI red breaches in period (100% if none)"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
   - id: MET-OWN-01
     name: Ownership coverage
     kind: KRI

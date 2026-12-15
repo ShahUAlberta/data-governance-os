@@ -9,6 +9,7 @@
 | [Stakeholder interview guide](dg-charter.md#appendix-a-stakeholder-interview-guide) (charter appendix A) | 00 Start here | draft |
 | [Critical data domain register (CSV)](domain-register.csv) | 01 Establish | draft |
 | [CDE inventory (CSV)](cde-inventory.csv) | 03 Implement | draft |
+| [Data risk appetite statement](data-risk-appetite-statement.md) | 05 Monitor | draft |
 | Policy shell | 02 Define | planned |
 | Council agenda and decision log | 04 Operate | planned |
 | Incident report and post-incident review | 06 Respond | planned |

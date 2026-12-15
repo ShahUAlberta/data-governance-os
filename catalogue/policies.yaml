@@ -9,7 +9,8 @@ policies:
   - id: POL-02
     title: Data Risk Management Policy
     approver: Executive Risk Committee
-    status: planned
+    status: draft
+    path: docs/02-define/policies/POL-02-data-risk-management.md
     standards: [STD-GOV-02]
   - id: POL-03
     title: Data Quality Policy
@@ -55,7 +56,8 @@ standards:
     path: docs/02-define/standards/STD-GOV-01-bodies-decision-rights.md
   - id: STD-GOV-02
     title: Data Risk Assessment Standard
-    status: planned
+    status: draft
+    path: docs/02-define/standards/STD-GOV-02-data-risk-assessment.md
   - id: STD-OWN-01
     title: Data Ownership and Stewardship Standard
     status: draft

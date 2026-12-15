@@ -1,9 +1,11 @@
 audience,metric,name,kind,formula,target,green,amber,red,cadence,controls,control_owners,value,rag,trend,commentary
+Board Risk Committee,MET-GOV-06,Data KRIs within appetite,KRI,KRIs in the approved data risk appetite statement at green or amber at period end / total KRIs in the statement,100%,100%,>=85%,<85%,quarterly,CTL-GOV-005; CTL-GOV-006,Chief Data Officer; Head of Data Governance,,,,
 Executive Risk Committee,MET-DQ-04,Regulatory report restatements,KRI,"Regulatory submissions resubmitted or corrected due to data errors, rolling 12 months",0,0,1,>1,quarterly,CTL-DQ-003,Report Owner,,,,
-Executive Risk Committee,MET-GOV-01,Policy currency,KPI,Data policies and standards within review cycle / total approved,100%,>=100%,>=90%,<90%,quarterly,CTL-GOV-001,Chief Data Officer,,,,
+Executive Risk Committee,MET-GOV-01,Policy currency,KPI,Data policies and standards within review cycle / total approved,100%,>=100%,>=90%,<90%,quarterly,CTL-GOV-001; CTL-GOV-005,Chief Data Officer,,,,
 Executive Risk Committee,MET-GOV-03,Data risk assessment currency,KRI,Critical data domains with a data risk assessment recorded in the operational risk system within the last 12 months / total critical domains,100%,100%,>=90%,<90%,quarterly,CTL-GOV-003,Data Owner,,,,
 Executive Risk Committee,MET-GOV-04,Overdue data-related findings,KRI,"Open data-related internal audit, second-line and regulatory findings past their agreed remediation date",0,0,1-2,>2,quarterly,CTL-GOV-002,Head of Data Governance,,,,
 Executive Risk Committee,MET-GOV-05,Charter objectives on track,KPI,Charter objectives rated on track by the DGO at quarter end / total active charter objectives,>=80%,>=80%,>=60%,<60%,quarterly,CTL-GOV-004,Chief Data Officer,,,,
+Executive Risk Committee,MET-GOV-07,Appetite breach escalation timeliness,KPI,KRI red breaches escalated to the ERC within 10 business days / KRI red breaches in period (100% if none),100%,100%,>=90%,<90%,quarterly,CTL-GOV-006,Head of Data Governance,,,,
 Model Risk Committee,MET-AIM-01,Model data fitness coverage,KPI,In-scope models with a current data fitness assessment / in-scope models,100%,100%,>=90%,<90%,quarterly,CTL-AIM-001,Model Owner,,,,
 Data Owner Council,MET-DQ-03,DQ issue ageing,KRI,Open high/critical DQ issues past SLA,0,0,1-3,>3,weekly,CTL-DQ-002,Data Owner,,,,
 Data Owner Council,MET-GOV-02,Council decision throughput,KPI,Council actions closed by due date / actions due in period,>=85%,>=85%,>=70%,<70%,quarterly,CTL-GOV-002,Head of Data Governance,,,,

@@ -19,8 +19,10 @@ Keep policies short (principles, accountabilities, mandatory outcomes) and put t
 | ID | Title | Status |
 |---|---|---|
 | [POL-01](policies/POL-01-enterprise-data-governance.md) | Enterprise Data Governance Policy | draft |
+| [POL-02](policies/POL-02-data-risk-management.md) | Data Risk Management Policy | draft |
 | [POL-03](policies/POL-03-data-quality.md) | Data Quality Policy | draft |
 | [STD-GOV-01](standards/STD-GOV-01-bodies-decision-rights.md) | Data Governance Bodies and Decision Rights Standard | draft |
+| [STD-GOV-02](standards/STD-GOV-02-data-risk-assessment.md) | Data Risk Assessment Standard | draft |
 | [STD-MDL-01](standards/STD-MDL-01-cde-identification.md) | CDE Identification and Inventory Standard | draft |
 | [STD-OWN-01](standards/STD-OWN-01-ownership-stewardship.md) | Data Ownership and Stewardship Standard | draft |
 | [STD-DQ-01](standards/STD-DQ-01-data-quality-cde.md) | Data Quality Standard for CDEs | draft |

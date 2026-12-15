@@ -42,17 +42,19 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
-| REQ-OSFI-CG-II-01 | s.II The Board of Directors (role of the board); s.III Risk Governance | The board approves and oversees the institution's significant policies and frameworks, including the risk appetite framework, which senior management then puts into effect. | CTL-GOV-001 | POL-01 | MET-GOV-01 |  |
-| REQ-OSFI-CG-II-02 | s.II The Board and Senior Management; s.V Supervision | Senior management runs operations within authority delegated by the board and is accountable for operational policies and for how well risk is managed. | CTL-GOV-002; CTL-GOV-004; CTL-OWN-001 | POL-01 | MET-GOV-02; MET-GOV-04; MET-GOV-05; MET-OWN-01 | INC-OWN-01 |
+| REQ-OSFI-CG-II-01 | s.II The Board of Directors (role of the board); s.III Risk Governance | The board approves and oversees the institution's significant policies and frameworks, including the risk appetite framework, which senior management then puts into effect. | CTL-GOV-001; CTL-GOV-005 | POL-01; POL-02 | MET-GOV-01; MET-GOV-06 |  |
+| REQ-OSFI-CG-II-02 | s.II The Board and Senior Management; s.V Supervision | Senior management runs operations within authority delegated by the board and is accountable for operational policies and for how well risk is managed. | CTL-GOV-002; CTL-GOV-006; CTL-GOV-004; CTL-OWN-001 | POL-01; POL-02 | MET-GOV-02; MET-GOV-04; MET-GOV-05; MET-GOV-06; MET-GOV-07; MET-OWN-01 | INC-OWN-01 |
 
 ## Guideline E-21: Operational Risk Management and Resilience
 
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
-| REQ-OSFI-E21-1.2-01 | s.1.2–1.4 Governance (business functions, oversight, assurance) | Operate data risk under clear three-lines roles: first line owns the risk, second line oversees independently, third line provides assurance. | CTL-GOV-002; CTL-GOV-003; CTL-OWN-001 | POL-01 | MET-GOV-02; MET-GOV-03; MET-GOV-04; MET-OWN-01 | INC-OWN-01 |
-| REQ-OSFI-E21-4.7-01 | s.4.7 Data risk management | Manage data risk as part of the operational risk framework, across the whole data lifecycle (collection, storage, processing, use, sharing, disposal). | CTL-GOV-001; CTL-GOV-003 | POL-01 | MET-GOV-01; MET-GOV-03 |  |
+| REQ-OSFI-E21-1.2-01 | s.1.2–1.4 Governance (business functions, oversight, assurance) | Operate data risk under clear three-lines roles: first line owns the risk, second line oversees independently, third line provides assurance. | CTL-GOV-002; CTL-GOV-003; CTL-GOV-006; CTL-OWN-001 | POL-01; POL-02 | MET-GOV-02; MET-GOV-03; MET-GOV-04; MET-GOV-06; MET-GOV-07; MET-OWN-01 | INC-OWN-01 |
+| REQ-OSFI-E21-2.2-01 | s.2.2 Operational risk appetite | Set an operational risk appetite, including data risk, with limits that are monitored and normally sit below the disruption tolerances for critical operations. | CTL-GOV-005; CTL-GOV-006 | POL-02 | MET-GOV-01; MET-GOV-06; MET-GOV-07 |  |
+| REQ-OSFI-E21-4.7-01 | s.4.7 Data risk management | Manage data risk as part of the operational risk framework, across the whole data lifecycle (collection, storage, processing, use, sharing, disposal). | CTL-GOV-001; CTL-GOV-003; CTL-GOV-005 | POL-01; POL-02 | MET-GOV-01; MET-GOV-03; MET-GOV-06 |  |
 | REQ-OSFI-E21-4.7-02 | s.4.7 Data risk management | Assign clear accountability for data, so that someone answers for the risk and quality of each important data set. | CTL-OWN-001; CTL-OWN-002 | POL-01 | MET-OWN-01; MET-OWN-02 | INC-OWN-01 |
 | REQ-OSFI-E21-4.7-03 | s.4.7 Data risk management | Keep data accurate, complete and fit for its intended use, with processes to detect and fix quality problems. | CTL-DQ-001; CTL-DQ-002 | POL-03 | MET-DQ-01; MET-DQ-02; MET-DQ-03 | INC-DQ-01; INC-DQ-02 |
+| REQ-OSFI-E21-4.7-04 | s.4.7 Data risk management (framework, strategy and programme) | Have a data risk management framework, strategy and programme, consistent with the operational risk framework, giving particular attention to data that supports critical operations, decision-making, personal information and proprietary information. | CTL-GOV-005; CTL-GOV-006 | POL-02 | MET-GOV-01; MET-GOV-06; MET-GOV-07 |  |
 
 ## Guideline E-23: Model Risk Management (2027)
 
@@ -74,6 +76,8 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 | CTL-GOV-001 | Board-approved data governance policy in force and reviewed on cycle | directive | Chief Data Officer | annual | REQ-OSFI-E21-4.7-01, REQ-BCBS239-P1-01, REQ-NISTPF-GVPO-01, REQ-DMBOK-DG-01, REQ-OSFI-CG-II-01 |
 | CTL-GOV-002 | Data Owner Council meets on schedule with quorum and tracked decisions | directive | Head of Data Governance | quarterly | REQ-OSFI-E21-1.2-01, REQ-BCBS239-P1-01, REQ-DMBOK-DG-01, REQ-OSFI-CG-II-02 |
 | CTL-GOV-003 | Data risks for each critical data domain assessed and recorded in the operational risk system of record | detective | Data Owner | annual | REQ-OSFI-E21-4.7-01, REQ-OSFI-E21-1.2-01 |
+| CTL-GOV-005 | Data risk appetite statement approved by the board and data risk strategy approved by the ERC, both reviewed annually | directive | Chief Data Officer | annual | REQ-OSFI-CG-II-01, REQ-OSFI-E21-2.2-01, REQ-OSFI-E21-4.7-04, REQ-OSFI-E21-4.7-01 |
+| CTL-GOV-006 | Data KRIs monitored against appetite, with breaches escalated on time | detective | Head of Data Governance | quarterly | REQ-OSFI-E21-2.2-01, REQ-OSFI-E21-4.7-04, REQ-OSFI-E21-1.2-01, REQ-OSFI-CG-II-02 |
 | CTL-GOV-004 | Data governance charter approved, sponsored and reviewed annually | directive | Chief Data Officer | annual | REQ-OSFI-CG-II-02, REQ-DMBOK-DG-01 |
 | CTL-OWN-001 | Every critical data domain has a named, accepted data owner | preventive | Head of Data Governance | quarterly | REQ-OSFI-E21-4.7-02, REQ-PIPEDA-4.1-01, REQ-NISTCSF2-GVRR-01, REQ-OSFI-E21-1.2-01, REQ-OSFI-CG-II-02 |
 | CTL-OWN-002 | Data stewards assigned and trained for every critical data element | preventive | Data Owner | semi-annual | REQ-OSFI-E21-4.7-02, REQ-NISTCSF2-GVRR-01 |

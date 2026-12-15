@@ -34,16 +34,46 @@ controls:
     title: Data risks for each critical data domain assessed and recorded in the operational risk system of record
     domain: GOV
     type: detective
-    policy: POL-01
+    policy: POL-02
     standard: STD-GOV-02
     owner_role: Data Owner
     frequency: annual
     status: review
-    test: "For a sample of critical data domains, confirm a data risk assessment dated within the last 12 months is recorded in the operational risk system, with inherent and residual ratings, linked controls and second-line challenge evidenced; confirm material changes triggered a reassessment."
+    test: "For a sample of critical data domains, confirm a data risk assessment dated within the last 12 months is recorded in the operational risk system using the STD-GOV-02 method, with inherent and residual ratings per data risk category, linked controls, a comparison to appetite and second-line challenge evidenced; confirm STD-GOV-02 §6 triggers led to a reassessment."
     evidence: ["Operational risk system extract (RCSA or risk register)", "Second-line challenge records"]
     metrics: [MET-GOV-03]
     incident_types: []
     satisfies: [REQ-OSFI-E21-4.7-01, REQ-OSFI-E21-1.2-01]
+
+  - id: CTL-GOV-005
+    title: Data risk appetite statement approved by the board and data risk strategy approved by the ERC, both reviewed annually
+    domain: GOV
+    type: directive
+    policy: POL-02
+    standard: STD-GOV-02
+    owner_role: Chief Data Officer
+    frequency: annual
+    status: review
+    test: "Confirm the data risk appetite statement was approved by the Board Risk Committee (or approved as part of the enterprise risk appetite framework) within the last 12 months, covers every data risk category in POL-02 §4 with a KRI or a reason why none applies, and sets limits below the disruption tolerances of the critical operations it touches. Confirm the ERC approved the data risk strategy and programme within the last 12 months, with named resources and milestones."
+    evidence: ["BRC minutes approving the appetite statement", "Appetite statement with version and KRI table", "ERC minutes approving the data risk strategy"]
+    metrics: [MET-GOV-06, MET-GOV-01]
+    incident_types: []
+    satisfies: [REQ-OSFI-CG-II-01, REQ-OSFI-E21-2.2-01, REQ-OSFI-E21-4.7-04, REQ-OSFI-E21-4.7-01]
+
+  - id: CTL-GOV-006
+    title: Data KRIs monitored against appetite, with breaches escalated on time
+    domain: GOV
+    type: detective
+    policy: POL-02
+    standard: STD-GOV-02
+    owner_role: Head of Data Governance
+    frequency: quarterly
+    status: review
+    test: "For the last two quarters, confirm every KRI in the appetite statement was measured and reported to the ERC; for each KRI at red (outside appetite), confirm escalation to the ERC within 10 business days, a named owner and remediation plan, and that the BRC was informed where the breach lasted more than one quarter. Confirm Operational Risk reviewed the KRI report before it went to the ERC."
+    evidence: ["Quarterly ERC data risk report", "Escalation records and ERC minutes", "Operational Risk review sign-off"]
+    metrics: [MET-GOV-06, MET-GOV-07]
+    incident_types: []
+    satisfies: [REQ-OSFI-E21-2.2-01, REQ-OSFI-E21-4.7-04, REQ-OSFI-E21-1.2-01, REQ-OSFI-CG-II-02]
 
   - id: CTL-GOV-004
     title: Data governance charter approved, sponsored and reviewed annually
