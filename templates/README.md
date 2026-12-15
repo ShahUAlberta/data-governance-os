@@ -12,4 +12,5 @@
 | Policy shell | 02 Define | planned |
 | Council agenda and decision log | 04 Operate | planned |
 | Incident report and post-incident review | 06 Respond | planned |
-| Maturity assessment workbook | 07 Improve | planned |
+| [Maturity self-check (generated, short form)](../docs/generated/maturity-selfcheck.csv) | 07 Improve | draft |
+| Maturity assessment workbook (full) | 07 Improve | planned (v0.9) |

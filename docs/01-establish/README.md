@@ -11,6 +11,8 @@
 | Data Owner Council | draft | [data-owner-council.md](data-owner-council.md) |
 | Roles and RACI (all roles, all lifecycle stages) | draft | [raci.md](raci.md); role definitions in [STD-OWN-01](../02-define/standards/STD-OWN-01-ownership-stewardship.md) |
 | Accountability map per senior leader (enhanced) | draft | [raci.md §5](raci.md#5-accountability-map-enhanced-tier), [template](../../templates/accountability-map.csv) |
+| Programme scorecard and funding note | draft | [scorecard](../generated/scorecard.md) (generated), [funding note](operating-model.md#funding-note) |
+| Maturity self-check (short form) | draft | [self-check](../generated/maturity-selfcheck.md) (generated) |
 | Critical data domain register | draft | [template](../../templates/domain-register.csv); rules in [STD-MDL-01 §1](../02-define/standards/STD-MDL-01-cde-identification.md) |
 
 **Minimum viable:** sponsor named, council chartered, owners accepted for the domains that feed regulatory reporting.

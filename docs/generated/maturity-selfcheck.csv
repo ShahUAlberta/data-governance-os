@@ -1,0 +1,12 @@
+question,domain,control,question_text,standard,evidence,metrics,rating_0_4,evidence_reference,notes
+Q01,GOV,CTL-GOV-001,Board-approved data governance policy in force and reviewed on cycle?,STD-GOV-01,Committee minutes; Policy register entry,MET-GOV-01 Policy currency,,,
+Q02,GOV,CTL-GOV-002,Data Owner Council meets on schedule with quorum and tracked decisions?,STD-GOV-01,Agendas; Decision log; Action tracker,MET-GOV-02 Council decision throughput; MET-GOV-04 Overdue data-related findings,,,
+Q03,GOV,CTL-GOV-003,Data risks for each critical data domain assessed and recorded in the operational risk system of record?,STD-GOV-02,Operational risk system extract (RCSA or risk register); Second-line challenge records,MET-GOV-03 Data risk assessment currency,,,
+Q04,GOV,CTL-GOV-004,"Data governance charter approved, sponsored and reviewed annually?",STD-GOV-01,Committee minutes approving the charter; Signed charter; Quarterly progress reports,MET-GOV-05 Charter objectives on track,,,
+Q05,OWN,CTL-OWN-001,"Every critical data domain has a named, accepted data owner?",STD-OWN-01,Data domain register; Signed owner acceptances; Council decision log entry for the annual register review,MET-OWN-01 Ownership coverage,,,
+Q06,OWN,CTL-OWN-002,Data stewards assigned and trained for every critical data element?,STD-OWN-01,CDE inventory; LMS training records,MET-OWN-02 Stewardship coverage,,,
+Q07,MDL,CTL-MDL-001,"Critical data elements identified, inventoried and described?",STD-MDL-01,CDE inventory export; Business glossary,MET-MDL-01 CDE documentation completeness,,,
+Q08,DQ,CTL-DQ-001,Automated data quality rules run on every CDE against approved thresholds?,STD-DQ-01,DQ tool rule catalogue; Run logs; Threshold approvals,MET-DQ-01 CDE quality score; MET-DQ-02 DQ rule coverage,,,
+Q09,DQ,CTL-DQ-002,"Data quality issues logged, prioritised and remediated within SLA?",STD-DQ-01,Issue register; Escalation records,MET-DQ-03 DQ issue ageing,,,
+Q10,RPT,CTL-DQ-003,Regulatory and risk reports reconciled to source before submission?,STD-DQ-01,Reconciliation workpapers; Sign-off records,MET-DQ-04 Regulatory report restatements,,,
+Q11,AIM,CTL-AIM-001,Model development data assessed for fitness for use before approval?,STD-DQ-01,Model documentation; Data fitness assessment,MET-AIM-01 Model data fitness coverage,,,
