@@ -21,8 +21,8 @@ Appetite levels: **Low** (avoid; act at once on any breach), **Moderate** (accep
 |---|---|---|---|
 | 1 Quality | Low for CDEs; moderate elsewhere | Critical data meets owner-approved quality thresholds; quality failures in regulatory reports are not tolerated | MET-DQ-01, MET-DQ-03, MET-DQ-04 |
 | 2 Accountability | Low | Every critical domain has an accepted, in-role owner | MET-OWN-01 |
-| 3 Availability and loss | Low for data supporting critical operations | Data supporting a critical operation can be restored within that operation's disruption tolerance | Planned: critical operations mapping metric (v0.3 piece 2) |
-| 4 Integrity | Low | Unauthorised change to critical data is prevented or detected | Planned (v0.3 piece 2; v0.7) |
+| 3 Availability and loss | Low for data supporting critical operations | Data supporting a critical operation can be restored within that operation's disruption tolerance | MET-OPS-02, MET-OPS-01 |
+| 4 Integrity | Low | Unauthorised change to critical data is prevented or detected | MET-OPS-02 (integrity checks after restore); more planned (v0.7) |
 | 5 Confidentiality and privacy | Low | No privacy breach with real risk of significant harm through a control failure we could have prevented | Planned: data incidents and privacy breach metrics (v0.3 pieces 3 and 4) |
 | 6 Traceability and aggregation | Low for critical reports; moderate elsewhere | Critical reports can be traced to source and aggregated on demand | Planned (v0.5) |
 | 7 Inappropriate use | Low | Data is used only for its approved purpose and fitness | MET-AIM-01 for model data; more planned (v0.4, v0.6) |
@@ -40,6 +40,7 @@ Amber is the early warning trigger and red is outside appetite. A red KRI is esc
 | MET-DQ-01 | CDE quality score | < 98% | < 95% | [ ] | [Data owners] |
 | MET-DQ-03 | DQ issue ageing | 1–3 | > 3 | [ ] | [Data owners] |
 | MET-DQ-04 | Regulatory report restatements | 1 | > 1 | [ ] | [CFO / CRO] |
+| MET-OPS-02 | Critical data restore tests within tolerance | < 100% | < 90% | [ ] | [Head of Data Governance] |
 | MET-GOV-03 | Data risk assessment currency | < 100% | < 90% | [ ] | [DGO] |
 | MET-GOV-04 | Overdue data-related findings | 1–2 | > 2 | [ ] | [DGO] |
 

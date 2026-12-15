@@ -32,8 +32,8 @@ Every data risk assessment and the appetite statement use these categories. Each
 |---|---|---|---|---|
 | 1 | Quality | Data is inaccurate, incomplete, inconsistent or late for its use | DQ | POL-03, STD-DQ-01 |
 | 2 | Accountability | No one answers for a critical domain or element | OWN | STD-OWN-01 |
-| 3 | Availability and loss | Data cannot be reached, or is lost, when a critical operation needs it | OPS | v0.3 piece 2 (critical operations mapping) |
-| 4 | Integrity | Data is changed or corrupted without authorisation | OPS, CLS | v0.3 piece 2; v0.7 |
+| 3 | Availability and loss | Data cannot be reached, or is lost, when a critical operation needs it | OPS | PRC-OPS-01, CTL-OPS-001 |
+| 4 | Integrity | Data is changed or corrupted without authorisation | OPS, CLS | PRC-OPS-01 (restore integrity); v0.7 |
 | 5 | Confidentiality and privacy | Data is disclosed, accessed or used without authority, including privacy breaches | CLS, PRV | v0.3 pieces 3 and 4; v0.6; v0.7 |
 | 6 | Traceability and aggregation | Critical data cannot be traced to source or aggregated quickly and correctly | MDL, ARC, RPT | STD-MDL-01; STD-ARC-01; v0.5 |
 | 7 | Inappropriate use | Data is used outside its purpose, consent or fitness (including models and AI) | PRV, AIM | v0.4; v0.6 |
