@@ -36,6 +36,15 @@ metrics:
     cadence: quarterly
     audience: Executive Risk Committee
 
+  - id: MET-GOV-05
+    name: Charter objectives on track
+    kind: KPI
+    formula: "Charter objectives rated on track by the DGO at quarter end / total active charter objectives"
+    target: ">=80%"
+    thresholds: {green: ">=80%", amber: ">=60%", red: "<60%"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
   - id: MET-OWN-01
     name: Ownership coverage
     kind: KRI

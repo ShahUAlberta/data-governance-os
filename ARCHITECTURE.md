@@ -8,7 +8,7 @@ This document records the design decisions behind DGOS so the structure stays co
 2. **Lifecycle first, framework second.** Practitioners think in stages (set up, write rules, roll out, run, measure, fix, improve), not in regulation chapters. Frameworks are mapped *onto* the lifecycle through the crosswalk.
 3. **Proportionate.** OSFI expects practices proportional to size, complexity and risk profile. Every standard defines a *baseline* tier (any institution) and an *enhanced* tier (D-SIBs and complex institutions).
 4. **Minimum viable governance, then mature.** Each stage has a "first 90 days" path so a new office can show value quickly, plus a maturity path to world-class.
-5. **Machine-readable core, human-readable surface.** YAML is the source of truth; Markdown docs explain; generated outputs (crosswalk, coverage) are never hand-edited.
+5. **Machine-readable core, human-readable surface.** YAML is the source of truth; Markdown docs explain; generated outputs (crosswalk, scorecard, maturity self-check, coverage) are never hand-edited.
 6. **Jurisdiction packs.** The core is regulator-neutral where possible. Canadian federal (OSFI, PIPEDA), Alberta, and future packs (e.g., Ontario FSRA, US) add requirements without changing the core structure.
 7. **Continuously current.** Each framework entry carries `status`, `effective` and `last_reviewed`. Regulatory change is itself a governed process (Stage 07).
 
@@ -86,4 +86,5 @@ Where the Data Governance Office sits is a deliberate design choice (CDO in 1st 
 - Dates use ISO 8601. Canadian English spelling.
 - `status` values: `draft` → `review` → `approved` → `retired`.
 - Framework entries may carry `review_by` (ISO date): the date by which a tracked or changing framework must be checked again, typically a known trigger such as an effective date or the expected end of a consultation. The validator warns once it passes.
+- Decision records (`ODR-nn`, for example the operating model choice) are documents in `docs/01-establish/`, not catalogue entries.
 - Generated files carry a "do not edit" header.

@@ -13,5 +13,6 @@
 | Quarterly | Data Owner Council; ERC reporting; control testing | CDO / DGO | CTL-GOV-002 |
 | Semi-annual | CDE inventory and steward attestation | Owners | CTL-MDL-001, CTL-OWN-002 |
 | Annual | Policy and standard review; maturity assessment; board report | CDO | CTL-GOV-001 · MET-GOV-01 |
+| Annual | Charter review and re-approval; quarterly objective ratings | CDO | CTL-GOV-004 · MET-GOV-05 |
 
 Planned: issue management procedure, change-control integration, exception management procedure.

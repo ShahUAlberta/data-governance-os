@@ -16,6 +16,7 @@ DGOS takes a data governance specialist from *"we've been asked to start a data 
 | Setting up a Data Owner Council | [Data Owner Council playbook](docs/01-establish/data-owner-council.md) |
 | Writing or refreshing policies | [Policy architecture](docs/02-define/README.md) |
 | Preparing for an OSFI review or internal audit | [Generated crosswalk](docs/generated/crosswalk.md) |
+| Reporting programme KPIs and KRIs | [Generated scorecard](docs/generated/scorecard.md) |
 | Running BAU governance | [Operate](docs/04-operate/README.md) and [Monitor](docs/05-monitor/README.md) |
 | Handling a data incident right now | [Respond](docs/06-respond/README.md) |
 
@@ -54,7 +55,7 @@ Policy / Standard      Metric               Incident type
 POL-01 §4 / STD-OWN-01 MET-OWN-01           INC-OWN-01 → Playbook PB-OWN-01
 ```
 
-Run `python tools/dgos.py validate` and it fails on any requirement with no control, any control with no metric, and any incident with no playbook. Run `python tools/dgos.py crosswalk` to regenerate the audit-ready [crosswalk](docs/generated/crosswalk.md).
+Run `python tools/dgos.py validate` and it fails on any requirement with no control, any control with no metric, and any incident with no playbook. Run `python tools/dgos.py generate` to regenerate the audit-ready [crosswalk](docs/generated/crosswalk.md) the programme [scorecard](docs/generated/scorecard.md) and the [maturity self-check](docs/generated/maturity-selfcheck.md).
 
 ## Frameworks aligned
 

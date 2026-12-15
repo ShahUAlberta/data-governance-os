@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.2.0 (2026-12-15)
+Establish stage complete (PR #7).
+- Standards: STD-GOV-01 Data Governance Bodies and Decision Rights (bodies, minimum rules, decision rights matrix, decision log, second-line independence, escalation) and STD-MDL-01 CDE Identification and Inventory (critical domain rules, seven-criterion CDE score, designation route, minimum metadata) written and set to draft.
+- Establish documents: operating model decision record ODR-01 (hybrid, independence safeguards); full RACI across twelve roles and the seven lifecycle stages, with a one-page baseline and an enhanced domain council variant; accountability map rules; funding note (funding models, year-one cost lines, benefits case).
+- Templates: data governance charter with the stakeholder interview guide as Appendix A; domain register (8 example domains); CDE inventory; accountability map.
+- Controls and metrics: new CTL-GOV-004 (charter approved, sponsored, reviewed annually) and KPI MET-GOV-05 (charter objectives on track); CTL-OWN-001 test checks the domain register and its annual review. 11 controls, 13 metrics.
+- Tooling: `dgos.py scorecard` (programme scorecard by audience), `dgos.py selfcheck` (short maturity self-check, one question per control, with a "not yet assessable" list) and `dgos.py generate` (all generated outputs). CI checks every generated output, including new files.
+- Register: Corporate Governance entry re-checked 2026-12-15 (senior leader regime consultation closed 2026-10-31; final pending).
+
 ## v0.1.1 (2026-12-15)
 Review release: v0.1 checked against the 2026-12-06 roadmap validation research. No new lifecycle stage yet (that is v0.2).
 - Framework register: added OSFI Integrity and Security Guideline, OSFI generative and agentic AI bulletin (July 2026) and the Consumer-Driven Banking Act (tracked); refreshed B-13, B-10, Corporate Governance, E-23, BCBS 239, Bill C-36, Alberta PIPA and NIST Privacy Framework entries. Corrected E-21 §4 adherence date (2025-09-01) and E-23 section references (§D.2).

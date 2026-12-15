@@ -16,7 +16,7 @@
 | Stewards per domain | ≥1 named steward | Lead steward plus element-level stewards for all CDEs |
 | Steward training | Within 90 days of appointment, refreshed every 2 years | Annually |
 | Owner and custodian training | Owners briefed on their accountabilities on appointment; custodians trained on the controls they operate (STD-GOV-04, planned) | Refreshed annually, with completion reported to the Data Owner Council |
-| Accountability map | Owner accountabilities recorded in the ownership register | A responsibility map linking each senior leader to the data domains and data risks they answer for, kept current with role changes |
+| Accountability map | Owner accountabilities recorded in the ownership register | A responsibility map linking each senior leader to the data domains and data risks they answer for, kept current with role changes ([RACI §5](../../01-establish/raci.md#5-accountability-map-enhanced-tier)) |
 | Vacancy handling | Interim owner named within 10 business days | Within 5 business days, with an automatic HR-triggered alert |
 | Objectives | Data accountabilities documented in role description | Included in performance scorecard |
 
