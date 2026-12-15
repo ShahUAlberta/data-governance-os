@@ -7,8 +7,8 @@
 | [Accountability map (CSV)](accountability-map.csv) | 01 Establish | draft |
 | [Data governance charter](dg-charter.md) | 01 Establish | draft |
 | [Stakeholder interview guide](dg-charter.md#appendix-a-stakeholder-interview-guide) (charter appendix A) | 00 Start here | draft |
-| Critical data domain register (CSV) | 01 Establish | planned |
-| CDE inventory (CSV) | 03 Implement | planned |
+| [Critical data domain register (CSV)](domain-register.csv) | 01 Establish | draft |
+| [CDE inventory (CSV)](cde-inventory.csv) | 03 Implement | draft |
 | Policy shell | 02 Define | planned |
 | Council agenda and decision log | 04 Operate | planned |
 | Incident report and post-incident review | 06 Respond | planned |

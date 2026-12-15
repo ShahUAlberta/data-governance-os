@@ -66,7 +66,8 @@ standards:
     path: docs/02-define/standards/STD-DQ-01-data-quality-cde.md
   - id: STD-MDL-01
     title: Critical Data Element Identification and Inventory Standard
-    status: planned
+    status: draft
+    path: docs/02-define/standards/STD-MDL-01-cde-identification.md
   # Planned standards added 2026-12-06 from the roadmap validation review (gaps named in OSFI E-21 s.4.7, E-23, the OSFI AI bulletin and BCBS 239 findings).
   - id: STD-GOV-03
     title: Data Incident Management and Escalation Standard

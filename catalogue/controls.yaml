@@ -70,8 +70,8 @@ controls:
     owner_role: Head of Data Governance
     frequency: quarterly
     status: review
-    test: "Reconcile domain register to the HR directory; confirm each owner signed acceptance and is still in role."
-    evidence: ["Data domain register", "Signed owner acceptances"]
+    test: "Reconcile the domain register (STD-MDL-01 §1) to the HR directory; confirm every critical domain has exactly one owner who signed acceptance and is still in role; confirm the Data Owner Council reviewed the register within the last 12 months."
+    evidence: ["Data domain register", "Signed owner acceptances", "Council decision log entry for the annual register review"]
     metrics: [MET-OWN-01]
     incident_types: [INC-OWN-01]
     satisfies: [REQ-OSFI-E21-4.7-02, REQ-PIPEDA-4.1-01, REQ-NISTCSF2-GVRR-01, REQ-OSFI-E21-1.2-01, REQ-OSFI-CG-II-02]
