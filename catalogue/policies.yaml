@@ -77,10 +77,12 @@ standards:
     path: docs/02-define/standards/STD-GOV-03-data-incident-management.md
   - id: STD-GOV-04
     title: Data Training and Literacy Standard
-    status: planned
+    status: draft
+    path: docs/02-define/standards/STD-GOV-04-training-literacy.md
   - id: STD-ARC-01
     title: Data Architecture Principles Standard
-    status: planned
+    status: draft
+    path: docs/02-define/standards/STD-ARC-01-data-architecture-principles.md
   - id: STD-RPT-01
     title: Regulatory Reporting and End-User Computing Standard
     status: planned

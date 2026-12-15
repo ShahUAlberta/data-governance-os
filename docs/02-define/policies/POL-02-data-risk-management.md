@@ -34,7 +34,7 @@ Every data risk assessment and the appetite statement use these categories. Each
 | 2 | Accountability | No one answers for a critical domain or element | OWN | STD-OWN-01 |
 | 3 | Availability and loss | Data cannot be reached, or is lost, when a critical operation needs it | OPS | PRC-OPS-01, CTL-OPS-001 |
 | 4 | Integrity | Data is changed or corrupted without authorisation | OPS, CLS | PRC-OPS-01 (restore integrity); v0.7 |
-| 5 | Confidentiality and privacy | Data is disclosed, accessed or used without authority, including privacy breaches | CLS, PRV | v0.3 pieces 3 and 4; v0.6; v0.7 |
+| 5 | Confidentiality and privacy | Data is disclosed, accessed or used without authority, including privacy breaches | CLS, PRV | STD-GOV-03, PB-PRV-01, STD-MDL-01 §6 (interim classification); v0.6; v0.7 |
 | 6 | Traceability and aggregation | Critical data cannot be traced to source or aggregated quickly and correctly | MDL, ARC, RPT | STD-MDL-01; STD-ARC-01; v0.5 |
 | 7 | Inappropriate use | Data is used outside its purpose, consent or fitness (including models and AI) | PRV, AIM | v0.4; v0.6 |
 | 8 | Third-party data | A third party mishandles, loses or fails to return data | SHR | v0.8 |
@@ -74,4 +74,4 @@ Every data risk assessment and the appetite statement use these categories. Each
 As POL-01 §6. An exception that leaves data risk above appetite is decided by the Executive Risk Committee.
 
 ## 10. Related documents
-POL-01; STD-GOV-01; STD-GOV-02; STD-GOV-03 (planned, data incidents); [data risk appetite statement template](../../../templates/data-risk-appetite-statement.md); [RACI](../../01-establish/raci.md).
+POL-01; STD-GOV-01; STD-GOV-02; STD-GOV-03 (data incidents); STD-GOV-04 (training); STD-ARC-01 (architecture); [data risk appetite statement template](../../../templates/data-risk-appetite-statement.md); [RACI](../../01-establish/raci.md).

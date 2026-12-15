@@ -81,6 +81,15 @@ metrics:
     cadence: quarterly
     audience: Executive Risk Committee
 
+  - id: MET-GOV-10
+    name: Data role training completion
+    kind: KPI
+    formula: "Role holders in STD-GOV-04 s.1 (excluding stewards, see MET-OWN-02) with training complete and in date / total role holders"
+    target: ">=95%"
+    thresholds: {green: ">=95%", amber: ">=85%", red: "<85%"}
+    cadence: quarterly
+    audience: Data Owner Council
+
   - id: MET-OWN-01
     name: Ownership coverage
     kind: KRI
@@ -188,3 +197,21 @@ metrics:
     thresholds: {green: "0", amber: "1-2", red: ">2"}
     cadence: quarterly
     audience: Board Risk Committee
+
+  - id: MET-ARC-01
+    name: Data architecture sign-off coverage
+    kind: KPI
+    formula: "Changes affecting CDEs or critical operations' data with data architecture sign-off before go-live / such changes gone live in period"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
+    cadence: quarterly
+    audience: Data Owner Council
+
+  - id: MET-CLS-01
+    name: CDE classification and access alignment
+    kind: KRI
+    formula: "Active CDEs with a classification recorded and an in-date access review matching the level / total active CDEs"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=95%", red: "<95%"}
+    cadence: quarterly
+    audience: Data Owner Council

@@ -47,6 +47,21 @@ requirements:
     ref: "s.4.7 Data risk management (breaches and incidents); s.2.3 event capture and root cause"
     domain: GOV
     summary: "Escalate and respond to data breaches and data incidents promptly, record them as operational risk events, find their root causes and act on the lessons."
+  - id: REQ-OSFI-E21-4.7-07
+    framework: OSFI-E21
+    ref: "s.4.7 Data risk management (training)"
+    domain: GOV
+    summary: "Train the people who manage or oversee data so they can carry out their data responsibilities."
+  - id: REQ-OSFI-E21-4.7-08
+    framework: OSFI-E21
+    ref: "s.4.7 Data risk management (architecture and infrastructure)"
+    domain: ARC
+    summary: "Have data architecture and infrastructure that can collect, aggregate, trace the lineage of and report critical data reliably."
+  - id: REQ-OSFI-E21-4.7-09
+    framework: OSFI-E21
+    ref: "s.4.7 Data risk management (classification and protection)"
+    domain: CLS
+    summary: "Classify data by sensitivity and protect it, including its confidentiality, in line with that classification throughout its lifecycle."
   - id: REQ-OSFI-E21-1.2-01
     framework: OSFI-E21
     ref: "s.1.2–1.4 Governance (business functions, oversight, assurance)"

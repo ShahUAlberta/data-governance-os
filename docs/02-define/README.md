@@ -24,6 +24,8 @@ Keep policies short (principles, accountabilities, mandatory outcomes) and put t
 | [STD-GOV-01](standards/STD-GOV-01-bodies-decision-rights.md) | Data Governance Bodies and Decision Rights Standard | draft |
 | [STD-GOV-02](standards/STD-GOV-02-data-risk-assessment.md) | Data Risk Assessment Standard | draft |
 | [STD-GOV-03](standards/STD-GOV-03-data-incident-management.md) | Data Incident Management and Escalation Standard | draft |
+| [STD-GOV-04](standards/STD-GOV-04-training-literacy.md) | Data Training and Literacy Standard | draft |
+| [STD-ARC-01](standards/STD-ARC-01-data-architecture-principles.md) | Data Architecture Principles Standard | draft |
 | [STD-MDL-01](standards/STD-MDL-01-cde-identification.md) | CDE Identification and Inventory Standard | draft |
 | [STD-OWN-01](standards/STD-OWN-01-ownership-stewardship.md) | Data Ownership and Stewardship Standard | draft |
 | [STD-DQ-01](standards/STD-DQ-01-data-quality-cde.md) | Data Quality Standard for CDEs | draft |

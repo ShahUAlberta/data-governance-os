@@ -241,3 +241,48 @@ controls:
     metrics: [MET-PRV-01, MET-PRV-02]
     incident_types: [INC-PRV-01]
     satisfies: [REQ-PIPEDA-10.1-01, REQ-PIPEDA-10.2-01, REQ-PIPEDA-10.3-01, REQ-OSFI-E21-4.7-06, REQ-PIPEDA-4.1-01]
+
+  - id: CTL-GOV-008
+    title: Role-based data training completed on time by owners, custodians, executives and data risk staff
+    domain: GOV
+    type: preventive
+    policy: POL-01
+    standard: STD-GOV-04
+    owner_role: Head of Data Governance
+    frequency: semi-annual
+    status: review
+    test: "From the learning system and the accountability map, confirm for each role in STD-GOV-04 s.1 (other than stewards, tested under CTL-OWN-002) that role holders completed their module within the deadline and refresh period; for a sample of overdue role holders, confirm they were reported to their executive and the Data Owner Council, and that owners overdue by more than 90 days were treated as INC-OWN-01. Confirm content was reviewed in the last 12 months."
+    evidence: ["Learning system completion report", "Accountability map", "Overdue reports to the council", "Content review record"]
+    metrics: [MET-GOV-10]
+    incident_types: [INC-OWN-01]
+    satisfies: [REQ-OSFI-E21-4.7-07, REQ-NISTCSF2-GVRR-01]
+
+  - id: CTL-ARC-001
+    title: Data architecture sign-off for changes affecting CDEs or critical operations' data
+    domain: ARC
+    type: preventive
+    policy: POL-01
+    standard: STD-ARC-01
+    owner_role: Chief Data Officer
+    frequency: quarterly
+    status: review
+    test: "From change management, select changes gone live in the quarter that added, moved, transformed or retired a CDE or changed a system a critical operation's data depends on. For a sample, confirm data architecture sign-off before go-live against STD-ARC-01 principles A1 to A9, that the CDE inventory and domain register were updated, and that any gap was fixed or accepted as a time-bound exception with a risk ID. Report changes without sign-off to the council."
+    evidence: ["Change records with sign-off", "CDE inventory change history", "Exception register"]
+    metrics: [MET-ARC-01]
+    incident_types: []
+    satisfies: [REQ-OSFI-E21-4.7-08, REQ-BCBS239-P4-01]
+
+  - id: CTL-CLS-001
+    title: Every CDE classified under the interim scheme, with access to its system of record matching the level
+    domain: CLS
+    type: preventive
+    policy: POL-01
+    standard: STD-MDL-01
+    owner_role: Data Owner
+    frequency: semi-annual
+    status: review
+    test: "Confirm every active CDE in the inventory has a classification under STD-MDL-01 s.6 (or a mapped institutional scheme), and that CDEs with personal information are at least Confidential. For a sample of Confidential and Restricted CDEs, confirm the latest access review of the system of record was within the required period and that access matches the level's rule (and encryption for Restricted)."
+    evidence: ["CDE inventory extract", "Access review records", "Encryption configuration evidence for Restricted CDEs"]
+    metrics: [MET-CLS-01]
+    incident_types: [INC-PRV-01]
+    satisfies: [REQ-OSFI-E21-4.7-09]

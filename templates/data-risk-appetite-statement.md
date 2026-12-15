@@ -23,8 +23,8 @@ Appetite levels: **Low** (avoid; act at once on any breach), **Moderate** (accep
 | 2 Accountability | Low | Every critical domain has an accepted, in-role owner | MET-OWN-01 |
 | 3 Availability and loss | Low for data supporting critical operations | Data supporting a critical operation can be restored within that operation's disruption tolerance | MET-OPS-02, MET-OPS-01 |
 | 4 Integrity | Low | Unauthorised change to critical data is prevented or detected | MET-OPS-02 (integrity checks after restore); more planned (v0.7) |
-| 5 Confidentiality and privacy | Low | No privacy breach with real risk of significant harm through a control failure we could have prevented | MET-PRV-02, MET-GOV-08 |
-| 6 Traceability and aggregation | Low for critical reports; moderate elsewhere | Critical reports can be traced to source and aggregated on demand | Planned (v0.5) |
+| 5 Confidentiality and privacy | Low | No privacy breach with real risk of significant harm through a control failure we could have prevented | MET-PRV-02, MET-GOV-08, MET-CLS-01 |
+| 6 Traceability and aggregation | Low for critical reports; moderate elsewhere | Critical reports can be traced to source and aggregated on demand | MET-ARC-01; lineage KRIs planned (v0.5) |
 | 7 Inappropriate use | Low | Data is used only for its approved purpose and fitness | MET-AIM-01 for model data; more planned (v0.4, v0.6) |
 | 8 Third-party data | Moderate | Third parties holding critical data are under contract terms that protect it | Planned (v0.8) |
 | 9 Retention and disposal | Moderate | Data is kept and disposed of on the approved schedule | Planned (v0.7) |
