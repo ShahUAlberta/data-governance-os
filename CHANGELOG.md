@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.0.0 (2026-12-17)
+Usable toolkit. DGOS now covers all seven lifecycle stages and can be handed to people who don't use Git.
+- Exports: `dgos.py export` builds `dist/dgos-catalogue.xlsx` (read-me sheet, the six catalogue tables, crosswalk, scorecard, maturity workbook and self-check), `dist/csv/` and `dist/dgos-policy-pack.docx` (every written policy, standard and procedure in one Word document for review). New dependencies: openpyxl, python-docx.
+- Policy pack: `docs/generated/policy-pack.md` lists every policy, standard and procedure with status, approver or parent, controls and the requirements they satisfy (part of `generate`).
+- Starter dashboard: `dgos.py dashboard VALUES.csv` builds `dist/dashboard.html` with RAG computed from metric thresholds (icon and label with every colour, light and dark), by audience and by metric; example values in `examples/dashboard/`.
+- DGO in a box: `docs/00-start-here/dgo-in-a-box.md`, a first-year route (0 to 30 days, 30 to 90 days, pilot, scale, embed) using the toolkit.
+- Web site: `mkdocs.yml`, `tools/build_site.py`, `requirements-site.txt` and a manual-only GitHub Pages workflow (`.github/workflows/pages.yml`). Pages is not switched on; publishing is the owner's decision.
+- CI builds the exports and the example dashboard. Build outputs go to `dist/` and `build/` (ignored by Git).
+- Catalogue unchanged from v0.9.0: 97 requirements, 53 controls, 73 metrics, 7 incident types.
+
 ## v0.9.0 (2026-12-17)
 Maturity and improvement slice.
 - Maturity model: `catalogue/maturity.yaml` with 14 capabilities (one per domain plus data culture and literacy), five staged levels tied to the catalogue (level 2 documents and scope, level 3 controls operating, level 4 tests passed and metrics reported, level 5 enhanced criteria and learning), and targets (4 for governance, ownership, data quality and risk reporting; 3 elsewhere). Method in `docs/07-improve/maturity-model.md`; comparable industry model components named for orientation only.

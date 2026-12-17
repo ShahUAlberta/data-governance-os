@@ -8,7 +8,7 @@
 - Follow the conventions in `ARCHITECTURE.md` §5: stable IDs, paraphrase only (no copied framework text), Canadian English, ISO dates.
 - Any new requirement must be covered by a control, and any new control needs a metric and a test, before the session ends. `validate` must pass.
 - Verify regulatory status (in force, effective dates, bills) with a fresh search before adding or changing a framework entry; update `last_reviewed`.
-- Regenerate outputs with `python tools/dgos.py generate` (crosswalk, scorecard, maturity self-check and assessment workbook, regulatory horizon) after catalogue changes.
+- Regenerate outputs with `python tools/dgos.py generate` (crosswalk, scorecard, maturity self-check and assessment workbook, regulatory horizon, policy pack index) after catalogue changes.
 
 ## At the end of every session
 1. Add an entry to `docs/project-log.md`: date, what changed, decisions, open questions, next steps.

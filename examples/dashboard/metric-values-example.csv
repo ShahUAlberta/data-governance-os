@@ -1,0 +1,18 @@
+metric_id,period,value,rag_override,commentary
+MET-GOV-06,2026-Q4,88%,,Two KRIs amber: DQ score on Retail credit; overdue findings
+MET-DQ-01,2026-Q4,96.5%,,
+MET-OWN-01,2026-Q4,100%,,
+MET-PRV-02,2026-Q4,1,,"One reportable breach (vendor misdirected mail), reported to the OPC on time"
+MET-GOV-04,2026-Q4,3,,Three audit findings past due; plan to Council in January
+MET-CLS-05,2026-Q4,4,,Shared drive scans found unlabelled customer files; remediation under way
+MET-RET-02,2026-Q4,0,,
+MET-SHR-04,2026-Q4,82%,,Legacy contracts being remediated at renewal
+MET-SHR-09,2026-Q4,0,,
+MET-GOV-10,2026-Q4,93%,,
+MET-AIM-08,2026-Q4,100%,,
+MET-RPT-04,2026-Q4,2,,Two self-assessment gaps past due (P6 adaptability)
+MET-OPS-02,2026-Q4,100%,,
+MET-GOV-08,2026-Q4,100%,,
+MET-MDL-03,2026-Q4,91%,,Lineage for two capital reports in progress
+MET-GOV-11,2026-Q4,100%,,
+MET-GOV-17,2026-Q4,58%,,More issues found by second-line testing than by the business

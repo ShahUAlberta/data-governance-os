@@ -55,7 +55,7 @@ Policy / Standard      Metric               Incident type
 POL-01 §4 / STD-OWN-01 MET-OWN-01           INC-OWN-01 → Playbook PB-OWN-01
 ```
 
-Run `python tools/dgos.py validate` and it fails on any requirement with no control, any control with no metric, and any incident with no playbook. Run `python tools/dgos.py generate` to regenerate the audit-ready [crosswalk](docs/generated/crosswalk.md) the programme [scorecard](docs/generated/scorecard.md) and the [maturity self-check](docs/generated/maturity-selfcheck.md). Run `python tools/dgos.py trace <ID>` to walk the chain from any framework, requirement, control, metric, incident or document ID. Run `python tools/dgos.py dqcheck <contract> <data.csv>` to run an ODCS data contract's quality rules on an extract (see [examples](examples/README.md)). Run `python tools/dgos.py assess <workbook.csv>` to score a completed [maturity assessment](docs/generated/maturity-assessment.md); the [regulatory horizon](docs/generated/regulatory-horizon.md) lists every framework by its next review date. Claude Code sessions in this repo also get a thin [DGOS skill](.claude/skills/dgos/SKILL.md) that wraps these commands and the catalogue conventions.
+Run `python tools/dgos.py validate` and it fails on any requirement with no control, any control with no metric, and any incident with no playbook. Run `python tools/dgos.py generate` to regenerate the audit-ready [crosswalk](docs/generated/crosswalk.md) the programme [scorecard](docs/generated/scorecard.md) and the [maturity self-check](docs/generated/maturity-selfcheck.md). Run `python tools/dgos.py trace <ID>` to walk the chain from any framework, requirement, control, metric, incident or document ID. Run `python tools/dgos.py dqcheck <contract> <data.csv>` to run an ODCS data contract's quality rules on an extract (see [examples](examples/README.md)). Run `python tools/dgos.py assess <workbook.csv>` to score a completed [maturity assessment](docs/generated/maturity-assessment.md); the [regulatory horizon](docs/generated/regulatory-horizon.md) lists every framework by its next review date. Run `python tools/dgos.py export` for an Excel workbook, CSV files and a Word [policy pack](docs/generated/policy-pack.md) in `dist/`, and `python tools/dgos.py dashboard <values.csv>` for a starter HTML dashboard. New to DGOS? Start with [DGO in a box](docs/00-start-here/dgo-in-a-box.md). Claude Code sessions in this repo also get a thin [DGOS skill](.claude/skills/dgos/SKILL.md) that wraps these commands and the catalogue conventions.
 
 ## Frameworks aligned
 
@@ -88,6 +88,8 @@ frameworks/      Plain-language summaries of each framework and how DGOS applies
 templates/       Ready-to-use charters, policy shells, registers, agendas, reports
 tools/           Validator and generators (Python)
 docs/generated/  Outputs built from the catalogue. Do not edit by hand.
+examples/        Worked examples the tools run on (data contract, maturity assessment, dashboard values)
+dist/            Build outputs from export, dashboard and the site build (not committed)
 ```
 
 ## Important notice

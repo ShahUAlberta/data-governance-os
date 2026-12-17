@@ -1,0 +1,55 @@
+# Web site for DGOS. Build with: python tools/build_site.py  (stages content into build/site_src, then runs mkdocs)
+# Publishing to GitHub Pages is manual (.github/workflows/pages.yml, run on demand) and is a decision for the owner.
+site_name: Data Governance OS
+site_description: An operating system for data governance at Canadian federally regulated financial institutions
+docs_dir: build/site_src
+site_dir: build/site
+use_directory_urls: false
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+  palette:
+    - scheme: default
+      toggle: {icon: material/brightness-7, name: Dark mode}
+    - scheme: slate
+      toggle: {icon: material/brightness-4, name: Light mode}
+markdown_extensions:
+  - tables
+  - toc: {permalink: true}
+  - admonition
+validation:
+  links:
+    not_found: warn
+    unrecognized_links: ignore
+    absolute_links: ignore
+nav:
+  - Home: index.md
+  - Start here:
+      - docs/00-start-here/README.md
+      - DGO in a box: docs/00-start-here/dgo-in-a-box.md
+  - Lifecycle:
+      - 01 Establish: docs/01-establish/README.md
+      - 02 Define: docs/02-define/README.md
+      - 03 Implement: docs/03-implement/README.md
+      - 04 Operate: docs/04-operate/README.md
+      - 05 Monitor: docs/05-monitor/README.md
+      - 06 Respond: docs/06-respond/README.md
+      - 07 Improve: docs/07-improve/README.md
+  - Generated:
+      - Crosswalk: docs/generated/crosswalk.md
+      - Scorecard: docs/generated/scorecard.md
+      - Policy pack: docs/generated/policy-pack.md
+      - Maturity assessment: docs/generated/maturity-assessment.md
+      - Maturity self-check: docs/generated/maturity-selfcheck.md
+      - Regulatory horizon: docs/generated/regulatory-horizon.md
+  - Frameworks: frameworks/README.md
+  - Templates: templates/README.md
+  - Examples: examples/README.md
+  - About:
+      - Architecture: ARCHITECTURE.md
+      - Roadmap: ROADMAP.md
+      - Changelog: CHANGELOG.md

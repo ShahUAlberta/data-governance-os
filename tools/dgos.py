@@ -8,7 +8,11 @@ Usage:
   python tools/dgos.py selfcheck    # regenerate docs/generated/maturity-selfcheck.md and .csv
   python tools/dgos.py maturity     # regenerate docs/generated/maturity-assessment.md and .csv (full workbook)
   python tools/dgos.py horizon      # regenerate docs/generated/regulatory-horizon.md (framework review dates)
+  python tools/dgos.py policypack   # regenerate docs/generated/policy-pack.md (policy pack index)
   python tools/dgos.py generate     # regenerate every generated output
+  python tools/dgos.py export [DIR] # build Excel, CSV and Word exports in dist/ (or DIR)
+  python tools/dgos.py dashboard VALUES.csv [OUT.html]
+                                    # build the starter dashboard (dist/dashboard.html) from metric values
   python tools/dgos.py assess FILE.csv
                                     # score a completed maturity assessment workbook against targets
   python tools/dgos.py coverage     # print coverage summary by framework
@@ -26,6 +30,9 @@ from collections import defaultdict
 from pathlib import Path
 
 import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import dgos_toolkit  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CAT = ROOT / "catalogue"
@@ -922,10 +929,14 @@ def main() -> int:
         return trace(catalogue(), sys.argv[2])
     if len(sys.argv) in (4, 5) and sys.argv[1] == "dqcheck":
         return dqcheck(*sys.argv[2:])
+    if len(sys.argv) in (2, 3) and sys.argv[1] == "export":
+        return dgos_toolkit.export(catalogue(), sys.argv[2] if len(sys.argv) == 3 else None)
+    if len(sys.argv) in (3, 4) and sys.argv[1] == "dashboard":
+        return dgos_toolkit.dashboard(catalogue(), *sys.argv[2:])
     if len(sys.argv) == 3 and sys.argv[1] == "assess":
         return assess(catalogue(), sys.argv[2])
     if len(sys.argv) != 2 or sys.argv[1] not in {"validate", "crosswalk", "scorecard", "selfcheck", "maturity",
-                                                  "horizon", "generate", "coverage"}:
+                                                  "horizon", "policypack", "generate", "coverage"}:
         print(__doc__)
         return 2
     c = catalogue()
@@ -942,12 +953,15 @@ def main() -> int:
         maturity(c)
     elif cmd == "horizon":
         horizon(c)
+    elif cmd == "policypack":
+        dgos_toolkit.policypack(c)
     elif cmd == "generate":
         crosswalk(c)
         scorecard(c)
         selfcheck(c)
         maturity(c)
         horizon(c)
+        dgos_toolkit.policypack(c)
     else:
         coverage(c)
     return 0

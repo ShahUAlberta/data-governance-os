@@ -16,6 +16,10 @@ jobs:
         run: python tools/dgos.py dqcheck examples/data-contracts/loan-facility-balances.odcs.yaml examples/data/loan-facility-balances-sample.csv
       - name: Score the example maturity assessment
         run: python tools/dgos.py assess examples/maturity/assessment-example.csv
+      - name: Build the Excel, CSV and Word exports
+        run: python tools/dgos.py export
+      - name: Build the starter dashboard from the example values
+        run: python tools/dgos.py dashboard examples/dashboard/metric-values-example.csv
       - name: Check generated outputs are up to date
         run: |
           python tools/dgos.py generate
