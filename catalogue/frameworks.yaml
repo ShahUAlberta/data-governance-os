@@ -19,8 +19,8 @@ frameworks:
     applicable: true
     jurisdiction: CA-federal
     url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/operational-risk-management
-    notes: "Phased adherence: sections 1-2 on publication (2024-08-22); section 4, including section 4.7 data risk management, by 2025-09-01; full guideline (critical operations mapped, disruption tolerances set, scenario testing started) by 2026-09-01; scenario testing completed for all critical operations by 2027-09-01. `effective` records the full-adherence date. Section 4.7 sets data risk management expectations; defines data risk across collection, storage, processing, use, sharing and disposal."
-    last_reviewed: 2026-12-15
+    notes: "Phased adherence: sections 1-2 on publication (2024-08-22); section 4, including section 4.7 data risk management, by 2025-09-01; full guideline (critical operations mapped, disruption tolerances set, scenario testing started) by 2026-09-01; scenario testing completed for all critical operations by 2027-09-01. `effective` records the full-adherence date. Re-checked 2026-12-17: dates unchanged (implementation letter of 2024-08-22), no amendment. Section 4.7 sets data risk management expectations; defines data risk across collection, storage, processing, use, sharing and disposal."
+    last_reviewed: 2026-12-17
 
   - id: OSFI-B13
     name: "Guideline B-13: Technology and Cyber Risk Management"

@@ -38,6 +38,10 @@ ROOT = Path(__file__).resolve().parent.parent
 CAT = ROOT / "catalogue"
 GEN = ROOT / "docs" / "generated"
 PLAYBOOKS = ROOT / "docs" / "06-respond" / "playbooks"
+SKILLS = ROOT / ".claude" / "skills"
+# A catalogue ID cited in a skill: known prefix, then upper-case segments.
+# Placeholders such as REQ-OSFI-B10-<section>-<nn> are skipped.
+SKILL_ID = re.compile(r"\b(?:REQ|CTL|MET|INC|PB|POL|STD|PRC)-[A-Z0-9][A-Z0-9.\-]*[A-Z0-9](?![\w<{-])")
 
 PATTERNS = {
     "framework": r"^[A-Z0-9-]+$",
@@ -161,6 +165,7 @@ def validate(c) -> int:
             warnings.append(f"{f['id']}: review_by date {rb} has passed")
 
     errors.extend(_validate_maturity(c))
+    errors.extend(_validate_skills(c))
 
     fw_with_reqs = {r["framework"] for r in c["requirements"]}
     for f in c["frameworks"]:
@@ -177,6 +182,20 @@ def validate(c) -> int:
         f"{len(errors)} errors, {len(warnings)} warnings"
     )
     return 1 if errors else 0
+
+
+def _validate_skills(c) -> list:
+    """Every catalogue ID cited in a Claude skill under .claude/skills must exist."""
+    known = {x["id"] for k in ("frameworks", "requirements", "controls", "metrics", "incidents",
+                                "policies", "standards", "procedures") for x in c[k]}
+    known |= {i["playbook"] for i in c["incidents"] if i.get("playbook")}
+    errors = []
+    for path in sorted(SKILLS.glob("**/*.md")) if SKILLS.exists() else []:
+        text = path.read_text(encoding="utf-8")
+        for ref in sorted(set(SKILL_ID.findall(text))):
+            if ref not in known:
+                errors.append(f"{path.relative_to(ROOT)}: cites unknown ID {ref}")
+    return errors
 
 
 def crosswalk(c) -> None:
