@@ -55,9 +55,9 @@ frameworks:
     applicable: true
     jurisdiction: CA-federal
     url: https://www.osfi-bsif.gc.ca/node/1893
-    notes: "Final 2025-09-11. Applies to all FRFIs incl. AI/ML models; data inputs are in scope of the model lifecycle (s.D.2 Components of the model lifecycle, 'Model data'; data sources tracked per Appendix 1). No implementation FAQ found as of last review."
+    notes: "Final 2025-09-11. Applies to all FRFIs incl. AI/ML models; data inputs are in scope of the model lifecycle (s.D.2 Components of the model lifecycle, 'Model data'; data sources tracked per Appendix 1). Re-checked 2026-12-17: effective date unchanged (2027-05-01), no FAQ, transition note or postponement. OSFI declined a grace period for validating third-party model updates but allows an exceptions policy for limited use before validation. Data expectations mapped in v0.4 (STD-AIM-01, STD-MDL-02)."
     review_by: 2027-05-01
-    last_reviewed: 2026-12-06
+    last_reviewed: 2026-12-17
 
   - id: OSFI-CG
     name: "Corporate Governance Guideline (2018)"
@@ -90,8 +90,8 @@ frameworks:
     applicable: true
     jurisdiction: CA-federal
     url: https://www.osfi-bsif.gc.ca/en/risks/technology-cyber-risk-management/technology-risk-bulletin/generative-agentic-artificial-intelligence-implications-technology-cyber-security-operational
-    notes: "Issued July 2026. Sound-practice guidance, not a guideline: applies B-13, E-21, B-10, the Corporate Governance Guideline and E-23 to generative and agentic AI. Data themes: classify data and track provenance and lineage; use only approved, trusted sources; keep sensitive data out of unapproved AI tools; guard against leakage through prompts, outputs, logs and vendors. Requirements are planned for the model and AI data release; the validator warns until then."
-    last_reviewed: 2026-12-06
+    notes: "Issued 2026-07-10. Sound-practice guidance, not a guideline: applies B-13, E-21, B-10, the Corporate Governance Guideline and E-23 to generative and agentic AI. Data themes: classify data and track provenance and lineage; use only approved, trusted sources; keep sensitive data out of unapproved AI tools; guard against leakage through prompts, outputs, logs and vendors. Requirements mapped in v0.4 (STD-AIM-02, STD-MDL-02). Re-checked 2026-12-17: unchanged. OSFI also issued a Frontier AI technology risk bulletin (April 2026; cyber, third-party and resilience themes, no data practices) and a fall risk update on frontier AI (October 2026); neither adds data requirements, so neither has its own entry."
+    last_reviewed: 2026-12-17
 
   - id: OSFI-TCSIR
     name: "Technology and Cyber Security Incident Reporting (Advisory)"

@@ -156,11 +156,83 @@ metrics:
   - id: MET-AIM-01
     name: Model data fitness coverage
     kind: KPI
-    formula: "In-scope models with a current data fitness assessment / in-scope models"
+    formula: "In-scope models with a current model data card challenged by Model Risk / in-scope models"
     target: "100%"
     thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
     cadence: quarterly
     audience: Model Risk Committee
+
+  - id: MET-AIM-02
+    name: Bias and representativeness evidence for AI and customer-impact models
+    kind: KPI
+    formula: "AI and ML models and models with customer impact with current bias and representativeness analysis and no untreated high finding / such models"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
+    cadence: quarterly
+    audience: Model Risk Committee
+
+  - id: MET-AIM-03
+    name: Model inventory data-field completeness
+    kind: KPI
+    formula: "In-scope models with origin, data sources, data dependencies and data card date recorded in the inventory / in-scope models"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=95%", red: "<95%"}
+    cadence: quarterly
+    audience: Model Risk Committee
+
+  - id: MET-AIM-04
+    name: Significant model data changes used before review
+    kind: KRI
+    formula: "Significant data changes (STD-AIM-01 s.7) used in production before rating and model review were completed, in the quarter"
+    target: "0"
+    thresholds: {green: "0", amber: "1", red: ">1"}
+    cadence: quarterly
+    audience: Model Risk Committee
+
+  - id: MET-AIM-05
+    name: Input drift monitoring coverage
+    kind: KPI
+    formula: "Deployed in-scope models with input drift measured against set thresholds at the required frequency / deployed in-scope models"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
+    cadence: quarterly
+    audience: Model Risk Committee
+
+  - id: MET-AIM-06
+    name: Red drift alerts past escalation target
+    kind: KRI
+    formula: "Red input drift alerts not escalated or not handled within STD-AIM-01 s.9 targets, open at quarter end"
+    target: "0"
+    thresholds: {green: "0", amber: "1", red: ">1"}
+    cadence: monthly
+    audience: Model Risk Committee
+
+  - id: MET-AIM-07
+    name: Synthetic, proxy and cleansed data documented and approved
+    kind: KPI
+    formula: "Models using synthetic data, proxy variables or material cleansing with documented, approved use / such models"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
+    cadence: semi-annual
+    audience: Model Risk Committee
+
+  - id: MET-AIM-08
+    name: AI use register completeness
+    kind: KPI
+    formula: "AI uses found (procurement, identity, network and survey sources) that are registered with all STD-AIM-02 s.3 fields / AI uses found"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=95%", red: "<95%"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
+  - id: MET-AIM-09
+    name: Accountability records for material AI-assisted decisions
+    kind: KRI
+    formula: "Sampled material AI-assisted decisions with a complete accountability record / decisions sampled"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=95%", red: "<95%"}
+    cadence: quarterly
+    audience: Data Owner Council
 
   - id: MET-OPS-01
     name: Critical operations data mapping coverage
@@ -215,3 +287,39 @@ metrics:
     thresholds: {green: "100%", amber: ">=95%", red: "<95%"}
     cadence: quarterly
     audience: Data Owner Council
+
+  - id: MET-MDL-02
+    name: Model and AI input lineage coverage
+    kind: KPI
+    formula: "Input data sets of in-scope models and registered AI uses with a verified STD-MDL-02 lineage record from approved sources / such input data sets"
+    target: "100%"
+    thresholds: {green: ">=98%", amber: ">=90%", red: "<90%"}
+    cadence: semi-annual
+    audience: Data Owner Council
+
+  - id: MET-CLS-02
+    name: Sensitive data exposed to unapproved AI tools
+    kind: KRI
+    formula: "Confirmed events of Confidential or Restricted data entered into a public or unapproved AI tool, in the quarter (blocked attempts reported as a trend, not counted)"
+    target: "0"
+    thresholds: {green: "0", amber: "1", red: ">1 or any with personal information"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
+  - id: MET-CLS-03
+    name: AI agent data access recertified on time
+    kind: KPI
+    formula: "Active AI agents with an access recertification within the STD-AIM-02 s.7 period / active AI agents"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=95%", red: "<95%"}
+    cadence: quarterly
+    audience: Data Owner Council
+
+  - id: MET-SHR-01
+    name: Vendor model and AI contracts with the data clause
+    kind: KPI
+    formula: "Vendor and third-party models and external AI services with the model data clause in contract (or a dated remediation plan) and vendor data documentation on file / such arrangements"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
+    cadence: annual
+    audience: Executive Risk Committee

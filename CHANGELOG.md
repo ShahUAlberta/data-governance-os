@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.4.0 (2026-12-17)
+Model and AI data slice (OSFI E-23, effective 2027-05-01; OSFI generative and agentic AI bulletin, July 2026).
+- Policies and standards: POL-09 Data for Models and AI (eight principles, requirements, accountabilities, exceptions consistent with E-23's limited-use allowance); STD-AIM-01 Model Data (proportionality by model risk rating, fitness, model data card, representativeness and bias, cleansing, synthetic and proxy data, significant data changes, development-to-production consistency, drift thresholds and escalation, vendor models); STD-AIM-02 AI Tool Data Use (approved tool list with classification ceilings, AI use register, risk tiers and approval checkpoints, human accountability, prompt and output monitoring, agent identity and access); STD-MDL-02 Minimum Lineage and Provenance (lineage record, approved data source list, provenance for external, synthetic and proxy data). STD-DQ-01 §5 interim model data text replaced; STD-GOV-04 adds a model and AI data module.
+- Requirements: full E-23 data set (B.1, B.2, C.1, C.2, D.2 model data, development, review, deployment and monitoring) and six OSFI AI bulletin requirements. 47 requirements.
+- Register: E-23 and the AI bulletin re-checked 2026-12-17 (no change to dates; the frontier AI bulletin and fall risk update add no data requirements). The AI bulletin warning is cleared.
+- Controls and metrics: CTL-AIM-001 rewritten; new CTL-AIM-002 to 006, CTL-MDL-002, CTL-CLS-002, CTL-SHR-001; MET-AIM-02 to 09, MET-MDL-02, MET-CLS-02, MET-CLS-03, MET-SHR-01. CTL-GOV-008 also covers E-23 skills. 27 controls, 36 metrics.
+- Respond: incident type INC-AIM-01 (AI or model data incident) and playbook PB-AIM-01 with exposure and unfit-data tracks.
+- Templates: model data card, AI use register, vendor model and AI data clause checklist; appetite statement category 7 now has KRIs.
+
 ## v0.3.0 (2026-12-15)
 Data risk (OSFI E-21) slice.
 - Policies and standards: POL-02 Data Risk Management (nine data risk categories, appetite, escalation within 10 business days), STD-GOV-02 Data Risk Assessment (4×4 inherent rating, control effectiveness, residual rating, comparison to appetite, second-line challenge, six reassessment triggers), STD-GOV-03 Data Incident Management and Escalation (timelines by severity, external notification register, incident record, post-incident review), STD-GOV-04 Data Training and Literacy, STD-ARC-01 Data Architecture Principles (nine principles and sign-off); interim four-level classification scheme in STD-MDL-01 §6; procedure PRC-OPS-01 Critical Operations Data Mapping.

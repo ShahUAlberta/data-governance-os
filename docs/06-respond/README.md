@@ -15,5 +15,6 @@ Data incidents are run under [STD-GOV-03](../02-define/standards/STD-GOV-03-data
 | INC-DQ-01 Critical DQ threshold breach | [PB-DQ-01](playbooks/PB-DQ-01-dq-threshold-breach.md) |
 | INC-DQ-02 Regulatory or risk report data error | [PB-DQ-02](playbooks/PB-DQ-02-regulatory-report-error.md) |
 | INC-PRV-01 Privacy breach | [PB-PRV-01](playbooks/PB-PRV-01-privacy-breach.md) |
+| INC-AIM-01 AI or model data incident | [PB-AIM-01](playbooks/PB-AIM-01-ai-model-data-incident.md) |
 
-Planned incident types: critical operation disrupted by data loss or corruption, unauthorised access or exfiltration, premature destruction or over-retention, lineage break, third-party data incident, model input drift, unapproved data sharing, master data duplication with customer impact, misclassification.
+Planned incident types: critical operation disrupted by data loss or corruption, unauthorised access or exfiltration, premature destruction or over-retention, lineage break, third-party data incident, unapproved data sharing, master data duplication with customer impact, misclassification.

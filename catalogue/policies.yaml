@@ -42,8 +42,9 @@ policies:
   - id: POL-09
     title: Data for Models and AI Policy
     approver: Executive Risk Committee
-    status: planned
-    standards: [STD-AIM-01, STD-AIM-02]
+    status: draft
+    path: docs/02-define/policies/POL-09-data-for-models-ai.md
+    standards: [STD-AIM-01, STD-AIM-02, STD-MDL-02]
   - id: POL-10
     title: Reference and Master Data Policy
     approver: Executive Risk Committee
@@ -88,10 +89,16 @@ standards:
     status: planned
   - id: STD-AIM-01
     title: Model Data Standard
-    status: planned
+    status: draft
+    path: docs/02-define/standards/STD-AIM-01-model-data.md
   - id: STD-AIM-02
     title: AI Tool Data Use Standard
-    status: planned
+    status: draft
+    path: docs/02-define/standards/STD-AIM-02-ai-tool-data-use.md
+  - id: STD-MDL-02
+    title: Minimum Lineage and Provenance Standard
+    status: draft
+    path: docs/02-define/standards/STD-MDL-02-lineage-provenance-minimum.md
 
 procedures:
   - id: PRC-OWN-01

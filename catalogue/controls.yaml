@@ -182,19 +182,139 @@ controls:
     satisfies: [REQ-BCBS239-P3-01, REQ-BCBS239-P4-01]
 
   - id: CTL-AIM-001
-    title: Model development data assessed for fitness for use before approval
+    title: Model data assessed for fitness, representativeness and bias before approval
     domain: AIM
     type: preventive
     policy: POL-09
-    standard: STD-DQ-01
+    standard: STD-AIM-01
     owner_role: Model Owner
     frequency: per-model
     status: review
-    test: "For a sample of approved models, confirm a data fitness assessment (quality, lineage, representativeness) is on file."
-    evidence: ["Model documentation", "Data fitness assessment"]
-    metrics: [MET-AIM-01]
-    incident_types: [INC-DQ-01]
-    satisfies: [REQ-OSFI-E23-D-01]
+    test: "For a sample of models approved or materially changed in the period, confirm a model data card (STD-AIM-01 s.4) was completed and challenged by Model Risk before approval, covering quality against STD-DQ-01, legal and privacy checks, representativeness of the target population and, for AI and ML models and models with customer impact, bias analysis with the treatment of each finding."
+    evidence: ["Model data cards", "Model Risk challenge records", "Bias and representativeness analysis"]
+    metrics: [MET-AIM-01, MET-AIM-02]
+    incident_types: [INC-DQ-01, INC-AIM-01]
+    satisfies: [REQ-OSFI-E23-D-01, REQ-OSFI-E23-D-02]
+
+  - id: CTL-AIM-002
+    title: Model inventory records data sources and origin, and significant data changes trigger rating and model review
+    domain: AIM
+    type: detective
+    policy: POL-09
+    standard: STD-AIM-01
+    owner_role: Model Owner
+    frequency: quarterly
+    status: review
+    test: "Reconcile the model inventory to the model data cards: confirm each in-scope model records origin (internal, vendor, third-party, foreign office), data sources, upstream data dependencies and the data card date. For a sample of data changes logged in the period (new source, source retired, definition change, quality shift beyond threshold), confirm the change was classed under STD-AIM-01 s.7 and that significant changes had a risk rating review and model review before the changed data was used in production."
+    evidence: ["Model inventory extract", "Data change log", "Model risk rating reviews"]
+    metrics: [MET-AIM-03, MET-AIM-04]
+    incident_types: [INC-AIM-01]
+    satisfies: [REQ-OSFI-E23-C.1-01, REQ-OSFI-E23-C.2-01, REQ-OSFI-E23-D-05]
+
+  - id: CTL-AIM-003
+    title: Production data checked against development data before deployment, and input drift monitored with thresholds and escalation
+    domain: AIM
+    type: detective
+    policy: POL-09
+    standard: STD-AIM-01
+    owner_role: Model Owner
+    frequency: monthly
+    status: review
+    test: "For a sample of deployments in the period, confirm a development-to-production data consistency check (STD-AIM-01 s.8) was run and passed, or that differences were accepted by Model Risk, and that data-related deployment risks were assessed. For a sample of in-scope models, confirm input drift is measured at the set frequency against amber and red thresholds, and that every red alert was escalated and handled within STD-AIM-01 s.9 targets."
+    evidence: ["Deployment consistency check results", "Drift monitoring reports", "Drift alert log with escalation records"]
+    metrics: [MET-AIM-05, MET-AIM-06]
+    incident_types: [INC-AIM-01]
+    satisfies: [REQ-OSFI-E23-D-06, REQ-OSFI-E23-D-07]
+
+  - id: CTL-AIM-004
+    title: Data cleansing, synthetic data and proxy data for models approved and documented
+    domain: AIM
+    type: preventive
+    policy: POL-09
+    standard: STD-AIM-01
+    owner_role: Model Owner
+    frequency: per-model
+    status: review
+    test: "For a sample of models using imputed or cleansed values, synthetic data or proxy variables, confirm each use is recorded on the model data card with rationale, method, provenance and a fidelity or validity check, and that Model Risk (and the Privacy Office where synthetic data is generated from personal information) approved it."
+    evidence: ["Model data cards", "Synthetic data fidelity and privacy test results", "Proxy variable justification"]
+    metrics: [MET-AIM-07]
+    incident_types: [INC-AIM-01]
+    satisfies: [REQ-OSFI-E23-D-04]
+
+  - id: CTL-MDL-002
+    title: Lineage and provenance documented to the minimum standard for model inputs and AI data sources
+    domain: MDL
+    type: preventive
+    policy: POL-09
+    standard: STD-MDL-02
+    owner_role: Data Steward
+    frequency: semi-annual
+    status: review
+    test: "For a sample of in-scope models and registered AI uses, confirm each input data set has a lineage record meeting STD-MDL-02 s.3 (authoritative source, each hop and transformation, owner, refresh frequency, last verified date), that provenance is recorded for external, synthetic and proxy data, that every source is on the approved data source list, and that the record was verified within the required period."
+    evidence: ["Lineage records", "Approved data source list", "Verification sign-offs"]
+    metrics: [MET-MDL-02]
+    incident_types: [INC-AIM-01]
+    satisfies: [REQ-OSFI-E23-D-03, REQ-OSFI-AI-BULLETIN-01]
+
+  - id: CTL-AIM-005
+    title: Every AI use registered with an owner, an approved tool, approved data sources and a data classification ceiling
+    domain: AIM
+    type: preventive
+    policy: POL-09
+    standard: STD-AIM-02
+    owner_role: Head of Data Governance
+    frequency: quarterly
+    status: review
+    test: "Reconcile the AI use register to the approved AI tool list, procurement and identity records for AI services and agents. Confirm each AI use has a business owner, an approved tool, approved data sources, a classification ceiling, its risk tier, any critical operation it supports and its third-party dependencies, and that high-risk uses passed the STD-AIM-02 s.5 approval checkpoint before going live."
+    evidence: ["AI use register", "Approved AI tool list", "Approval checkpoint records"]
+    metrics: [MET-AIM-08]
+    incident_types: [INC-AIM-01]
+    satisfies: [REQ-OSFI-AI-BULLETIN-01, REQ-OSFI-AI-BULLETIN-04, REQ-OSFI-AI-BULLETIN-06]
+
+  - id: CTL-CLS-002
+    title: Sensitive data kept out of unapproved AI tools, and AI agent access to data scoped, logged and reviewed
+    domain: CLS
+    type: preventive
+    policy: POL-09
+    standard: STD-AIM-02
+    owner_role: Chief Data Officer
+    frequency: quarterly
+    status: review
+    test: "Confirm technical controls (blocking, data loss prevention or equivalent) stop Confidential and Restricted data reaching public or unapproved AI tools, and review the quarter's alerts and confirmed events. For a sample of AI agents, confirm each has its own non-human identity, access limited to the data sets in its register entry, time-limited credentials, activity logs kept, and an access recertification within STD-AIM-02 s.7 timelines."
+    evidence: ["DLP or blocking configuration and alert log", "Agent identity and entitlement extracts", "Access recertification records"]
+    metrics: [MET-CLS-02, MET-CLS-03]
+    incident_types: [INC-AIM-01, INC-PRV-01]
+    satisfies: [REQ-OSFI-AI-BULLETIN-02, REQ-OSFI-AI-BULLETIN-05]
+
+  - id: CTL-AIM-006
+    title: Material AI-assisted decisions have a named accountable person and an auditable record, and prompts and outputs are monitored
+    domain: AIM
+    type: detective
+    policy: POL-09
+    standard: STD-AIM-02
+    owner_role: Data Owner
+    frequency: quarterly
+    status: review
+    test: "For a sample of material decisions made with AI assistance (from register entries marked material), confirm the record names the accountable person, the AI output used, the data sources behind it and how the output was weighed. Confirm prompt and output monitoring is active for each such use, and that flagged anomalies and policy breaches were reviewed within STD-AIM-02 s.6 timelines."
+    evidence: ["Decision records", "Prompt and output monitoring reports", "Review log for flagged items"]
+    metrics: [MET-AIM-09]
+    incident_types: [INC-AIM-01]
+    satisfies: [REQ-OSFI-AI-BULLETIN-03]
+
+  - id: CTL-SHR-001
+    title: Vendor and third-party model and AI contracts include the model data clause, with vendor data documentation on file
+    domain: SHR
+    type: preventive
+    policy: POL-09
+    standard: STD-AIM-01
+    owner_role: Model Owner
+    frequency: annual
+    status: review
+    test: "For every vendor or third-party model and every external AI service in the inventory or AI use register, confirm the contract (or a dated remediation plan) contains the clauses in templates/vendor-model-data-clause.md, that the vendor has supplied data documentation (training data sources, known limitations, material data changes, AI use disclosure), and that Third-Party Risk Management has assessed the arrangement under B-10."
+    evidence: ["Contract clause checklist", "Vendor data documentation", "Third-party risk assessments"]
+    metrics: [MET-SHR-01]
+    incident_types: [INC-AIM-01]
+    satisfies: [REQ-OSFI-E23-B.2-01, REQ-OSFI-AI-BULLETIN-06]
 
   - id: CTL-OPS-001
     title: Critical data mapped to critical operations, with restore tests within disruption tolerance
@@ -243,7 +363,7 @@ controls:
     satisfies: [REQ-PIPEDA-10.1-01, REQ-PIPEDA-10.2-01, REQ-PIPEDA-10.3-01, REQ-OSFI-E21-4.7-06, REQ-PIPEDA-4.1-01]
 
   - id: CTL-GOV-008
-    title: Role-based data training completed on time by owners, custodians, executives and data risk staff
+    title: Role-based data training completed on time by owners, custodians, model and AI roles, executives and data risk staff
     domain: GOV
     type: preventive
     policy: POL-01
@@ -255,7 +375,7 @@ controls:
     evidence: ["Learning system completion report", "Accountability map", "Overdue reports to the council", "Content review record"]
     metrics: [MET-GOV-10]
     incident_types: [INC-OWN-01]
-    satisfies: [REQ-OSFI-E21-4.7-07, REQ-NISTCSF2-GVRR-01]
+    satisfies: [REQ-OSFI-E21-4.7-07, REQ-NISTCSF2-GVRR-01, REQ-OSFI-E23-B.1-01]
 
   - id: CTL-ARC-001
     title: Data architecture sign-off for changes affecting CDEs or critical operations' data

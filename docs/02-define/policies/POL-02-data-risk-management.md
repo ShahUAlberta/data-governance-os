@@ -36,7 +36,7 @@ Every data risk assessment and the appetite statement use these categories. Each
 | 4 | Integrity | Data is changed or corrupted without authorisation | OPS, CLS | PRC-OPS-01 (restore integrity); v0.7 |
 | 5 | Confidentiality and privacy | Data is disclosed, accessed or used without authority, including privacy breaches | CLS, PRV | STD-GOV-03, PB-PRV-01, STD-MDL-01 §6 (interim classification); v0.6; v0.7 |
 | 6 | Traceability and aggregation | Critical data cannot be traced to source or aggregated quickly and correctly | MDL, ARC, RPT | STD-MDL-01; STD-ARC-01; v0.5 |
-| 7 | Inappropriate use | Data is used outside its purpose, consent or fitness (including models and AI) | PRV, AIM | v0.4; v0.6 |
+| 7 | Inappropriate use | Data is used outside its purpose, consent or fitness (including models and AI) | PRV, AIM | POL-09, STD-AIM-01, STD-AIM-02, PB-AIM-01; v0.6 |
 | 8 | Third-party data | A third party mishandles, loses or fails to return data | SHR | v0.8 |
 | 9 | Retention and disposal | Data is kept too long, or disposed of before a legal or business need ends | RET | v0.7 |
 

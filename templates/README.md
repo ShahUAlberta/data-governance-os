@@ -10,6 +10,9 @@
 | [Critical data domain register (CSV)](domain-register.csv) | 01 Establish | draft |
 | [CDE inventory (CSV)](cde-inventory.csv) | 03 Implement | draft |
 | [Data risk appetite statement](data-risk-appetite-statement.md) | 05 Monitor | draft |
+| [Model data card](model-data-card.md) | 03 Implement | draft |
+| [AI use register (CSV)](ai-use-register.csv) | 03 Implement | draft |
+| [Vendor model and AI data clause](vendor-model-data-clause.md) | 03 Implement | draft |
 | Policy shell | 02 Define | planned |
 | Council agenda and decision log | 04 Operate | planned |
 | [Incident report and post-incident review](data-incident-report.md) | 06 Respond | draft |

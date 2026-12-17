@@ -4,8 +4,8 @@
 |---|---|
 | Parent policy | POL-03 |
 | Approver | Data Owner Council |
-| Status | Draft v0.2 (revised 2026-12-06) |
-| Controls | CTL-DQ-001, CTL-DQ-002, CTL-DQ-003, CTL-AIM-001 |
+| Status | Draft v0.3 (revised 2026-12-17) |
+| Controls | CTL-DQ-001, CTL-DQ-002, CTL-DQ-003 (model data: see STD-AIM-01) |
 
 ## 1. Required dimensions by CDE use
 
@@ -35,7 +35,5 @@ Each CDE is weighted by its most critical use in the table in §1: regulatory re
 ## 4. Issue management
 Breaches create issues in the DQ issue register with severity per POL-03 §3. Issues past SLA escalate to the Data Owner Council (MET-DQ-03). A red breach on a regulatory reporting CDE opens incident INC-DQ-01 automatically.
 
-## 5. Model and AI data (interim)
-Before approval, model owners complete a data fitness assessment covering quality against this standard, lineage to authoritative sources, representativeness and known limitations (supports OSFI E-23).
-
-This section is an interim measure until the model data standard (STD-AIM-01, planned) is written. OSFI E-23 §D.2 (model lifecycle: model data, development, deployment and monitoring; effective 2027-05-01) also expects: biases in data understood and managed; controls over data cleansing, synthetic data and proxy data; production data consistent with development data; and monitoring of input data drift. These are not yet covered here.
+## 5. Model and AI data
+The quality dimensions in §1 for "material models and AI" apply to model data. Everything else about model data (fitness assessment, representativeness and bias, cleansing, synthetic and proxy data, development-to-production consistency and drift) is in [STD-AIM-01 Model Data Standard](STD-AIM-01-model-data.md), which replaced the interim text of this section on 2026-12-17.
