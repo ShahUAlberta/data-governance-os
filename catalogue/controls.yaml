@@ -330,7 +330,7 @@ controls:
     evidence: ["Critical operations list with tolerances", "Domain register and CDE inventory extracts", "Restore test records", "Scenario test results", "Operational risk entries for gaps"]
     metrics: [MET-OPS-01, MET-OPS-02]
     incident_types: []
-    satisfies: [REQ-OSFI-E21-3.1-01, REQ-OSFI-E21-3.2-01, REQ-OSFI-E21-4.7-05, REQ-OSFI-B13-2.2-01]
+    satisfies: [REQ-OSFI-E21-3.1-01, REQ-OSFI-E21-3.2-01, REQ-OSFI-E21-4.7-05, REQ-OSFI-B13-2.2-01, REQ-OSFI-B13-2.9-01, REQ-NISTCSF2-PRDS-11]
 
   - id: CTL-GOV-007
     title: Data incidents logged, rated, escalated and notified externally within STD-GOV-03 timelines
@@ -394,15 +394,15 @@ controls:
     satisfies: [REQ-OSFI-E21-4.7-08, REQ-BCBS239-P4-01, REQ-BCBS239-P2-01]
 
   - id: CTL-CLS-001
-    title: Every CDE classified under the interim scheme, with access to its system of record matching the level
+    title: Every CDE classified under STD-CLS-01, with access to its system of record matching the level
     domain: CLS
     type: preventive
-    policy: POL-01
-    standard: STD-MDL-01
+    policy: POL-04
+    standard: STD-CLS-01
     owner_role: Data Owner
     frequency: semi-annual
     status: review
-    test: "Confirm every active CDE in the inventory has a classification under STD-MDL-01 s.6 (or a mapped institutional scheme), and that CDEs with personal information are at least Confidential. For a sample of Confidential and Restricted CDEs, confirm the latest access review of the system of record was within the required period and that access matches the level's rule (and encryption for Restricted)."
+    test: "Confirm every active CDE in the inventory has a classification under STD-CLS-01 s.2 (or a mapped institutional scheme), and that CDEs with personal information are at least Confidential. For a sample of Confidential and Restricted CDEs, confirm the latest access review of the system of record was within the required period and that access matches the STD-CLS-01 s.3 handling rule for the level."
     evidence: ["CDE inventory extract", "Access review records", "Encryption configuration evidence for Restricted CDEs"]
     metrics: [MET-CLS-01]
     incident_types: [INC-PRV-01]
@@ -571,4 +571,94 @@ controls:
     metrics: [MET-PRV-08]
     incident_types: [INC-PRV-01]
     satisfies: [REQ-PIPEDA-4.1.3-01, REQ-PIPEDA-4.7-01]
+
+  - id: CTL-CLS-003
+    title: Data stores classified, and discovery scans find and fix data held outside its classification controls
+    domain: CLS
+    type: detective
+    policy: POL-04
+    standard: STD-CLS-01
+    owner_role: Chief Data Officer
+    frequency: quarterly
+    status: review
+    test: "Reconcile the data store register (databases, file shares, collaboration sites, cloud storage) to the technology asset inventory and confirm each store has an owner and a classification (STD-CLS-01 s.4). Confirm discovery scans ran on the STD-CLS-01 s.5 schedule, that findings (for example Restricted data in an Internal store) were triaged, and that open findings past target were escalated. Confirm the classification considered foreign interference exposure for Restricted data."
+    evidence: ["Data store register", "Discovery scan reports and finding tracker", "Classification records"]
+    metrics: [MET-CLS-04, MET-CLS-05]
+    incident_types: [INC-PRV-01]
+    satisfies: [REQ-OSFI-B13-3.1.4-01, REQ-OSFI-IS-8-01, REQ-OSFI-E21-4.7-09]
+
+  - id: CTL-CLS-004
+    title: Protection rules for each classification level applied (encryption, key management and data loss prevention)
+    domain: CLS
+    type: preventive
+    policy: POL-04
+    standard: STD-CLS-01
+    owner_role: Chief Data Officer
+    frequency: semi-annual
+    status: review
+    test: "For a sample of Confidential and Restricted data stores and transfer channels, confirm encryption at rest and in transit as STD-CLS-01 s.3 requires, keys held in the approved key management service with rotation and access logged, and data loss prevention rules covering the channels that level allows. Confirm Information Security reviewed cryptographic standards in the last 12 months."
+    evidence: ["Encryption configuration evidence", "Key management records", "DLP policy and coverage report", "Cryptographic standard review"]
+    metrics: [MET-CLS-06]
+    incident_types: [INC-PRV-01]
+    satisfies: [REQ-OSFI-B13-3.2.2-01, REQ-OSFI-B13-3.2.5-01, REQ-NISTCSF2-PRDS-01, REQ-PIPEDA-4.7-01]
+
+  - id: CTL-CLS-005
+    title: Access to sensitive data limited to screened, approved people and systems, with unauthorised access detected and escalated
+    domain: CLS
+    type: detective
+    policy: POL-04
+    standard: STD-CLS-01
+    owner_role: Data Owner
+    frequency: quarterly
+    status: review
+    test: "For a sample of Restricted data stores, confirm everyone with access meets the STD-CLS-01 s.6 personnel requirements (role, screening level), access was approved by the data owner and recertified on time, and monitoring rules for unusual access are active. Review the quarter's unauthorised access alerts and confirm each was triaged within target and escalated where confirmed (STD-GOV-03; OSFI to be informed immediately for suspected foreign interference)."
+    evidence: ["Access lists and screening records", "Recertification records", "Access monitoring alerts and triage log"]
+    metrics: [MET-CLS-07]
+    incident_types: [INC-PRV-01]
+    satisfies: [REQ-OSFI-IS-8-02]
+
+  - id: CTL-RET-001
+    title: Retention schedule covers every record class, including FINTRAC records, and is applied in data stores
+    domain: RET
+    type: preventive
+    policy: POL-06
+    standard: STD-RET-01
+    owner_role: Data Owner
+    frequency: semi-annual
+    status: review
+    test: "Confirm every record class in the retention schedule has an owner, legal or business basis, retention period, trigger event and disposal method, and that FINTRAC record types carry at least five years from the correct trigger. For a sample of data stores, confirm each record class it holds is mapped to the schedule, retention is applied (automated or by documented review), legal holds are recorded and respected, and records past retention were disposed of or have a recorded reason."
+    evidence: ["Retention schedule", "Store-to-schedule mapping", "Legal hold register", "Disposal run logs"]
+    metrics: [MET-RET-01, MET-RET-02]
+    incident_types: [INC-RET-01]
+    satisfies: [REQ-FINTRAC-REC-01, REQ-PIPEDA-4.5-01, REQ-NISTCSF2-IDAM-08]
+
+  - id: CTL-RET-002
+    title: Data and media disposed of securely, with evidence, and never under legal hold
+    domain: RET
+    type: preventive
+    policy: POL-06
+    standard: STD-RET-01
+    owner_role: Data Steward
+    frequency: quarterly
+    status: review
+    test: "For a sample of disposals (records deleted at end of retention and decommissioned devices or media), confirm the method matched STD-RET-01 s.5 for the classification, a disposal certificate or log exists, the records were not under legal hold, and backups follow the stated backup expiry."
+    evidence: ["Disposal certificates and logs", "Decommissioning records", "Legal hold checks"]
+    metrics: [MET-RET-03]
+    incident_types: [INC-RET-01]
+    satisfies: [REQ-OSFI-B13-2.2-02, REQ-NISTCSF2-IDAM-08]
+
+  - id: CTL-RET-003
+    title: Records can be produced to regulators within the required time (FINTRAC 30 days)
+    domain: RET
+    type: detective
+    policy: POL-06
+    standard: STD-RET-01
+    owner_role: Chief Data Officer
+    frequency: annual
+    status: review
+    test: "Run a retrieval test (STD-RET-01 s.6) on a sample of FINTRAC record types across at least two business lines, including records held by a third party and records for closed accounts near the end of their retention. Confirm each record was produced in readable form within the target (well inside 30 days), and log any gaps with owners."
+    evidence: ["Retrieval test plan and results", "Gap log"]
+    metrics: [MET-RET-04]
+    incident_types: [INC-RET-01]
+    satisfies: [REQ-FINTRAC-REC-02]
 

@@ -27,9 +27,9 @@ All personal information about identifiable individuals (customers, prospects, e
 | 2 | Identifying purposes | Purposes identified, documented and appropriate before collection | STD-PRV-01 §2 | CTL-PRV-002 |
 | 3 | Consent | Meaningful consent, in a form suited to sensitivity; withdrawal honoured | STD-PRV-01 §3 | CTL-PRV-003 |
 | 4 | Limiting collection | Only what the purposes need, by fair and lawful means | STD-PRV-01 §4 | CTL-PRV-004 |
-| 5 | Limiting use, disclosure and retention | Used only for identified purposes; kept only as long as needed | STD-PRV-01 §2, §4; retention schedule (v0.7) | CTL-PRV-004 |
+| 5 | Limiting use, disclosure and retention | Used only for identified purposes; kept only as long as needed | STD-PRV-01 §2, §4; POL-06, STD-RET-01 | CTL-PRV-004, CTL-RET-001 |
 | 6 | Accuracy | As accurate and complete as the purposes need | STD-DQ-01; STD-PRV-01 §5 | CTL-DQ-001, CTL-PRV-005 |
-| 7 | Safeguards | Protection matched to sensitivity, including in disposal | STD-MDL-01 §6; STD-PRV-01 §4 | CTL-CLS-001, CTL-PRV-004 |
+| 7 | Safeguards | Protection matched to sensitivity, including in disposal | STD-CLS-01; STD-PRV-01 §4 | CTL-CLS-001, CTL-PRV-004 |
 | 8 | Openness | Privacy policy and notices readily available and plain | STD-PRV-01 §2 | CTL-PRV-002 |
 | 9 | Individual access | Access and correction within 30 days | STD-PRV-01 §5 | CTL-PRV-005 |
 | 10 | Challenging compliance | Simple complaint process with fixes where justified | STD-PRV-01 §5 | CTL-PRV-005 |

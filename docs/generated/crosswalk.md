@@ -32,12 +32,22 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 | REQ-DMBOK-MD-01 | Metadata Management knowledge area | Manage business, technical and operational metadata, including lineage, so data can be found, understood and trusted. | CTL-MDL-003 | POL-07 | MET-MDL-03; MET-MDL-04 | INC-DQ-02 |
 | REQ-DMBOK-RMD-01 | Reference and Master Data knowledge area | Manage shared reference and master data so that core entities and code sets are consistent, authoritative and controlled across systems. | CTL-RMD-001 | POL-10 | MET-RMD-01; MET-RMD-02 | INC-DQ-01 |
 
+## Proceeds of Crime (Money Laundering) and Terrorist Financing Act and Regulations: record keeping (FINTRAC guidance for financial entities)
+
+| Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
+|---|---|---|---|---|---|---|
+| REQ-FINTRAC-REC-01 | PCMLTFR record keeping; FINTRAC guidance for financial entities | Keep each prescribed record for at least five years from the date set for that record type (creation, report submission or account closing), in a form from which a paper copy can easily be produced. | CTL-RET-001 | POL-06 | MET-RET-01; MET-RET-02 | INC-RET-01 |
+| REQ-FINTRAC-REC-02 | PCMLTFR record keeping; FINTRAC guidance for financial entities | Be able to provide prescribed records to FINTRAC within 30 days of a request, including records kept for the institution by employees, contractors or third parties. | CTL-RET-003 | POL-06 | MET-RET-04 | INC-RET-01 |
+
 ## NIST Cybersecurity Framework 2.0
 
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
 | REQ-NISTCSF2-GVRR-01 | GV.RR Roles, Responsibilities, and Authorities | Establish, communicate and enforce roles, responsibilities and authorities, including leadership accountability. | CTL-OWN-001; CTL-OWN-002; CTL-GOV-008 | POL-01 | MET-GOV-10; MET-OWN-01; MET-OWN-02 | INC-OWN-01 |
 | REQ-NISTCSF2-IDAM-01 | ID.AM-07 | Maintain inventories of data and the related metadata for designated data types. | CTL-MDL-001 | POL-07 | MET-MDL-01 | INC-DQ-02 |
+| REQ-NISTCSF2-IDAM-08 | ID.AM-08 | Manage systems, services and data throughout their lifecycles, including disposal. | CTL-RET-001; CTL-RET-002 | POL-06 | MET-RET-01; MET-RET-02; MET-RET-03 | INC-RET-01 |
+| REQ-NISTCSF2-PRDS-01 | PR.DS-01, PR.DS-02, PR.DS-10 | Protect the confidentiality, integrity and availability of data at rest, in transit and in use. | CTL-CLS-004 | POL-04 | MET-CLS-06 | INC-PRV-01 |
+| REQ-NISTCSF2-PRDS-11 | PR.DS-11 | Create, protect, maintain and test backups of data. | CTL-OPS-001 | POL-02 | MET-OPS-01; MET-OPS-02 |  |
 
 ## NIST Privacy Framework 1.0
 
@@ -61,6 +71,11 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
 | REQ-OSFI-B13-2.2-01 | s.2.2 Technology asset management | Keep a current, complete inventory of assets, including those that store or process the institution's information, categorised by criticality and with dependencies documented. DGOS covers the information (data) part of this inventory; technology asset management sits with IT. | CTL-MDL-001; CTL-OPS-001 | POL-02; POL-07 | MET-MDL-01; MET-OPS-01; MET-OPS-02 | INC-DQ-02 |
+| REQ-OSFI-B13-2.2-02 | s.2.2 Technology asset management (secure disposal) | Dispose of technology assets securely at end of life so that the data they hold cannot be recovered. | CTL-RET-002 | POL-06 | MET-RET-03 | INC-RET-01 |
+| REQ-OSFI-B13-2.9-01 | s.2.9 Disaster recovery | Have backup and recovery controls that are tested periodically against severe but plausible scenarios, with data security (such as encryption) and backup locations addressed. | CTL-OPS-001 | POL-02 | MET-OPS-01; MET-OPS-02 |  |
+| REQ-OSFI-B13-3.1.4-01 | s.3.1.4 Data are identified, classified and protected | Classify structured and unstructured data by confidentiality, apply matching controls against unauthorised access, and run periodic discovery scans to find data held outside its controls. | CTL-CLS-003 | POL-04 | MET-CLS-04; MET-CLS-05 | INC-PRV-01 |
+| REQ-OSFI-B13-3.2.2-01 | s.3.2.2 Cryptography | Use strong cryptography to protect the confidentiality, integrity and authenticity of data, manage encryption keys across their lifecycle, and reassess cryptographic standards regularly. | CTL-CLS-004 | POL-04 | MET-CLS-06 | INC-PRV-01 |
+| REQ-OSFI-B13-3.2.5-01 | s.3.2.5 Data protection and loss prevention | Starting from the classification, apply risk-based protection across the data lifecycle, including data loss prevention for data at rest, in transit and in use. | CTL-CLS-004 | POL-04 | MET-CLS-06 | INC-PRV-01 |
 
 ## Corporate Governance Guideline (2018)
 
@@ -85,7 +100,7 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 | REQ-OSFI-E21-4.7-06 | s.4.7 Data risk management (breaches and incidents); s.2.3 event capture and root cause | Escalate and respond to data breaches and data incidents promptly, record them as operational risk events, find their root causes and act on the lessons. | CTL-GOV-007; CTL-PRV-001 | POL-01; POL-05 | MET-GOV-08; MET-GOV-09; MET-PRV-01; MET-PRV-02 | INC-DQ-01; INC-DQ-02; INC-OWN-01; INC-PRV-01 |
 | REQ-OSFI-E21-4.7-07 | s.4.7 Data risk management (training) | Train the people who manage or oversee data so they can carry out their data responsibilities. | CTL-GOV-008 | POL-01 | MET-GOV-10 | INC-OWN-01 |
 | REQ-OSFI-E21-4.7-08 | s.4.7 Data risk management (architecture and infrastructure) | Have data architecture and infrastructure that can collect, aggregate, trace the lineage of and report critical data reliably. | CTL-ARC-001; CTL-MDL-003 | POL-01; POL-07 | MET-ARC-01; MET-MDL-03; MET-MDL-04 | INC-DQ-02 |
-| REQ-OSFI-E21-4.7-09 | s.4.7 Data risk management (classification and protection) | Classify data by sensitivity and protect it, including its confidentiality, in line with that classification throughout its lifecycle. | CTL-CLS-001 | POL-01 | MET-CLS-01 | INC-PRV-01 |
+| REQ-OSFI-E21-4.7-09 | s.4.7 Data risk management (classification and protection) | Classify data by sensitivity and protect it, including its confidentiality, in line with that classification throughout its lifecycle. | CTL-CLS-001; CTL-CLS-003 | POL-04 | MET-CLS-01; MET-CLS-04; MET-CLS-05 | INC-PRV-01 |
 
 ## Guideline E-23: Model Risk Management (2027)
 
@@ -102,6 +117,13 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 | REQ-OSFI-E23-D-05 | s.D.2 Model development; Model review | Document how development data was selected, created, transformed, accessed and maintained; review the model when its data changes significantly (for example a new source or a shift in data quality). | CTL-AIM-002 | POL-09 | MET-AIM-03; MET-AIM-04 | INC-AIM-01 |
 | REQ-OSFI-E23-D-06 | s.D.2 Model deployment | Before deployment, confirm production data is consistent with the data the model was developed on, and assess data-related risks such as infrastructure and cyber security. | CTL-AIM-003 | POL-09 | MET-AIM-05; MET-AIM-06 | INC-AIM-01 |
 | REQ-OSFI-E23-D-07 | s.D.2 Model monitoring | Monitor changes in model input data, including drift, against set thresholds, with contingency plans and escalation when thresholds are breached. | CTL-AIM-003 | POL-09 | MET-AIM-05; MET-AIM-06 | INC-AIM-01 |
+
+## Integrity and Security Guideline
+
+| Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
+|---|---|---|---|---|---|---|
+| REQ-OSFI-IS-8-01 | s.4.4 Principle 8 Data and information | Keep data confidential, accurate and available across its lifecycle; identify, classify and protect structured and unstructured data by access need, taking account of exposure to malicious activity, undue influence and foreign interference. | CTL-CLS-003 | POL-04 | MET-CLS-04; MET-CLS-05 | INC-PRV-01 |
+| REQ-OSFI-IS-8-02 | s.4.4 Principle 8 Data and information | Set personnel access requirements for sensitive data, and have ways to detect and escalate unauthorised access by people or systems, with defences proportionate to the threat and the harm. | CTL-CLS-005 | POL-04 | MET-CLS-07 | INC-PRV-01 |
 
 ## Technology and Cyber Security Incident Reporting (Advisory)
 
@@ -122,9 +144,9 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 | REQ-PIPEDA-4.2-01 | Schedule 1, Principle 4.2 Identifying purposes; s.5(3) | Identify and document the purposes for collecting personal information at or before collection, and limit them to purposes a reasonable person would consider appropriate in the circumstances. | CTL-PRV-002 | POL-05 | MET-PRV-03 | INC-PRV-01 |
 | REQ-PIPEDA-4.3-01 | Schedule 1, Principle 4.3 Consent; s.6.1 | Obtain meaningful consent for collection, use and disclosure, in a form suited to the sensitivity of the information and the individual's reasonable expectations, so the individual understands the nature, purpose and consequences; let individuals withdraw consent on reasonable notice. | CTL-PRV-003 | POL-05 | MET-PRV-04 | INC-PRV-01 |
 | REQ-PIPEDA-4.4-01 | Schedule 1, Principle 4.4 Limiting collection | Collect only the personal information needed for the identified purposes, by fair and lawful means. | CTL-PRV-004 | POL-05 | MET-PRV-05 | INC-PRV-01 |
-| REQ-PIPEDA-4.5-01 | Schedule 1, Principle 4.5 Limiting use, disclosure and retention | Use or disclose personal information only for the purposes it was collected for, unless the individual consents or the law requires or permits it; keep it only as long as needed for those purposes, then destroy, erase or anonymise it. | CTL-PRV-004 | POL-05 | MET-PRV-05 | INC-PRV-01 |
+| REQ-PIPEDA-4.5-01 | Schedule 1, Principle 4.5 Limiting use, disclosure and retention | Use or disclose personal information only for the purposes it was collected for, unless the individual consents or the law requires or permits it; keep it only as long as needed for those purposes, then destroy, erase or anonymise it. | CTL-PRV-004; CTL-RET-001 | POL-05; POL-06 | MET-PRV-05; MET-RET-01; MET-RET-02 | INC-PRV-01; INC-RET-01 |
 | REQ-PIPEDA-4.6-01 | Schedule 1, Principle 4.6 Accuracy | Keep personal information as accurate, complete and up to date as needed for the purposes it is used for. | CTL-DQ-001; CTL-PRV-005 | POL-03; POL-05 | MET-DQ-01; MET-DQ-02; MET-PRV-06; MET-PRV-07 | INC-DQ-01; INC-PRV-01 |
-| REQ-PIPEDA-4.7-01 | Schedule 1, Principle 4.7 Safeguards | Protect personal information with security safeguards (physical, organisational and technological) appropriate to its sensitivity, including during disposal. | CTL-CLS-001; CTL-PRV-004; CTL-PRV-006 | POL-01; POL-05 | MET-CLS-01; MET-PRV-05; MET-PRV-08 | INC-PRV-01 |
+| REQ-PIPEDA-4.7-01 | Schedule 1, Principle 4.7 Safeguards | Protect personal information with security safeguards (physical, organisational and technological) appropriate to its sensitivity, including during disposal. | CTL-CLS-001; CTL-PRV-004; CTL-PRV-006; CTL-CLS-004 | POL-04; POL-05 | MET-CLS-01; MET-CLS-06; MET-PRV-05; MET-PRV-08 | INC-PRV-01 |
 | REQ-PIPEDA-4.8-01 | Schedule 1, Principle 4.8 Openness | Make information about policies and practices for managing personal information readily available and understandable. | CTL-PRV-002 | POL-05 | MET-PRV-03 | INC-PRV-01 |
 | REQ-PIPEDA-4.9-01 | Schedule 1, Principle 4.9 Individual access; s.8 | On written request, tell individuals whether the organisation holds their personal information, give access to it and an account of its use and disclosure, within 30 days unless extended as the Act allows; correct it where shown to be inaccurate or incomplete. | CTL-PRV-005 | POL-05 | MET-PRV-06; MET-PRV-07 | INC-PRV-01 |
 
@@ -153,12 +175,12 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 | CTL-CLS-002 | Sensitive data kept out of unapproved AI tools, and AI agent access to data scoped, logged and reviewed | preventive | Chief Data Officer | quarterly | REQ-OSFI-AI-BULLETIN-02, REQ-OSFI-AI-BULLETIN-05 |
 | CTL-AIM-006 | Material AI-assisted decisions have a named accountable person and an auditable record, and prompts and outputs are monitored | detective | Data Owner | quarterly | REQ-OSFI-AI-BULLETIN-03 |
 | CTL-SHR-001 | Vendor and third-party model and AI contracts include the model data clause, with vendor data documentation on file | preventive | Model Owner | annual | REQ-OSFI-E23-B.2-01, REQ-OSFI-AI-BULLETIN-06 |
-| CTL-OPS-001 | Critical data mapped to critical operations, with restore tests within disruption tolerance | detective | Head of Data Governance | annual | REQ-OSFI-E21-3.1-01, REQ-OSFI-E21-3.2-01, REQ-OSFI-E21-4.7-05, REQ-OSFI-B13-2.2-01 |
+| CTL-OPS-001 | Critical data mapped to critical operations, with restore tests within disruption tolerance | detective | Head of Data Governance | annual | REQ-OSFI-E21-3.1-01, REQ-OSFI-E21-3.2-01, REQ-OSFI-E21-4.7-05, REQ-OSFI-B13-2.2-01, REQ-OSFI-B13-2.9-01, REQ-NISTCSF2-PRDS-11 |
 | CTL-GOV-007 | Data incidents logged, rated, escalated and notified externally within STD-GOV-03 timelines | detective | Head of Data Governance | quarterly | REQ-OSFI-E21-4.7-06, REQ-OSFI-TCSIR-01, REQ-OSFI-E21-1.2-01 |
 | CTL-PRV-001 | Every privacy breach assessed for real risk of significant harm, notified when required and recorded for 24 months | detective | Chief Privacy Officer | quarterly | REQ-PIPEDA-10.1-01, REQ-PIPEDA-10.2-01, REQ-PIPEDA-10.3-01, REQ-OSFI-E21-4.7-06, REQ-PIPEDA-4.1-01 |
 | CTL-GOV-008 | Role-based data training completed on time by owners, custodians, model and AI roles, executives and data risk staff | preventive | Head of Data Governance | semi-annual | REQ-OSFI-E21-4.7-07, REQ-NISTCSF2-GVRR-01, REQ-OSFI-E23-B.1-01 |
 | CTL-ARC-001 | Data architecture sign-off for changes affecting CDEs or critical operations' data | preventive | Chief Data Officer | quarterly | REQ-OSFI-E21-4.7-08, REQ-BCBS239-P4-01, REQ-BCBS239-P2-01 |
-| CTL-CLS-001 | Every CDE classified under the interim scheme, with access to its system of record matching the level | preventive | Data Owner | semi-annual | REQ-OSFI-E21-4.7-09, REQ-PIPEDA-4.7-01 |
+| CTL-CLS-001 | Every CDE classified under STD-CLS-01, with access to its system of record matching the level | preventive | Data Owner | semi-annual | REQ-OSFI-E21-4.7-09, REQ-PIPEDA-4.7-01 |
 | CTL-MDL-003 | Critical report CDEs have business metadata and verified attribute-level lineage | preventive | Data Steward | semi-annual | REQ-BCBS239-P2-02, REQ-BCBS239-P3-02, REQ-OSFI-E21-4.7-08, REQ-DMBOK-MD-01 |
 | CTL-RPT-001 | Regulatory and risk reports inventoried with owner, frequency and distribution, and attested each cycle | preventive | Report Owner | per-report | REQ-BCBS239-P5-01, REQ-BCBS239-P7-01, REQ-BCBS239-P10-01, REQ-BCBS239-P11-01 |
 | CTL-RPT-002 | End-user computing tools in critical reporting inventoried, risk-rated and controlled | preventive | Report Owner | quarterly | REQ-BCBS239-P3-02 |
@@ -170,3 +192,9 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 | CTL-PRV-004 | Privacy impact assessment completed before new or changed processing of personal information, confirming necessity, use limits and safeguards | preventive | Chief Privacy Officer | per-change | REQ-PIPEDA-4.4-01, REQ-PIPEDA-4.5-01, REQ-PIPEDA-4.7-01 |
 | CTL-PRV-005 | Access, correction and privacy complaint requests answered within legal and internal time limits | detective | Chief Privacy Officer | quarterly | REQ-PIPEDA-4.9-01, REQ-PIPEDA-4.10-01, REQ-PIPEDA-4.6-01 |
 | CTL-PRV-006 | Service providers processing personal information assessed and bound by contract to comparable protection | preventive | Chief Privacy Officer | annual | REQ-PIPEDA-4.1.3-01, REQ-PIPEDA-4.7-01 |
+| CTL-CLS-003 | Data stores classified, and discovery scans find and fix data held outside its classification controls | detective | Chief Data Officer | quarterly | REQ-OSFI-B13-3.1.4-01, REQ-OSFI-IS-8-01, REQ-OSFI-E21-4.7-09 |
+| CTL-CLS-004 | Protection rules for each classification level applied (encryption, key management and data loss prevention) | preventive | Chief Data Officer | semi-annual | REQ-OSFI-B13-3.2.2-01, REQ-OSFI-B13-3.2.5-01, REQ-NISTCSF2-PRDS-01, REQ-PIPEDA-4.7-01 |
+| CTL-CLS-005 | Access to sensitive data limited to screened, approved people and systems, with unauthorised access detected and escalated | detective | Data Owner | quarterly | REQ-OSFI-IS-8-02 |
+| CTL-RET-001 | Retention schedule covers every record class, including FINTRAC records, and is applied in data stores | preventive | Data Owner | semi-annual | REQ-FINTRAC-REC-01, REQ-PIPEDA-4.5-01, REQ-NISTCSF2-IDAM-08 |
+| CTL-RET-002 | Data and media disposed of securely, with evidence, and never under legal hold | preventive | Data Steward | quarterly | REQ-OSFI-B13-2.2-02, REQ-NISTCSF2-IDAM-08 |
+| CTL-RET-003 | Records can be produced to regulators within the required time (FINTRAC 30 days) | detective | Chief Data Officer | annual | REQ-FINTRAC-REC-02 |

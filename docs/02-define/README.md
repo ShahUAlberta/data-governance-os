@@ -21,7 +21,9 @@ Keep policies short (principles, accountabilities, mandatory outcomes) and put t
 | [POL-01](policies/POL-01-enterprise-data-governance.md) | Enterprise Data Governance Policy | draft |
 | [POL-02](policies/POL-02-data-risk-management.md) | Data Risk Management Policy | draft |
 | [POL-03](policies/POL-03-data-quality.md) | Data Quality Policy | draft |
+| [POL-04](policies/POL-04-classification-handling.md) | Data Classification and Handling Policy | draft |
 | [POL-05](policies/POL-05-privacy-personal-information.md) | Privacy and Personal Information Policy | draft |
+| [POL-06](policies/POL-06-records-retention.md) | Records and Data Retention Policy | draft |
 | [POL-07](policies/POL-07-metadata-lineage-cde.md) | Metadata, Lineage and Critical Data Elements Policy | draft |
 | [POL-09](policies/POL-09-data-for-models-ai.md) | Data for Models and AI Policy | draft |
 | [POL-10](policies/POL-10-reference-master-data.md) | Reference and Master Data Policy | draft |
@@ -34,6 +36,8 @@ Keep policies short (principles, accountabilities, mandatory outcomes) and put t
 | [STD-MDL-02](standards/STD-MDL-02-lineage-provenance-minimum.md) | Minimum Lineage and Provenance Standard | draft |
 | [STD-MDL-03](standards/STD-MDL-03-metadata-lineage.md) | Metadata and Lineage Standard | draft |
 | [STD-RPT-01](standards/STD-RPT-01-regulatory-reporting-euc.md) | Regulatory Reporting and End-User Computing Standard | draft |
+| [STD-CLS-01](standards/STD-CLS-01-classification-handling.md) | Data Classification and Handling Standard | draft |
+| [STD-RET-01](standards/STD-RET-01-retention-disposal.md) | Retention Schedule and Disposal Standard | draft |
 | [STD-PRV-01](standards/STD-PRV-01-personal-information-handling.md) | Personal Information Handling Standard | draft |
 | [STD-AIM-01](standards/STD-AIM-01-model-data.md) | Model Data Standard | draft |
 | [STD-AIM-02](standards/STD-AIM-02-ai-tool-data-use.md) | AI Tool Data Use Standard | draft |

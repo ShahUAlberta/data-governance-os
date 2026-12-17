@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.7.0 (2026-12-17)
+Classification, security and retention slice (B-13, Integrity and Security Guideline, NIST CSF 2.0, FINTRAC record keeping).
+- Policies and standards: POL-04 Data Classification and Handling and STD-CLS-01 (four levels kept from the interim scheme, handling matrix, data store register, discovery scans, Restricted access reviews); POL-06 Records Retention and Disposal and STD-RET-01 (retention schedule, FINTRAC record classes, legal holds, disposal methods and evidence, regulatory retrieval within 10 business days). STD-MDL-01 §6 now points to STD-CLS-01.
+- Requirements: B-13 §2.2, §2.9, §3.1.4, §3.2.2, §3.2.5; Integrity and Security principle 8 (two); NIST CSF 2.0 ID.AM-08, PR.DS-01, PR.DS-11; FINTRAC record keeping (two). 81 requirements.
+- Register: FINTRAC added (applicable, record keeping only); B-13, Integrity and Security and NIST CSF 2.0 re-checked 2026-12-17. The Integrity and Security warning is cleared; B-10 remains (v0.8).
+- Controls and metrics: CTL-CLS-003 to 005, CTL-RET-001 to 003; MET-CLS-04 to 07, MET-RET-01 to 04; CTL-CLS-001 moves under POL-04 and STD-CLS-01. 44 controls, 58 metrics.
+- Respond: INC-RET-01 (retention or disposal failure) and PB-RET-01.
+- Templates and packs: retention schedule (with FINTRAC example rows); NIST CSF 2.0 mapping in `frameworks/nist-csf-2.md`.
+
 ## v0.6.0 (2026-12-17)
 Privacy slice (PIPEDA; Bill C-36 tracked).
 - Policies, standards and procedures: POL-05 Privacy and Personal Information (ten principles mapped to practice and controls); STD-PRV-01 Personal Information Handling (sensitivity, personal information inventory and notices, consent and withdrawal, privacy impact assessment triggers, access, correction and complaints, service provider due diligence); PRC-PRV-01 Real Risk of Significant Harm Assessment (sensitivity and probability scoring, decision and record). PB-PRV-01 and the privacy breach register now use PRC-PRV-01.

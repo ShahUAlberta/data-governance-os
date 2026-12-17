@@ -33,12 +33,12 @@ Every data risk assessment and the appetite statement use these categories. Each
 | 1 | Quality | Data is inaccurate, incomplete, inconsistent or late for its use | DQ | POL-03, STD-DQ-01 |
 | 2 | Accountability | No one answers for a critical domain or element | OWN | STD-OWN-01 |
 | 3 | Availability and loss | Data cannot be reached, or is lost, when a critical operation needs it | OPS | PRC-OPS-01, CTL-OPS-001 |
-| 4 | Integrity | Data is changed or corrupted without authorisation | OPS, CLS | PRC-OPS-01 (restore integrity); v0.7 |
-| 5 | Confidentiality and privacy | Data is disclosed, accessed or used without authority, including privacy breaches | CLS, PRV | STD-GOV-03, PB-PRV-01, STD-MDL-01 §6 (interim classification); POL-05, STD-PRV-01; v0.7 |
+| 4 | Integrity | Data is changed or corrupted without authorisation | OPS, CLS | PRC-OPS-01 (restore integrity); STD-CLS-01 |
+| 5 | Confidentiality and privacy | Data is disclosed, accessed or used without authority, including privacy breaches | CLS, PRV | STD-GOV-03, PB-PRV-01; POL-04, STD-CLS-01, POL-05, STD-PRV-01 |
 | 6 | Traceability and aggregation | Critical data cannot be traced to source or aggregated quickly and correctly | MDL, ARC, RPT | STD-MDL-01; STD-ARC-01; POL-07, STD-MDL-03, STD-RPT-01 |
 | 7 | Inappropriate use | Data is used outside its purpose, consent or fitness (including models and AI) | PRV, AIM | POL-09, STD-AIM-01, STD-AIM-02, PB-AIM-01; POL-05, STD-PRV-01 |
 | 8 | Third-party data | A third party mishandles, loses or fails to return data | SHR | v0.8 |
-| 9 | Retention and disposal | Data is kept too long, or disposed of before a legal or business need ends | RET | v0.7 |
+| 9 | Retention and disposal | Data is kept too long, or disposed of before a legal or business need ends | RET | POL-06, STD-RET-01, PB-RET-01 |
 
 ## 5. Data risk appetite
 5.1 The Board Risk Committee approves a data risk appetite statement at least annually, as part of, or consistent with, the enterprise risk appetite framework. The template is [templates/data-risk-appetite-statement.md](../../../templates/data-risk-appetite-statement.md).

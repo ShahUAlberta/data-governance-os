@@ -31,8 +31,8 @@ frameworks:
     applicable: true
     jurisdiction: CA-federal
     url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/technology-cyber-risk-management
-    notes: "Final July 2022. Data-relevant sections: technology asset inventory with criticality (s.2.2), backup and recovery (s.2.9), data identification and classification with discovery scans (s.3.1.4), cryptography (s.3.2.2), classification-driven data protection and loss prevention (s.3.2.5). E-21 s.4.7 points here for classification and protection. Classification requirements are planned for the classification and security release."
-    last_reviewed: 2026-12-06
+    notes: "Final July 2022. Data-relevant sections: technology asset inventory with criticality (s.2.2), backup and recovery (s.2.9), data identification and classification with discovery scans (s.3.1.4), cryptography (s.3.2.2), classification-driven data protection and loss prevention (s.3.2.5). E-21 s.4.7 points here for classification and protection. Re-checked 2026-12-17: no revision found (page modified 2026-10-15 with no stated change). Classification, protection, cryptography, disposal and backup requirements mapped in v0.7 (POL-04, STD-CLS-01, POL-06)."
+    last_reviewed: 2026-12-17
 
   - id: OSFI-B10
     name: "Guideline B-10: Third-Party Risk Management"
@@ -79,8 +79,8 @@ frameworks:
     applicable: true
     jurisdiction: CA-federal
     url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/integrity-security-guideline
-    notes: "Published 2024-01-31; applies to all FRFIs, risk-based. Principle 8 (s.4.4) expects data confidentiality, integrity and availability across the lifecycle; structured and unstructured data identified, classified and protected by access need, considering foreign interference; defined access to sensitive data, with detection and escalation of unauthorised access. Requirements are planned for the classification and security release; the validator warns until then."
-    last_reviewed: 2026-12-06
+    notes: "Published 2024-01-31; applies to all FRFIs, risk-based. Principle 8 (s.4.4) expects data confidentiality, integrity and availability across the lifecycle; structured and unstructured data identified, classified and protected by access need, considering foreign interference; defined access to sensitive data, with detection and escalation of unauthorised access. Re-checked 2026-12-17: no revision found. Principle 8 mapped in v0.7 (STD-CLS-01); principle 9 (third-party due diligence scaled to data access) is planned for the third-party release (v0.8)."
+    last_reviewed: 2026-12-17
 
   - id: OSFI-AI-BULLETIN
     name: "Technology Risk Bulletin: Generative and Agentic Artificial Intelligence"
@@ -167,7 +167,19 @@ frameworks:
     status: in-force
     applicable: true
     jurisdiction: global
-    last_reviewed: 2026-12-05
+    notes: "Published 2024-02-26. Used as a control vocabulary: GV.RR, ID.AM-07, ID.AM-08, PR.DS-01, -02, -10, -11 mapped (frameworks/nist-csf-2.md)."
+    last_reviewed: 2026-12-17
+
+  - id: FINTRAC
+    name: "Proceeds of Crime (Money Laundering) and Terrorist Financing Act and Regulations: record keeping (FINTRAC guidance for financial entities)"
+    issuer: Parliament of Canada / FINTRAC
+    type: statute
+    status: in-force
+    applicable: true
+    jurisdiction: CA-federal
+    url: https://fintrac-canafe.canada.ca/guidance-directives/recordkeeping-document/record/fin-eng
+    notes: "Record keeping only (DGOS does not cover AML programme design). Financial entities keep prescribed records (account, transaction, large cash and virtual currency, EFT, reports to FINTRAC and others) for at least five years, from the date created, the report date or the account closing date depending on the record; electronic or machine-readable form is fine if a paper copy can easily be produced; records must be provided to FINTRAC within 30 days of a request. Guidance page published April 2022; re-checked 2026-12-17."
+    last_reviewed: 2026-12-17
 
   - id: NIST-PF
     name: "NIST Privacy Framework 1.0"
