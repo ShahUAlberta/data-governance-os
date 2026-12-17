@@ -2,10 +2,10 @@
 
 | Field | Value |
 |---|---|
-| Parent policy | POL-09 (moves under POL-07 when that policy is written in v0.5) |
+| Parent policy | POL-07 (moved from POL-09 on 2026-12-17); used by POL-09 for model and AI inputs |
 | Approver | Data Owner Council |
 | Status | Draft v0.1 (2026-12-17) |
-| Review cycle | Annual; replaced or extended by the full lineage standard in v0.5 |
+| Review cycle | Annual; extended for critical reports by STD-MDL-03 |
 | Controls | CTL-MDL-002 |
 | Supports | REQ-OSFI-E23-D-03, REQ-OSFI-AI-BULLETIN-01 |
 
@@ -46,4 +46,4 @@ Records are verified by the data steward: on creation, after any change to a hop
 |---|---|---|
 | Granularity | Data set level | Attribute level for CDEs |
 | Capture | Documented manually | Captured automatically by lineage tooling and reconciled |
-| Coverage | Inputs to in-scope models and registered AI uses | All CDEs (v0.5) |
+| Coverage | Inputs to in-scope models and registered AI uses | All CDEs (STD-MDL-03) |

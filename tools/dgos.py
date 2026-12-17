@@ -9,6 +9,8 @@ Usage:
   python tools/dgos.py generate     # regenerate every generated output (crosswalk, scorecard, selfcheck)
   python tools/dgos.py coverage     # print coverage summary by framework
   python tools/dgos.py trace ID     # print the traceability chain for any catalogue ID
+  python tools/dgos.py dqcheck CONTRACT DATA.csv [OBJECT]
+                                    # run an ODCS data contract's quality rules on a CSV extract; exit 1 on failure
 """
 from __future__ import annotations
 
@@ -504,9 +506,194 @@ def trace(c, item_id: str) -> int:
     return 0
 
 
+# --- dqcheck: run ODCS (v3.x) library quality rules against a CSV extract ---------------------------
+
+# DGOS dimension names (STD-DQ-01 s.1) mapped to ODCS dimension values.
+ODCS_DIMENSIONS = {
+    "ac": "accuracy", "accuracy": "accuracy", "cp": "completeness", "completeness": "completeness",
+    "cf": "conformity", "conformity": "conformity", "cs": "consistency", "consistency": "consistency",
+    "cv": "coverage", "coverage": "coverage", "tm": "timeliness", "timeliness": "timeliness",
+    "uq": "uniqueness", "uniqueness": "uniqueness",
+}
+DGOS_TO_ODCS = {"completeness": "completeness", "validity": "conformity", "accuracy": "accuracy",
+                "consistency": "consistency", "timeliness": "timeliness", "uniqueness": "uniqueness"}
+OPERATORS = {
+    "mustBe": lambda v, t: v == t,
+    "mustNotBe": lambda v, t: v != t,
+    "mustBeGreaterThan": lambda v, t: v > t,
+    "mustBeGreaterOrEqualTo": lambda v, t: v >= t,
+    "mustBeLessThan": lambda v, t: v < t,
+    "mustBeLessOrEqualTo": lambda v, t: v <= t,
+    "mustBeBetween": lambda v, t: t[0] < v < t[1],
+    "mustNotBeBetween": lambda v, t: not (t[0] < v < t[1]),
+}
+
+
+def _custom(item) -> dict:
+    return {cp.get("property"): cp.get("value") for cp in (item or {}).get("customProperties", []) or []}
+
+
+def _is_blank(v) -> bool:
+    return v is None or str(v).strip() == ""
+
+
+def _type_ok(v: str, logical: str | None, fmt: str | None) -> bool:
+    if _is_blank(v) or not logical:
+        return True
+    try:
+        if logical == "integer":
+            int(v)
+        elif logical == "number":
+            float(v)
+        elif logical == "boolean":
+            return v.strip().lower() in {"true", "false", "0", "1"}
+        elif logical == "date":
+            dt.datetime.strptime(v, (fmt or "yyyy-MM-dd").replace("yyyy", "%Y").replace("MM", "%m").replace("dd", "%d"))
+    except ValueError:
+        return False
+    return True
+
+
+def _measure(rule: dict, rows: list[dict], prop: str | None) -> int | None:
+    metric = rule.get("metric")
+    args = rule.get("arguments") or {}
+    values = [r.get(prop) for r in rows] if prop else []
+    if metric == "rowCount":
+        return len(rows)
+    if metric == "nullValues":
+        return sum(1 for v in values if _is_blank(v))
+    if metric == "missingValues":
+        missing = {str(m) for m in args.get("missingValues", []) if m is not None}
+        return sum(1 for v in values if _is_blank(v) or str(v) in missing)
+    if metric == "invalidValues":
+        valid = args.get("validValues")
+        pattern = args.get("pattern")
+        bad = 0
+        for v in values:
+            if _is_blank(v):
+                continue
+            if valid is not None and v not in {str(x) for x in valid}:
+                bad += 1
+            elif pattern and not re.fullmatch(pattern, v):
+                bad += 1
+        return bad
+    if metric == "duplicateValues":
+        keys = args.get("properties") or ([prop] if prop else [])
+        seen, dup = set(), 0
+        for r in rows:
+            k = tuple(r.get(x) for x in keys)
+            if any(_is_blank(x) for x in k):
+                continue
+            dup += k in seen
+            seen.add(k)
+        return dup
+    return None
+
+
+def dqcheck(contract_path: str, data_path: str, object_name: str | None = None) -> int:
+    """Run an ODCS data contract's library quality rules (plus required, unique and type checks) on a CSV."""
+    with open(contract_path, encoding="utf-8") as f:
+        contract = yaml.safe_load(f)
+    objects = contract.get("schema") or []
+    obj = next((o for o in objects if o.get("name") == object_name), None) if object_name else (objects[0] if len(objects) == 1 else None)
+    if obj is None:
+        print("Name the schema object to check: " + ", ".join(o.get("name", "?") for o in objects))
+        return 2
+    with open(data_path, newline="", encoding="utf-8") as f:
+        rows = list(csv.DictReader(f))
+    n = len(rows)
+
+    results = []  # (property, rule id, dimension, measured, expectation, status, weight)
+    cde_weight = {}
+    declared = defaultdict(set)
+    required_dims = {}
+
+    def evaluate(rule, prop, weight):
+        rid = rule.get("id") or rule.get("name") or rule.get("metric") or rule.get("type", "rule")
+        dim = ODCS_DIMENSIONS.get(str(rule.get("dimension", "")).lower(), rule.get("dimension", ""))
+        if prop:
+            declared[prop].add(dim)
+        rtype = rule.get("type", "library")
+        if rtype != "library":
+            results.append((prop or obj["name"], rid, dim, "", f"{rtype} rule", "SKIP", weight))
+            return
+        measured = _measure(rule, rows, prop)
+        if measured is None:
+            results.append((prop or obj["name"], rid, dim, "", f"unsupported metric {rule.get('metric')}", "SKIP", weight))
+            return
+        value = round(100.0 * measured / n, 4) if rule.get("unit") == "percent" and n else measured
+        ops = [(k, rule[k]) for k in OPERATORS if k in rule]
+        if not ops:
+            results.append((prop or obj["name"], rid, dim, value, "no threshold", "SKIP", weight))
+            return
+        ok = all(OPERATORS[k](value, t) for k, t in ops)
+        expect = ", ".join(f"{k} {t}" for k, t in ops) + (" %" if rule.get("unit") == "percent" else "")
+        results.append((prop or obj["name"], rid, dim, value, expect, "PASS" if ok else "FAIL", weight))
+
+    for rule in obj.get("quality", []) or []:
+        evaluate(rule, None, 1)
+    for p in obj.get("properties", []) or []:
+        name = p["name"]
+        cp = _custom(p)
+        weight = int(cp.get("dgosWeight", 3 if p.get("criticalDataElement") else 1))
+        if p.get("criticalDataElement"):
+            cde_weight[name] = (cp.get("dgosCdeId", ""), weight)
+            dims = cp.get("dgosRequiredDimensions") or []
+            required_dims[name] = {DGOS_TO_ODCS.get(str(d).lower(), str(d).lower()) for d in dims}
+        if name not in (rows[0].keys() if rows else []):
+            results.append((name, "column-present", "completeness", "missing", "column in extract", "FAIL", weight))
+            continue
+        if p.get("required"):
+            evaluate({"id": f"{name}-required", "metric": "nullValues", "mustBe": 0, "dimension": "completeness"}, name, weight)
+        if p.get("unique") or p.get("primaryKey"):
+            evaluate({"id": f"{name}-unique", "metric": "duplicateValues", "mustBe": 0, "dimension": "uniqueness"}, name, weight)
+        fmt = (p.get("logicalTypeOptions") or {}).get("format")
+        bad_type = sum(1 for r in rows if not _type_ok(r.get(name), p.get("logicalType"), fmt))
+        results.append((name, f"{name}-type", "conformity", bad_type, f"logicalType {p.get('logicalType')}", "PASS" if bad_type == 0 else "FAIL", weight))
+        declared[name].add("conformity")
+        for rule in p.get("quality", []) or []:
+            evaluate(rule, name, weight)
+
+    print(f"Contract {contract.get('id', '?')} {contract.get('name', '')} v{contract.get('version', '?')} "
+          f"(ODCS {contract.get('apiVersion', '?')}), object {obj['name']}, {n} rows from {data_path}")
+    print()
+    print(f"{'property':32} {'rule':40} {'dimension':13} {'measured':>9}  {'expectation':36} status")
+    for prop, rid, dim, val, exp, st, _ in results:
+        print(f"{str(prop)[:32]:32} {str(rid)[:40]:40} {str(dim)[:13]:13} {str(val):>9}  {str(exp)[:36]:36} {st}")
+
+    run = [r for r in results if r[5] in ("PASS", "FAIL")]
+    failed = [r for r in run if r[5] == "FAIL"]
+    wsum = sum(r[6] for r in run)
+    score = 100.0 * sum(r[6] for r in run if r[5] == "PASS") / wsum if wsum else 0.0
+    print()
+    print(f"{len(run)} rules run, {len(failed)} failed, {sum(1 for r in results if r[5] == 'SKIP')} skipped "
+          f"(non-library rules run elsewhere).")
+    print(f"Weighted pass rate (input to MET-DQ-01, weights per STD-DQ-01 s.2.1): {score:.1f}%")
+    # Object-level rules, and SLA latency or frequency on the object, count towards every CDE in it.
+    object_dims = {ODCS_DIMENSIONS.get(str(r.get("dimension", "")).lower(), "") for r in obj.get("quality", []) or []}
+    for sla in contract.get("slaProperties", []) or []:
+        if str(sla.get("property", "")).lower() in {"latency", "ly", "frequency", "fy"} and \
+                str(sla.get("element", "")).split(".")[0] == obj["name"]:
+            object_dims.add("timeliness")
+    for name in required_dims:
+        declared[name] |= object_dims
+    if required_dims:
+        covered = 0
+        print("Required dimension coverage by CDE (input to MET-DQ-02):")
+        for name, dims in required_dims.items():
+            missing = sorted(dims - declared[name])
+            covered += not missing
+            cde = cde_weight[name][0]
+            print(f"  {cde or name}: " + ("all required dimensions have rules" if not missing else "missing " + ", ".join(missing)))
+        print(f"  {covered} of {len(required_dims)} CDEs fully covered.")
+    return 1 if failed else 0
+
+
 def main() -> int:
     if len(sys.argv) == 3 and sys.argv[1] == "trace":
         return trace(catalogue(), sys.argv[2])
+    if len(sys.argv) in (4, 5) and sys.argv[1] == "dqcheck":
+        return dqcheck(*sys.argv[2:])
     if len(sys.argv) != 2 or sys.argv[1] not in {"validate", "crosswalk", "scorecard", "selfcheck", "generate", "coverage"}:
         print(__doc__)
         return 2

@@ -8,9 +8,20 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
-| REQ-BCBS239-P1-01 | Principle 1 Governance | Board and senior management oversee a strong governance framework for risk data aggregation and reporting. | CTL-GOV-001; CTL-GOV-002 | POL-01 | MET-GOV-01; MET-GOV-02; MET-GOV-04 |  |
+| REQ-BCBS239-P1-01 | Principle 1 Governance | Board and senior management oversee a strong governance framework for risk data aggregation and reporting. | CTL-GOV-001; CTL-GOV-002; CTL-RPT-004 | POL-01; POL-03 | MET-GOV-01; MET-GOV-02; MET-GOV-04; MET-RPT-04 | INC-DQ-02 |
+| REQ-BCBS239-P1-02 | Principle 1 Governance | Document risk data aggregation capabilities and reporting practices, have them validated independently, and consider them when making changes such as new products, acquisitions or system changes. | CTL-RPT-004 | POL-03 | MET-RPT-04 | INC-DQ-02 |
+| REQ-BCBS239-P10-01 | Principle 10 Frequency | Have the board and senior management set how often each risk report is produced, according to the risk's nature, volatility and importance, and increase it in stress. | CTL-RPT-001 | POL-03 | MET-RPT-01 | INC-DQ-02 |
+| REQ-BCBS239-P11-01 | Principle 11 Distribution | Distribute risk reports promptly to the right recipients while keeping them confidential. | CTL-RPT-001 | POL-03 | MET-RPT-01 | INC-DQ-02 |
+| REQ-BCBS239-P2-01 | Principle 2 Data architecture and IT infrastructure | Design, build and maintain data architecture and IT infrastructure that support risk data aggregation and reporting in normal times and in stress or crisis. | CTL-ARC-001 | POL-01 | MET-ARC-01 |  |
+| REQ-BCBS239-P2-02 | Principle 2 Data architecture and IT infrastructure | Use integrated data taxonomies and metadata across the group (consistent definitions and identifiers for entities such as legal entities, counterparties, customers and accounts), with owners named for data and for aggregation processes. | CTL-MDL-003; CTL-RMD-001 | POL-07; POL-10 | MET-MDL-03; MET-MDL-04; MET-RMD-01; MET-RMD-02 | INC-DQ-01; INC-DQ-02 |
 | REQ-BCBS239-P3-01 | Principle 3 Accuracy and integrity | Produce accurate and reliable risk data, largely automated, with reconciliation and controls to limit error. | CTL-DQ-001; CTL-DQ-002; CTL-DQ-003 | POL-03 | MET-DQ-01; MET-DQ-02; MET-DQ-03; MET-DQ-04 | INC-DQ-01; INC-DQ-02 |
+| REQ-BCBS239-P3-02 | Principle 3 Accuracy and integrity | Reconcile risk data with accounting and other authoritative sources; document aggregation processes and lineage in a data dictionary; and control manual processes and end-user computing in proportion to their risk. | CTL-MDL-003; CTL-RPT-002 | POL-03; POL-07 | MET-MDL-03; MET-MDL-04; MET-RPT-02 | INC-DQ-02 |
 | REQ-BCBS239-P4-01 | Principle 4 Completeness | Capture and aggregate all material risk data across the group, and identify any gaps. | CTL-MDL-001; CTL-DQ-003; CTL-ARC-001 | POL-01; POL-03; POL-07 | MET-ARC-01; MET-DQ-04; MET-MDL-01 | INC-DQ-02 |
+| REQ-BCBS239-P5-01 | Principle 5 Timeliness | Produce aggregated, up-to-date risk data in time to meet the frequency and deadlines of each risk report, in normal times and in stress or crisis. | CTL-RPT-001; CTL-RPT-003 | POL-03 | MET-RPT-01; MET-RPT-03 | INC-DQ-02 |
+| REQ-BCBS239-P6-01 | Principle 6 Adaptability | Be able to produce aggregated risk data for ad hoc, on-demand, stress and crisis requests, and adapt to internal and regulatory change. | CTL-RPT-003 | POL-03 | MET-RPT-03 | INC-DQ-02 |
+| REQ-BCBS239-P7-01 | Principle 7 Accuracy (risk reporting) | Make risk reports accurate and precise: reconcile and validate them, set accuracy requirements for each report, and explain any approximations used. | CTL-RPT-001 | POL-03 | MET-RPT-01 | INC-DQ-02 |
+| REQ-BCBS239-P8-01 | Principle 8 Comprehensiveness | Cover all material risk areas in risk reports, in proportion to the institution's size, complexity and risk profile, including a forward-looking view. | CTL-RPT-004 | POL-03 | MET-RPT-04 | INC-DQ-02 |
+| REQ-BCBS239-P9-01 | Principle 9 Clarity and usefulness | Make risk reports clear, concise and suited to their recipients, so the board and senior management get what they need to decide. | CTL-RPT-004 | POL-03 | MET-RPT-04 | INC-DQ-02 |
 
 ## DAMA-DMBOK: Data Management Body of Knowledge (2nd ed., revised)
 
@@ -18,6 +29,8 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 |---|---|---|---|---|---|---|
 | REQ-DMBOK-DG-01 | Data Governance knowledge area | Exercise authority and control (planning, monitoring, enforcement) over data assets through defined decision rights and bodies. | CTL-GOV-001; CTL-GOV-002; CTL-GOV-004 | POL-01 | MET-GOV-01; MET-GOV-02; MET-GOV-04; MET-GOV-05 |  |
 | REQ-DMBOK-DQ-01 | Data Quality knowledge area | Define quality requirements by business need, measure against them, and run a continuous improvement cycle. | CTL-DQ-001; CTL-DQ-002 | POL-03 | MET-DQ-01; MET-DQ-02; MET-DQ-03 | INC-DQ-01; INC-DQ-02 |
+| REQ-DMBOK-MD-01 | Metadata Management knowledge area | Manage business, technical and operational metadata, including lineage, so data can be found, understood and trusted. | CTL-MDL-003 | POL-07 | MET-MDL-03; MET-MDL-04 | INC-DQ-02 |
+| REQ-DMBOK-RMD-01 | Reference and Master Data knowledge area | Manage shared reference and master data so that core entities and code sets are consistent, authoritative and controlled across systems. | CTL-RMD-001 | POL-10 | MET-RMD-01; MET-RMD-02 | INC-DQ-01 |
 
 ## NIST Cybersecurity Framework 2.0
 
@@ -71,7 +84,7 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 | REQ-OSFI-E21-4.7-05 | s.4.7 Data risk management (integrity and availability over the lifecycle) | Keep critical data intact and available throughout its lifecycle, so it can be relied on and recovered when a critical operation needs it. Confidentiality is covered with classification and protection. | CTL-OPS-001 | POL-02 | MET-OPS-01; MET-OPS-02 |  |
 | REQ-OSFI-E21-4.7-06 | s.4.7 Data risk management (breaches and incidents); s.2.3 event capture and root cause | Escalate and respond to data breaches and data incidents promptly, record them as operational risk events, find their root causes and act on the lessons. | CTL-GOV-007; CTL-PRV-001 | POL-01 | MET-GOV-08; MET-GOV-09; MET-PRV-01; MET-PRV-02 | INC-DQ-01; INC-DQ-02; INC-OWN-01; INC-PRV-01 |
 | REQ-OSFI-E21-4.7-07 | s.4.7 Data risk management (training) | Train the people who manage or oversee data so they can carry out their data responsibilities. | CTL-GOV-008 | POL-01 | MET-GOV-10 | INC-OWN-01 |
-| REQ-OSFI-E21-4.7-08 | s.4.7 Data risk management (architecture and infrastructure) | Have data architecture and infrastructure that can collect, aggregate, trace the lineage of and report critical data reliably. | CTL-ARC-001 | POL-01 | MET-ARC-01 |  |
+| REQ-OSFI-E21-4.7-08 | s.4.7 Data risk management (architecture and infrastructure) | Have data architecture and infrastructure that can collect, aggregate, trace the lineage of and report critical data reliably. | CTL-ARC-001; CTL-MDL-003 | POL-01; POL-07 | MET-ARC-01; MET-MDL-03; MET-MDL-04 | INC-DQ-02 |
 | REQ-OSFI-E21-4.7-09 | s.4.7 Data risk management (classification and protection) | Classify data by sensitivity and protect it, including its confidentiality, in line with that classification throughout its lifecycle. | CTL-CLS-001 | POL-01 | MET-CLS-01 | INC-PRV-01 |
 
 ## Guideline E-23: Model Risk Management (2027)
@@ -135,5 +148,11 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 | CTL-GOV-007 | Data incidents logged, rated, escalated and notified externally within STD-GOV-03 timelines | detective | Head of Data Governance | quarterly | REQ-OSFI-E21-4.7-06, REQ-OSFI-TCSIR-01, REQ-OSFI-E21-1.2-01 |
 | CTL-PRV-001 | Every privacy breach assessed for real risk of significant harm, notified when required and recorded for 24 months | detective | Chief Privacy Officer | quarterly | REQ-PIPEDA-10.1-01, REQ-PIPEDA-10.2-01, REQ-PIPEDA-10.3-01, REQ-OSFI-E21-4.7-06, REQ-PIPEDA-4.1-01 |
 | CTL-GOV-008 | Role-based data training completed on time by owners, custodians, model and AI roles, executives and data risk staff | preventive | Head of Data Governance | semi-annual | REQ-OSFI-E21-4.7-07, REQ-NISTCSF2-GVRR-01, REQ-OSFI-E23-B.1-01 |
-| CTL-ARC-001 | Data architecture sign-off for changes affecting CDEs or critical operations' data | preventive | Chief Data Officer | quarterly | REQ-OSFI-E21-4.7-08, REQ-BCBS239-P4-01 |
+| CTL-ARC-001 | Data architecture sign-off for changes affecting CDEs or critical operations' data | preventive | Chief Data Officer | quarterly | REQ-OSFI-E21-4.7-08, REQ-BCBS239-P4-01, REQ-BCBS239-P2-01 |
 | CTL-CLS-001 | Every CDE classified under the interim scheme, with access to its system of record matching the level | preventive | Data Owner | semi-annual | REQ-OSFI-E21-4.7-09 |
+| CTL-MDL-003 | Critical report CDEs have business metadata and verified attribute-level lineage | preventive | Data Steward | semi-annual | REQ-BCBS239-P2-02, REQ-BCBS239-P3-02, REQ-OSFI-E21-4.7-08, REQ-DMBOK-MD-01 |
+| CTL-RPT-001 | Regulatory and risk reports inventoried with owner, frequency and distribution, and attested each cycle | preventive | Report Owner | per-report | REQ-BCBS239-P5-01, REQ-BCBS239-P7-01, REQ-BCBS239-P10-01, REQ-BCBS239-P11-01 |
+| CTL-RPT-002 | End-user computing tools in critical reporting inventoried, risk-rated and controlled | preventive | Report Owner | quarterly | REQ-BCBS239-P3-02 |
+| CTL-RPT-003 | Ad hoc and crisis risk reporting capability tested against target times | detective | Chief Risk Officer | annual | REQ-BCBS239-P6-01, REQ-BCBS239-P5-01 |
+| CTL-RPT-004 | Annual risk data aggregation and reporting self-assessment, independently validated and reported to the board | detective | Chief Risk Officer | annual | REQ-BCBS239-P1-02, REQ-BCBS239-P8-01, REQ-BCBS239-P9-01, REQ-BCBS239-P1-01 |
+| CTL-RMD-001 | Master and reference data have designated golden sources, controlled changes and monitored duplicates | preventive | Data Owner | quarterly | REQ-DMBOK-RMD-01, REQ-BCBS239-P2-02 |

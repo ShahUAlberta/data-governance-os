@@ -13,6 +13,8 @@
 | [Model data card](model-data-card.md) | 03 Implement | draft |
 | [AI use register (CSV)](ai-use-register.csv) | 03 Implement | draft |
 | [Vendor model and AI data clause](vendor-model-data-clause.md) | 03 Implement | draft |
+| [BCBS 239 self-assessment (CSV)](bcbs239-self-assessment.csv) | 05 Monitor | draft |
+| [Example ODCS data contract](../examples/data-contracts/loan-facility-balances.odcs.yaml) | 03 Implement | example |
 | Policy shell | 02 Define | planned |
 | Council agenda and decision log | 04 Operate | planned |
 | [Incident report and post-incident review](data-incident-report.md) | 06 Respond | draft |

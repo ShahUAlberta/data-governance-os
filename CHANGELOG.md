@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.5.0 (2026-12-17)
+Metadata, lineage and BCBS 239 slice.
+- Policies and standards: POL-07 Metadata, Lineage and CDEs (now parent of STD-MDL-01, STD-MDL-02, STD-MDL-03, STD-ARC-01); POL-10 Reference and Master Data (register, golden sources, enterprise identifiers, controlled reference data changes, hierarchies); STD-MDL-03 Metadata and Lineage (glossary, technical metadata, attribute-level lineage for critical report CDEs, verification, data dictionary); STD-RPT-01 Regulatory Reporting and End-User Computing (report inventory, attestation, report content, EUC risk rating and controls, ad hoc and crisis exercises, annual self-assessment).
+- BCBS 239 pack (`frameworks/bcbs-239.md`): principle map for principles 1 to 11, baseline and enhanced tiers, self-assessment template. OSFI's application to D-SIBs and smaller institutions is still unverified.
+- Requirements: BCBS 239 principles 1 to 11 complete (11 new), DAMA-DMBOK metadata and reference and master data. 60 requirements.
+- Register: BCBS 239 re-checked 2026-12-17 (no newer progress report than 2023; Newsletter 36, January 2026).
+- Controls and metrics: CTL-MDL-003, CTL-RPT-001 to 004, CTL-RMD-001; MET-MDL-03, MET-MDL-04, MET-RPT-01 to 04, MET-RMD-01, MET-RMD-02; CTL-ARC-001 also covers principle 2. 33 controls, 44 metrics.
+- Runnable DQ checks: `dgos.py dqcheck` runs ODCS v3.x library quality rules (and required, unique and type checks) on a CSV extract, reports the MET-DQ-01 and MET-DQ-02 inputs and exits 1 on failure; worked ODCS v3.2.0 data contract for CDE-DOM03-001 in `examples/`, run in CI.
+
 ## v0.4.0 (2026-12-17)
 Model and AI data slice (OSFI E-23, effective 2027-05-01; OSFI generative and agentic AI bulletin, July 2026).
 - Policies and standards: POL-09 Data for Models and AI (eight principles, requirements, accountabilities, exceptions consistent with E-23's limited-use allowance); STD-AIM-01 Model Data (proportionality by model risk rating, fitness, model data card, representativeness and bias, cleansing, synthetic and proxy data, significant data changes, development-to-production consistency, drift thresholds and escalation, vendor models); STD-AIM-02 AI Tool Data Use (approved tool list with classification ceilings, AI use register, risk tiers and approval checkpoints, human accountability, prompt and output monitoring, agent identity and access); STD-MDL-02 Minimum Lineage and Provenance (lineage record, approved data source list, provenance for external, synthetic and proxy data). STD-DQ-01 §5 interim model data text replaced; STD-GOV-04 adds a model and AI data module.

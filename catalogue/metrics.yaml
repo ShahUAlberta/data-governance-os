@@ -323,3 +323,76 @@ metrics:
     thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
     cadence: annual
     audience: Executive Risk Committee
+
+  - id: MET-MDL-03
+    name: Critical report lineage coverage
+    kind: KPI
+    formula: "CDEs feeding critical reports with verified attribute-level lineage (STD-MDL-03) / CDEs feeding critical reports"
+    target: "100%"
+    thresholds: {green: ">=98%", amber: ">=90%", red: "<90%"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
+  - id: MET-MDL-04
+    name: CDE glossary coverage
+    kind: KPI
+    formula: "Active CDEs with an approved glossary definition linked to technical metadata / active CDEs"
+    target: "100%"
+    thresholds: {green: ">=98%", amber: ">=90%", red: "<90%"}
+    cadence: quarterly
+    audience: Data Owner Council
+
+  - id: MET-RPT-01
+    name: Critical reports on time and attested
+    kind: KRI
+    formula: "Critical report runs in the quarter delivered by deadline with a signed owner attestation / critical report runs"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=97%", red: "<97%"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
+  - id: MET-RPT-02
+    name: High-risk EUCs fully controlled
+    kind: KRI
+    formula: "High-risk EUCs in critical reporting with all STD-RPT-01 s.5 controls in place / high-risk EUCs in critical reporting"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
+    cadence: quarterly
+    audience: Data Owner Council
+
+  - id: MET-RPT-03
+    name: Ad hoc and crisis reporting within target time
+    kind: KRI
+    formula: "Report requests in the latest ad hoc or crisis exercise produced within target time and accuracy tolerance / report requests in the exercise"
+    target: "100%"
+    thresholds: {green: ">=90%", amber: ">=75%", red: "<75%"}
+    cadence: annual
+    audience: Board Risk Committee
+
+  - id: MET-RPT-04
+    name: Risk data aggregation self-assessment gaps past due
+    kind: KRI
+    formula: "Remediation actions from the BCBS 239 self-assessment and independent validation that are past their due date"
+    target: "0"
+    thresholds: {green: "0", amber: "1-2", red: ">2"}
+    cadence: quarterly
+    audience: Board Risk Committee
+
+  - id: MET-RMD-01
+    name: Master data duplicate rate
+    kind: KRI
+    formula: "Suspected duplicate customer and counterparty master records / active master records, per master domain"
+    target: "<=0.5%"
+    thresholds: {green: "<=0.5%", amber: "<=2%", red: ">2%"}
+    cadence: monthly
+    audience: Data Owner Council
+
+  - id: MET-RMD-02
+    name: Reference data changes approved before use
+    kind: KPI
+    formula: "Critical reference data changes approved and distributed before their effective date / critical reference data changes"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=95%", red: "<95%"}
+    cadence: quarterly
+    audience: Data Owner Council
+

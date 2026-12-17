@@ -7,7 +7,7 @@
 | Status | Draft v0.1 (2026-12-17) |
 | Review cycle | Every 2 years, or on material regulatory change (for example a final E-23 FAQ or a new OSFI AI guideline) |
 | Parent | POL-01; POL-02 §4 category 7 (inappropriate use) |
-| Standards | STD-AIM-01 Model Data; STD-AIM-02 AI Tool Data Use; STD-MDL-02 Minimum Lineage and Provenance |
+| Standards | STD-AIM-01 Model Data; STD-AIM-02 AI Tool Data Use; uses STD-MDL-02 Minimum Lineage and Provenance (under POL-07) |
 | Controls | CTL-AIM-001 to CTL-AIM-006, CTL-MDL-002, CTL-CLS-002, CTL-SHR-001 |
 | Satisfies | OSFI E-23 data expectations (REQ-OSFI-E23-*), OSFI generative and agentic AI bulletin (REQ-OSFI-AI-BULLETIN-*) |
 

@@ -6,7 +6,7 @@
 | Approver | Executive Risk Committee |
 | Status | Draft v0.2 (revised 2026-12-06) |
 | Review cycle | Every 2 years |
-| Satisfies | REQ-OSFI-E21-4.7-03, REQ-BCBS239-P3-01, REQ-BCBS239-P4-01, REQ-PIPEDA-4.6-01, REQ-DMBOK-DQ-01 |
+| Satisfies | REQ-OSFI-E21-4.7-03, REQ-BCBS239-P3-01, REQ-BCBS239-P4-01, BCBS 239 principles 5 to 11 through STD-RPT-01, REQ-PIPEDA-4.6-01, REQ-DMBOK-DQ-01 |
 
 ## 1. Purpose
 Ensure data is accurate, complete, timely and fit for its intended uses, especially for regulatory reporting, risk measurement, financial reporting, models and customer outcomes.
@@ -30,4 +30,4 @@ Ensure data is accurate, complete, timely and fit for its intended uses, especia
 | Low | 10 business days | Next planned release |
 
 ## 4. Controls and metrics
-CTL-DQ-001, CTL-DQ-002, CTL-DQ-003, CTL-AIM-001 · MET-DQ-01 to MET-DQ-04, MET-AIM-01.
+CTL-DQ-001, CTL-DQ-002, CTL-DQ-003, CTL-AIM-001, CTL-RPT-001 to CTL-RPT-004 · MET-DQ-01 to MET-DQ-04, MET-AIM-01, MET-RPT-01 to MET-RPT-04. Regulatory reporting and end-user computing rules are in STD-RPT-01.

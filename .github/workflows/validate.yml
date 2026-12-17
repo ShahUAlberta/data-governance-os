@@ -12,6 +12,8 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python tools/dgos.py validate
+      - name: Run the example data contract checks
+        run: python tools/dgos.py dqcheck examples/data-contracts/loan-facility-balances.odcs.yaml examples/data/loan-facility-balances-sample.csv
       - name: Check generated outputs are up to date
         run: |
           python tools/dgos.py generate

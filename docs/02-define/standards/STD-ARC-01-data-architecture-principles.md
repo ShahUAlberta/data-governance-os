@@ -2,14 +2,14 @@
 
 | Field | Value |
 |---|---|
-| Parent policy | POL-01 §5.8; POL-07 (planned) |
+| Parent policy | POL-01 §5.8; POL-07 |
 | Approver | Data Owner Council, with the Enterprise Architecture review board |
 | Status | Draft v0.1 (2026-12-15) |
 | Review cycle | Annual |
 | Controls | CTL-ARC-001 |
-| Supports | REQ-OSFI-E21-4.7-08, REQ-BCBS239-P4-01 |
+| Supports | REQ-OSFI-E21-4.7-08, REQ-BCBS239-P4-01, REQ-BCBS239-P2-01 |
 
-This standard sets the principles that systems holding or moving critical data must follow, so that critical data can be collected, aggregated, traced and reported reliably, including under stress. It applies to new systems and to material changes to existing ones. Full lineage and metadata standards come in the lineage and BCBS 239 release (v0.5).
+This standard sets the principles that systems holding or moving critical data must follow, so that critical data can be collected, aggregated, traced and reported reliably, including under stress. It applies to new systems and to material changes to existing ones. Metadata and lineage requirements are in STD-MDL-02 and STD-MDL-03.
 
 ## 1. Principles
 
