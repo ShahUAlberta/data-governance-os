@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.8.0 (2026-12-17)
+Third parties, data sharing and open banking slice (OSFI B-10, Integrity and Security principle 9; consumer-driven banking tracked).
+- Policy and standard: POL-08 Data Sharing and Third-Party Data (accountability stays with the institution, data access tiers, contract before data, data back at exit); STD-SHR-01 (tiers, third-party data register, data due diligence with foreign interference factors, contract data provisions, subcontractors, records location and OSFI access, incident notice, exit and data return, data sharing agreements, consumer-driven banking, concentration).
+- Requirements: B-10 §1.2.2, §2.2.1 (with the 2026-11 consumer-driven banking amendment), §2.2.2, §2.2.3, §2.2.4, §2.3.2 (two), §2.3.3, §2.3.5, §2.4.2; Integrity and Security principle 9; DAMA-DMBOK data sharing. 94 requirements.
+- Register: B-10 (amendment in s.2.2.1.2, 2026-11-19), Integrity and Security, PIPEDA (OPC third-party guidance still the consultation version) and consumer-driven banking (no final regulations; Bank of Canada accreditation guideline consultation closed 2026-12-08) re-checked 2026-12-17. The validator now shows no warnings.
+- Controls and metrics: CTL-SHR-002 to 007 (CTL-SHR-007 dormant until the institution participates in consumer-driven banking); MET-SHR-02 to 09. 50 controls, 66 metrics.
+- Respond: INC-SHR-01 (third-party data incident or unauthorised data sharing) and PB-SHR-01.
+- Templates and packs: third-party data register, third-party data clause checklist, data sharing agreement; consumer-driven banking tracking note and switch-on checklist in `frameworks/`.
+
 ## v0.7.0 (2026-12-17)
 Classification, security and retention slice (B-13, Integrity and Security Guideline, NIST CSF 2.0, FINTRAC record keeping).
 - Policies and standards: POL-04 Data Classification and Handling and STD-CLS-01 (four levels kept from the interim scheme, handling matrix, data store register, discovery scans, Restricted access reviews); POL-06 Records Retention and Disposal and STD-RET-01 (retention schedule, FINTRAC record classes, legal holds, disposal methods and evidence, regulatory retrieval within 10 business days). STD-MDL-01 §6 now points to STD-CLS-01.

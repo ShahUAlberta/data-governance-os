@@ -430,3 +430,68 @@ requirements:
     ref: "Reference and Master Data knowledge area"
     domain: RMD
     summary: "Manage shared reference and master data so that core entities and code sets are consistent, authoritative and controlled across systems."
+  - id: REQ-OSFI-B10-1.2.2-01
+    framework: OSFI-B10
+    ref: "s.1.2.2 Third-party risk management framework (inventory)"
+    domain: SHR
+    summary: "Keep an inventory of third-party arrangements, grouped by risk and criticality, as part of an enterprise-wide framework covering the whole third-party lifecycle."
+  - id: REQ-OSFI-B10-2.2.1-01
+    framework: OSFI-B10
+    ref: "s.2.2.1 Risk assessment (Principle 3)"
+    domain: SHR
+    summary: "Assess the risk and criticality of each third-party arrangement before entering it, periodically after that, and when it changes materially."
+  - id: REQ-OSFI-B10-2.2.1-02
+    framework: OSFI-B10
+    ref: "s.2.2.1.2 Consumer-driven banking (amended 2026-11)"
+    domain: SHR
+    summary: "When sharing customer-permitted data under consumer-driven banking, rely on federal accreditation of the participating entity instead of a separate risk assessment and contract, while still managing residual risks such as data integrity and cyber risk."
+  - id: REQ-OSFI-B10-2.2.2-01
+    framework: OSFI-B10
+    ref: "s.2.2.2 Due diligence (Principle 4); Annex 1"
+    domain: SHR
+    summary: "Carry out due diligence before entering an arrangement and periodically, scaled to risk, covering among other factors the third party's information security and cyber capability, its locations, and data portability."
+  - id: REQ-OSFI-B10-2.2.3-01
+    framework: OSFI-B10
+    ref: "s.2.2.3 Concentration risk"
+    domain: SHR
+    summary: "Identify and manage concentration risk from depending on a single third party, or on a few, including for critical data and cloud services."
+  - id: REQ-OSFI-B10-2.2.4-01
+    framework: OSFI-B10
+    ref: "s.2.2.4 Subcontracting risk (Principle 5); Annex 2"
+    domain: SHR
+    summary: "Identify material subcontractors before entering an arrangement, and make sure the contract lets the institution be told of, refuse, and obtain assurance over subcontracting that affects it."
+  - id: REQ-OSFI-B10-2.3.2-01
+    framework: OSFI-B10
+    ref: "s.2.3.2.1 Data security (Principle 7); Annex 2"
+    domain: SHR
+    summary: "Set out in the agreement which institution data is protected and how, data ownership and access rights, separation from other clients' data, timely access for the institution and OSFI, liability for breaches, and notice of breaches."
+  - id: REQ-OSFI-B10-2.3.2-02
+    framework: OSFI-B10
+    ref: "s.2.3.2.2 Records location"
+    domain: SHR
+    summary: "Keep required records in Canada (or as the governing statute allows), with electronic copies stored as the statute requires and kept current, and make sure OSFI can get timely access to records held by a third party."
+  - id: REQ-OSFI-B10-2.3.3-01
+    framework: OSFI-B10
+    ref: "s.2.3.3 Information rights and audit (Principle 8)"
+    domain: SHR
+    summary: "Secure the right for the institution and OSFI to obtain information about, and audit, the third party's risk management, including through independent auditors and the third party's own audit reports."
+  - id: REQ-OSFI-B10-2.3.5-01
+    framework: OSFI-B10
+    ref: "s.2.3.5 Contingency and exit; s.4.4 Cloud portability; Annex 2"
+    domain: SHR
+    summary: "Have exit plans for both planned and stressed exits, with triggers and periodic review, and contract terms for the return of data in a usable form, without unreasonable cost, on termination."
+  - id: REQ-OSFI-B10-2.4.2-01
+    framework: OSFI-B10
+    ref: "s.2.4.2 Incident management (Principle 11)"
+    domain: SHR
+    summary: "Require third parties to report incidents promptly, including incidents at their subcontractors, so the institution can manage them and meet its own OSFI incident reporting duties."
+  - id: REQ-OSFI-IS-9-01
+    framework: OSFI-IS
+    ref: "s.4.5 Principle 9 Third-party risks"
+    domain: SHR
+    summary: "Hold third parties to protections equivalent to the institution's own and proportionate to risk; scale due diligence to their access to premises, people, technology and data, before engagement and on an ongoing basis, weighing foreign interference factors such as locations, ownership and ties to foreign governments."
+  - id: REQ-DMBOK-DII-01
+    framework: DAMA-DMBOK
+    ref: "Data Integration and Interoperability; Data Security knowledge areas (data sharing agreements)"
+    domain: SHR
+    summary: "Share data with, and obtain data from, external parties under agreements that set purpose, permitted use, quality, security, retention and return or deletion."

@@ -1,6 +1,6 @@
 # Vendor model and AI data clause (checklist)
 
-Use with [STD-AIM-01](../docs/02-define/standards/STD-AIM-01-model-data.md) §10 and [STD-AIM-02](../docs/02-define/standards/STD-AIM-02-ai-tool-data-use.md) §8 for any contract for a vendor or third-party model, or an external AI service, that uses or produces [Institution] data (CTL-SHR-001). This is a checklist of outcomes for Legal and Third-Party Risk Management to express in contract language. It is not legal advice or contract wording. It adds to, and does not replace, the institution's standard OSFI B-10 third-party provisions (audit rights, subcontracting, records, exit and data return).
+Use with [STD-AIM-01](../docs/02-define/standards/STD-AIM-01-model-data.md) §10 and [STD-AIM-02](../docs/02-define/standards/STD-AIM-02-ai-tool-data-use.md) §8 for any contract for a vendor or third-party model, or an external AI service, that uses or produces [Institution] data (CTL-SHR-001). This is a checklist of outcomes for Legal and Third-Party Risk Management to express in contract language. It is not legal advice or contract wording. It adds to, and does not replace, the [third-party data clause](third-party-data-clause.md) (OSFI B-10 provisions: audit rights, subcontracting, records, exit and data return).
 
 | # | Outcome the contract must secure | Why | In contract? (Y / N / plan date) |
 |---|---|---|---|

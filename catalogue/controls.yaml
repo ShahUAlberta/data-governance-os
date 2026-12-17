@@ -662,3 +662,92 @@ controls:
     incident_types: [INC-RET-01]
     satisfies: [REQ-FINTRAC-REC-02]
 
+  - id: CTL-SHR-002
+    title: Third parties with access to institution data are recorded, tiered by data access and risk-assessed before contract and on change
+    domain: SHR
+    type: preventive
+    policy: POL-08
+    standard: STD-SHR-01
+    owner_role: Head of Third-Party Risk Management
+    frequency: semi-annual
+    status: review
+    test: "Reconcile the third-party data register (STD-SHR-01 s.2) to accounts payable, the third-party inventory, the data store register and the personal information inventory. For a sample of new and changed arrangements, confirm the data access tier was set, data due diligence (STD-SHR-01 s.3, including the Integrity and Security foreign interference factors and subcontractors) was done before contract or change, and reassessments are on cycle. Confirm concentration of critical data with one provider or cloud region is reported."
+    evidence: ["Third-party data register", "Reconciliation", "Data due diligence assessments", "Concentration report"]
+    metrics: [MET-SHR-02, MET-SHR-03]
+    incident_types: [INC-SHR-01]
+    satisfies: [REQ-OSFI-B10-1.2.2-01, REQ-OSFI-B10-2.2.1-01, REQ-OSFI-B10-2.2.2-01, REQ-OSFI-B10-2.2.3-01, REQ-OSFI-IS-9-01]
+
+  - id: CTL-SHR-003
+    title: Contracts for tier 1 and 2 third parties contain the data provisions, and third-party data incidents are notified on time
+    domain: SHR
+    type: preventive
+    policy: POL-08
+    standard: STD-SHR-01
+    owner_role: Head of Third-Party Risk Management
+    frequency: annual
+    status: review
+    test: "For every tier 1 and a sample of tier 2 arrangements, check the contract against templates/third-party-data-clause.md (data scope and safeguards, separation, ownership and access, institution and OSFI information and audit rights, breach notice time, subcontractor notice, refusal and flow-down, locations, return and deletion), or a dated remediation plan approved by the business owner. For third-party data incidents in the period, confirm the third party notified within the contract time."
+    evidence: ["Contract clause checklists", "Remediation plans", "Third-party incident log"]
+    metrics: [MET-SHR-04, MET-SHR-09]
+    incident_types: [INC-SHR-01]
+    satisfies: [REQ-OSFI-B10-2.2.4-01, REQ-OSFI-B10-2.3.2-01, REQ-OSFI-B10-2.3.3-01, REQ-OSFI-B10-2.4.2-01]
+
+  - id: CTL-SHR-004
+    title: Records held by third parties are kept in permitted locations and can be produced to the institution and OSFI
+    domain: SHR
+    type: detective
+    policy: POL-08
+    standard: STD-SHR-01
+    owner_role: Chief Compliance Officer
+    frequency: annual
+    status: review
+    test: "For each third party holding records the institution must keep, confirm the storage and processing locations on the register match the contract and the statutory rule (STD-SHR-01 s.6), that copies are current, and run a retrieval test (with CTL-RET-003) that produces a sample of records in readable form within the target."
+    evidence: ["Location attestations", "Retrieval test results"]
+    metrics: [MET-SHR-05]
+    incident_types: [INC-SHR-01, INC-RET-01]
+    satisfies: [REQ-OSFI-B10-2.3.2-02]
+
+  - id: CTL-SHR-005
+    title: Tier 1 third parties have a data exit plan that has been tested
+    domain: SHR
+    type: preventive
+    policy: POL-08
+    standard: STD-SHR-01
+    owner_role: Business Owner of the arrangement
+    frequency: annual
+    status: review
+    test: "For each tier 1 arrangement, confirm an exit plan (STD-SHR-01 s.8) covers planned and stressed exit, names the data to be returned, its format and target time, and how deletion will be confirmed, and that a desktop or partial test (for example a full data export loaded and reconciled) has been run in the last 2 years."
+    evidence: ["Exit plans", "Exit test records"]
+    metrics: [MET-SHR-06]
+    incident_types: [INC-SHR-01]
+    satisfies: [REQ-OSFI-B10-2.3.5-01]
+
+  - id: CTL-SHR-006
+    title: Data shared with or obtained from external parties outside a service contract is covered by an approved data sharing agreement
+    domain: SHR
+    type: preventive
+    policy: POL-08
+    standard: STD-SHR-01
+    owner_role: Data Owner
+    frequency: annual
+    status: review
+    test: "From the data sharing log and outbound file transfer and API logs, select a sample of external data flows. Confirm each has a data sharing agreement (templates/data-sharing-agreement.md) approved by the data owner, with Privacy and Legal review for personal information, and that the agreement's purpose, data list and expiry still match the flow."
+    evidence: ["Data sharing log", "Agreements", "Transfer and API logs"]
+    metrics: [MET-SHR-07]
+    incident_types: [INC-SHR-01, INC-PRV-01]
+    satisfies: [REQ-DMBOK-DII-01, REQ-PIPEDA-4.3-01]
+
+  - id: CTL-SHR-007
+    title: Consumer-driven banking data is shared only with accredited participants, with residual data integrity and cyber risk monitored
+    domain: SHR
+    type: preventive
+    policy: POL-08
+    standard: STD-SHR-01
+    owner_role: Head of Open Banking
+    frequency: quarterly
+    status: review
+    test: "Dormant until the institution shares data under the consumer-driven banking framework. Then: confirm sharing endpoints check each recipient against the Bank of Canada registry of accredited participants, sample consent and sharing records against STD-SHR-01 s.10, and confirm residual risks (data integrity of shared data, API security, authentication) are in the risk assessment and monitored."
+    evidence: ["Registry check logs", "Consent and sharing records", "Residual risk assessment"]
+    metrics: [MET-SHR-08]
+    incident_types: [INC-SHR-01, INC-PRV-01]
+    satisfies: [REQ-OSFI-B10-2.2.1-02]

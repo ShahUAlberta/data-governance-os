@@ -25,6 +25,7 @@ Keep policies short (principles, accountabilities, mandatory outcomes) and put t
 | [POL-05](policies/POL-05-privacy-personal-information.md) | Privacy and Personal Information Policy | draft |
 | [POL-06](policies/POL-06-records-retention.md) | Records and Data Retention Policy | draft |
 | [POL-07](policies/POL-07-metadata-lineage-cde.md) | Metadata, Lineage and Critical Data Elements Policy | draft |
+| [POL-08](policies/POL-08-data-sharing-third-party.md) | Data Sharing and Third-Party Data Policy | draft |
 | [POL-09](policies/POL-09-data-for-models-ai.md) | Data for Models and AI Policy | draft |
 | [POL-10](policies/POL-10-reference-master-data.md) | Reference and Master Data Policy | draft |
 | [STD-GOV-01](standards/STD-GOV-01-bodies-decision-rights.md) | Data Governance Bodies and Decision Rights Standard | draft |
@@ -38,6 +39,7 @@ Keep policies short (principles, accountabilities, mandatory outcomes) and put t
 | [STD-RPT-01](standards/STD-RPT-01-regulatory-reporting-euc.md) | Regulatory Reporting and End-User Computing Standard | draft |
 | [STD-CLS-01](standards/STD-CLS-01-classification-handling.md) | Data Classification and Handling Standard | draft |
 | [STD-RET-01](standards/STD-RET-01-retention-disposal.md) | Retention Schedule and Disposal Standard | draft |
+| [STD-SHR-01](standards/STD-SHR-01-third-party-data-sharing.md) | Third-Party Data and Data Sharing Standard | draft |
 | [STD-PRV-01](standards/STD-PRV-01-personal-information-handling.md) | Personal Information Handling Standard | draft |
 | [STD-AIM-01](standards/STD-AIM-01-model-data.md) | Model Data Standard | draft |
 | [STD-AIM-02](standards/STD-AIM-02-ai-tool-data-use.md) | AI Tool Data Use Standard | draft |

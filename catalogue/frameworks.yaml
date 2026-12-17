@@ -43,8 +43,8 @@ frameworks:
     applicable: true
     jurisdiction: CA-federal
     url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/third-party-risk-management-guideline
-    notes: "Final April 2023; transition ended 2024-05-01 (`effective`). Targeted amendment for consumer-driven banking announced November 2026, in effect immediately: institutions may rely on federal accreditation of participating entities instead of their own due diligence, but still manage residual risks such as data integrity and cyber. Data-relevant content: contract data provisions, records kept in Canada, subcontracting, concentration, cloud, data return on exit. Requirements are planned for the third-party and data sharing release; the validator warns until then."
-    last_reviewed: 2026-12-06
+    notes: "Final April 2023; transition ended 2024-05-01 (`effective`). Targeted amendment for consumer-driven banking announced November 2026, in effect immediately: institutions may rely on federal accreditation of participating entities instead of their own due diligence, but still manage residual risks such as data integrity and cyber. Re-checked 2026-12-17: amendment is in s.2.2.1.2 (page modified 2026-11-19); no other change. Data-relevant content mapped in v0.8 (POL-08, STD-SHR-01): inventory, risk assessment, due diligence, concentration, subcontracting, contract data provisions, records location, information and audit rights, exit and data return, incident notice."
+    last_reviewed: 2026-12-17
 
   - id: OSFI-E23
     name: "Guideline E-23: Model Risk Management (2027)"
@@ -79,7 +79,7 @@ frameworks:
     applicable: true
     jurisdiction: CA-federal
     url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/integrity-security-guideline
-    notes: "Published 2024-01-31; applies to all FRFIs, risk-based. Principle 8 (s.4.4) expects data confidentiality, integrity and availability across the lifecycle; structured and unstructured data identified, classified and protected by access need, considering foreign interference; defined access to sensitive data, with detection and escalation of unauthorised access. Re-checked 2026-12-17: no revision found. Principle 8 mapped in v0.7 (STD-CLS-01); principle 9 (third-party due diligence scaled to data access) is planned for the third-party release (v0.8)."
+    notes: "Published 2024-01-31; applies to all FRFIs, risk-based. Principle 8 (s.4.4) expects data confidentiality, integrity and availability across the lifecycle; structured and unstructured data identified, classified and protected by access need, considering foreign interference; defined access to sensitive data, with detection and escalation of unauthorised access. Re-checked 2026-12-17: no revision found. Principle 8 mapped in v0.7 (STD-CLS-01); principle 9 (s.4.5, third-party due diligence scaled to data access, with foreign interference factors) mapped in v0.8 (STD-SHR-01 s.3)."
     last_reviewed: 2026-12-17
 
   - id: OSFI-AI-BULLETIN
@@ -122,7 +122,7 @@ frameworks:
     status: in-force
     applicable: true
     jurisdiction: CA-federal
-    notes: "Breach duties (s.10.1 to s.10.3 and the Breach of Security Safeguards Regulations, in force since 2018-11-01): report to the Privacy Commissioner and notify affected individuals as soon as feasible when a breach creates a real risk of significant harm; notify organisations that can reduce the harm; keep a record of every breach for 24 months. Re-checked 2026-12-15 against OPC guidance (modified 2025-08-11): no change. Bill C-36 would replace Part 1 (tracked separately). Re-checked 2026-12-17: no change in force. OPC draft guidance on assessing third-party service providers (2026-09-10, comments closed 2026-12-04) is best practice for principle 4.1.3; revisit when final (v0.8). Ten principles mapped in v0.6 (POL-05, STD-PRV-01)."
+    notes: "Breach duties (s.10.1 to s.10.3 and the Breach of Security Safeguards Regulations, in force since 2018-11-01): report to the Privacy Commissioner and notify affected individuals as soon as feasible when a breach creates a real risk of significant harm; notify organisations that can reduce the harm; keep a record of every breach for 24 months. Re-checked 2026-12-15 against OPC guidance (modified 2025-08-11): no change. Bill C-36 would replace Part 1 (tracked separately). Re-checked 2026-12-17: no change in force. OPC draft guidance on assessing third-party service providers (2026-09-10, comments closed 2026-12-04) is best practice for principle 4.1.3; re-checked 2026-12-17, still the consultation version; reflected in STD-SHR-01 s.3; revisit when final. Ten principles mapped in v0.6 (POL-05, STD-PRV-01)."
     last_reviewed: 2026-12-17
 
   - id: BILL-C36
@@ -145,9 +145,9 @@ frameworks:
     applicable: false
     jurisdiction: CA-federal
     url: https://laws-lois.justice.gc.ca/eng/acts/C-36.78/
-    notes: "Act enacted 2026. Regulations pre-published in Canada Gazette Part I on 2026-06-27; no final regulations (Part II) found at last review. Proposed duties include sharing consumer-authorised data with accredited participants, express consent records, at least 24 months of data on request, compliance records kept five years and breach reports to the Bank of Canada. Switch on when final regulations set start dates; planned for the third-party and data sharing release."
+    notes: "Act enacted 2026. Regulations pre-published in Canada Gazette Part I on 2026-06-27; no final regulations (Part II) found at last review. Proposed duties include sharing consumer-authorised data with accredited participants, express consent records, at least 24 months of data on request, compliance records kept five years and breach reports to the Bank of Canada. Re-checked 2026-12-17: still no final regulations; Bank of Canada consulted on draft accreditation supervisory guidelines (2026-11-02 to 2026-12-08); OSFI amended B-10 for consumer-driven banking (2026-11-19). Switch on when final regulations set start dates (checklist in frameworks/consumer-driven-banking.md; STD-SHR-01 s.10, CTL-SHR-007 dormant)."
     review_by: 2027-03-31
-    last_reviewed: 2026-12-06
+    last_reviewed: 2026-12-17
 
   - id: AB-PIPA
     name: "Alberta Personal Information Protection Act"
