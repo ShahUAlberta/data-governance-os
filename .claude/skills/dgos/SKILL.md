@@ -8,7 +8,7 @@ description: Use when working in the Data Governance OS (DGOS) repo, or when ask
 DGOS is a data governance toolkit for Canadian financial institutions. Its source of truth is the YAML in `catalogue/`; Markdown in `docs/` explains it; `docs/generated/` is produced by `tools/dgos.py` and is never edited by hand. This skill tells you how to use those, not what they say: always read the current files rather than relying on anything remembered.
 
 ## Start of a session
-1. Follow `CLAUDE.md` (session agreement): read `ROADMAP.md`, the latest entries in `docs/project-log.md`, and `ARCHITECTURE.md`.
+1. Follow `CLAUDE.md` (session agreement): read `ROADMAP.md`, `ARCHITECTURE.md` and the latest entries in the project log (kept in the maintainers' Drive, not in the repository).
 2. Run `python tools/dgos.py validate`. Note the counts and warnings before you change anything.
 
 ## Answer "what covers X?"
@@ -36,7 +36,7 @@ Follow `ARCHITECTURE.md` §2 (ID prefixes and domain codes) and §5 (conventions
 Standards give a **baseline** tier (any institution) and an **enhanced** tier (D-SIBs and complex institutions). When you add requirements to a standard, say which tier they belong to.
 
 ## End of a session
-Follow `CLAUDE.md`: add a `docs/project-log.md` entry (date, what changed, decisions, open questions, next steps), mirror it in the project's Drive log if you have access, update `CHANGELOG.md` at a release milestone, and commit and push.
+Follow `CLAUDE.md`: add an entry to the project's Drive log (date, what changed, decisions, open questions, next steps), or give it to the maintainer if you have no Drive access, update `CHANGELOG.md` at a release milestone, and commit and push.
 
 ## Don't
 - Edit anything in `docs/generated/` by hand.

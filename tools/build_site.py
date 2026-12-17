@@ -27,8 +27,6 @@ def main() -> int:
         if (ROOT / f).exists():
             shutil.copy2(ROOT / f, SRC / f)
     shutil.copy2(ROOT / "README.md", SRC / "index.md")
-    # The working log is for maintainers, not readers of the site.
-    (SRC / "docs" / "project-log.md").unlink(missing_ok=True)
     # README.md and index.md in the same folder clash in MkDocs; keep README.md as each folder's page.
     cmd = [sys.executable, "-m", "mkdocs", "build", "--clean", "-f", str(ROOT / "mkdocs.yml")]
     print("Running:", " ".join(cmd))

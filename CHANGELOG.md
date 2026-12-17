@@ -8,6 +8,7 @@ Fixes from the v1.0 pre-public verification (top findings F-001 to F-006). Catal
 - Severity matrix aligned with INC-PRV-01: a reportable privacy breach is S1 only when many individuals or highly sensitive information are involved, otherwise S2.
 - README status line updated to v1.0.
 - Web site now includes `templates/` (MkDocs excludes that folder name by default).
+- Research notes (`docs/research/`) and the working project log (`docs/project-log.md`) moved out of the repository to the maintainers' Drive; `CLAUDE.md` and the DGOS skill now point sessions to the Drive log only (F-023, F-024).
 
 ## v1.0.0 (2026-12-17)
 Usable toolkit. DGOS now covers all seven lifecycle stages and can be handed to people who don't use Git.
