@@ -450,3 +450,75 @@ metrics:
     cadence: annual
     audience: Executive Risk Committee
 
+  - id: MET-CLS-04
+    name: Data stores classified
+    kind: KPI
+    formula: "Data stores in the register with an owner and a classification / data stores in the register"
+    target: "100%"
+    thresholds: {green: ">=98%", amber: ">=90%", red: "<90%"}
+    cadence: quarterly
+    audience: Data Owner Council
+
+  - id: MET-CLS-05
+    name: Discovery scan findings past target
+    kind: KRI
+    formula: "Open discovery scan findings (sensitive data outside its permitted stores) older than the STD-CLS-01 s.5 remediation target"
+    target: "0"
+    thresholds: {green: "0", amber: "1-5", red: ">5 or any Restricted"}
+    cadence: monthly
+    audience: Executive Risk Committee
+
+  - id: MET-CLS-06
+    name: Protection coverage for Confidential and Restricted data
+    kind: KPI
+    formula: "Confidential and Restricted data stores meeting the STD-CLS-01 s.3 encryption and DLP rules for their level / such data stores"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=95%", red: "<95%"}
+    cadence: semi-annual
+    audience: Executive Risk Committee
+
+  - id: MET-CLS-07
+    name: Unauthorised sensitive data access alerts triaged on time
+    kind: KRI
+    formula: "Unauthorised access alerts on Restricted data triaged within the STD-CLS-01 s.6 target / such alerts in the quarter"
+    target: "100%"
+    thresholds: {green: ">=98%", amber: ">=90%", red: "<90%"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
+  - id: MET-RET-01
+    name: Data stores mapped to the retention schedule
+    kind: KPI
+    formula: "Data stores holding records with every record class mapped to the schedule and retention applied / data stores holding records"
+    target: "100%"
+    thresholds: {green: ">=95%", amber: ">=80%", red: "<80%"}
+    cadence: semi-annual
+    audience: Data Owner Council
+
+  - id: MET-RET-02
+    name: Records past retention not disposed of
+    kind: KRI
+    formula: "Record classes with volumes held more than 90 days past their retention end, with no legal hold or recorded reason"
+    target: "0"
+    thresholds: {green: "0", amber: "1-3", red: ">3"}
+    cadence: semi-annual
+    audience: Executive Risk Committee
+
+  - id: MET-RET-03
+    name: Disposals with evidence
+    kind: KPI
+    formula: "Sampled disposals with a certificate or log matching the required method / disposals sampled"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=95%", red: "<95%"}
+    cadence: quarterly
+    audience: Data Owner Council
+
+  - id: MET-RET-04
+    name: Regulatory record retrieval within target
+    kind: KRI
+    formula: "Records in the latest retrieval test produced within the STD-RET-01 s.6 target / records requested in the test"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=95%", red: "<95%"}
+    cadence: annual
+    audience: Executive Risk Committee
+

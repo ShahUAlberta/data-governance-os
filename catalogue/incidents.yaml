@@ -43,3 +43,12 @@ incidents:
     reportable: false
     reporting_note: "Not reportable in itself, but run the STD-GOV-03 s.5 notification check: exposure of personal information may be a PIPEDA breach (PB-PRV-01) and a material technology incident may be reportable to OSFI within 24 hours."
 
+  - id: INC-RET-01
+    name: Premature destruction or over-retention of records
+    description: "Records are destroyed before their retention period ends or while under legal hold, cannot be produced when a regulator or court requires them, or are kept materially beyond their retention period."
+    default_severity: S3
+    escalate_to_S2_if: "Records required by FINTRAC, a regulator, litigation or a legal hold are lost or destroyed; or over-retained personal information is involved in a breach"
+    playbook: PB-RET-01
+    reportable: false
+    reporting_note: "Not reportable in itself; Compliance and Legal decide whether a regulator or court must be told (for example if FINTRAC records cannot be produced within 30 days)."
+

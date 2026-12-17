@@ -22,7 +22,7 @@ This standard sets the principles that systems holding or moving critical data m
 | A5 | **Controlled by design** | DQ rules (STD-DQ-01) and reconciliations for CDEs are built into the change, not added afterwards | Automated controls at each key lineage hop |
 | A6 | **Minimise manual handling** | A new end-user computing tool (spreadsheet, script) in a critical data flow is registered with an owner and an exit plan | No new end-user computing tools in critical flows without council approval |
 | A7 | **Resilient** | Backup and recovery design meets the data loss and unavailability tolerances of the critical operations served (PRC-OPS-01) | Tested at design stage, including corrupted-backup scenarios |
-| A8 | **Protected** | Data is stored and accessed in line with its classification (interim scheme in STD-MDL-01 §6, then POL-04) | Data-centric protection (for example encryption and tokenisation) for Restricted data |
+| A8 | **Protected** | Data is stored and accessed in line with its classification (STD-CLS-01) | Data-centric protection (for example encryption and tokenisation) for Restricted data |
 | A9 | **Retire cleanly** | When a system is decommissioned, its critical data is migrated or archived with retention rules applied, and the CDE inventory is updated | Migration reconciled and signed off by the data owner |
 
 ## 2. Data architecture sign-off

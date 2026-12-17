@@ -19,6 +19,7 @@
 | Council agenda and decision log | 04 Operate | planned |
 | [Incident report and post-incident review](data-incident-report.md) | 06 Respond | draft |
 | [Privacy breach register (CSV)](privacy-breach-register.csv) | 06 Respond | draft |
+| [Retention schedule (CSV)](retention-schedule.csv) | 02 Define | draft |
 | [Personal information inventory (CSV)](personal-information-inventory.csv) | 03 Implement | draft |
 | [Privacy impact assessment](privacy-impact-assessment.md) | 03 Implement | draft |
 | [Maturity self-check (generated, short form)](../docs/generated/maturity-selfcheck.csv) | 07 Improve | draft |

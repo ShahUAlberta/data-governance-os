@@ -240,6 +240,41 @@ requirements:
     summary: "Keep a current, complete inventory of assets, including those that store or process the institution's information, categorised by criticality and with dependencies documented. DGOS covers the information (data) part of this inventory; technology asset management sits with IT."
 
   # --- NIST CSF 2.0 ---
+  - id: REQ-OSFI-B13-3.1.4-01
+    framework: OSFI-B13
+    ref: "s.3.1.4 Data are identified, classified and protected"
+    domain: CLS
+    summary: "Classify structured and unstructured data by confidentiality, apply matching controls against unauthorised access, and run periodic discovery scans to find data held outside its controls."
+  - id: REQ-OSFI-B13-3.2.2-01
+    framework: OSFI-B13
+    ref: "s.3.2.2 Cryptography"
+    domain: CLS
+    summary: "Use strong cryptography to protect the confidentiality, integrity and authenticity of data, manage encryption keys across their lifecycle, and reassess cryptographic standards regularly."
+  - id: REQ-OSFI-B13-3.2.5-01
+    framework: OSFI-B13
+    ref: "s.3.2.5 Data protection and loss prevention"
+    domain: CLS
+    summary: "Starting from the classification, apply risk-based protection across the data lifecycle, including data loss prevention for data at rest, in transit and in use."
+  - id: REQ-OSFI-B13-2.2-02
+    framework: OSFI-B13
+    ref: "s.2.2 Technology asset management (secure disposal)"
+    domain: RET
+    summary: "Dispose of technology assets securely at end of life so that the data they hold cannot be recovered."
+  - id: REQ-OSFI-B13-2.9-01
+    framework: OSFI-B13
+    ref: "s.2.9 Disaster recovery"
+    domain: OPS
+    summary: "Have backup and recovery controls that are tested periodically against severe but plausible scenarios, with data security (such as encryption) and backup locations addressed."
+  - id: REQ-OSFI-IS-8-01
+    framework: OSFI-IS
+    ref: "s.4.4 Principle 8 Data and information"
+    domain: CLS
+    summary: "Keep data confidential, accurate and available across its lifecycle; identify, classify and protect structured and unstructured data by access need, taking account of exposure to malicious activity, undue influence and foreign interference."
+  - id: REQ-OSFI-IS-8-02
+    framework: OSFI-IS
+    ref: "s.4.4 Principle 8 Data and information"
+    domain: CLS
+    summary: "Set personnel access requirements for sensitive data, and have ways to detect and escalate unauthorised access by people or systems, with defences proportionate to the threat and the harm."
   - id: REQ-NISTCSF2-GVRR-01
     framework: NIST-CSF2
     ref: "GV.RR Roles, Responsibilities, and Authorities"
@@ -250,6 +285,33 @@ requirements:
     ref: "ID.AM-07"
     domain: MDL
     summary: "Maintain inventories of data and the related metadata for designated data types."
+  - id: REQ-NISTCSF2-IDAM-08
+    framework: NIST-CSF2
+    ref: "ID.AM-08"
+    domain: RET
+    summary: "Manage systems, services and data throughout their lifecycles, including disposal."
+  - id: REQ-NISTCSF2-PRDS-01
+    framework: NIST-CSF2
+    ref: "PR.DS-01, PR.DS-02, PR.DS-10"
+    domain: CLS
+    summary: "Protect the confidentiality, integrity and availability of data at rest, in transit and in use."
+  - id: REQ-NISTCSF2-PRDS-11
+    framework: NIST-CSF2
+    ref: "PR.DS-11"
+    domain: OPS
+    summary: "Create, protect, maintain and test backups of data."
+
+  # --- FINTRAC record keeping ---
+  - id: REQ-FINTRAC-REC-01
+    framework: FINTRAC
+    ref: "PCMLTFR record keeping; FINTRAC guidance for financial entities"
+    domain: RET
+    summary: "Keep each prescribed record for at least five years from the date set for that record type (creation, report submission or account closing), in a form from which a paper copy can easily be produced."
+  - id: REQ-FINTRAC-REC-02
+    framework: FINTRAC
+    ref: "PCMLTFR record keeping; FINTRAC guidance for financial entities"
+    domain: RET
+    summary: "Be able to provide prescribed records to FINTRAC within 30 days of a request, including records kept for the institution by employees, contractors or third parties."
 
   # --- NIST Privacy Framework ---
   - id: REQ-NISTPF-GVPO-01

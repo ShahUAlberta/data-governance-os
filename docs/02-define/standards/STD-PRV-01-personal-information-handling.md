@@ -10,7 +10,7 @@
 | Supports | REQ-PIPEDA-4.1-01, -4.1.3-01, -4.2-01, -4.3-01, -4.4-01, -4.5-01, -4.6-01, -4.7-01, -4.8-01, -4.9-01, -4.10-01 |
 
 ## 1. Sensitivity
-Personal information is treated as **sensitive** if it is financial (account numbers, balances, transactions, credit information), a government identifier, health, biometric, about a minor, or about precise location; or if the context makes it sensitive. Sensitive personal information is at least Confidential under STD-MDL-01 §6 (Restricted for government identifiers, credentials and biometric data). Sensitivity drives the consent form (§3), the PIA trigger (§4) and safeguards.
+Personal information is treated as **sensitive** if it is financial (account numbers, balances, transactions, credit information), a government identifier, health, biometric, about a minor, or about precise location; or if the context makes it sensitive. Sensitive personal information is at least Confidential under STD-CLS-01 (Restricted for government identifiers, credentials and biometric data). Sensitivity drives the consent form (§3), the PIA trigger (§4) and safeguards.
 
 ## 2. Personal information inventory and openness
 2.1 The Privacy Office keeps a [personal information inventory](../../../templates/personal-information-inventory.csv) of processing activities. Each entry has: activity, data owner, categories of individuals and information, sensitivity, purposes, the appropriateness check (would a reasonable person consider the purpose appropriate, PIPEDA s.5(3)), consent form or other legal basis, systems and CDEs, service providers, cross-border flows, retention rule, automated decisions, and last review date.
@@ -26,7 +26,7 @@ Personal information is treated as **sensitive** if it is financial (account num
 ## 4. Collection, use, retention and privacy impact assessment
 4.1 A **privacy impact assessment** ([template](../../../templates/privacy-impact-assessment.md)) is completed and signed off by the Privacy Office before go-live when a change: collects a new category of personal information or for a new purpose; uses existing information for a new purpose; involves sensitive information at scale; introduces a new technology (including AI, biometrics or tracking); creates or changes an automated decision about individuals; moves personal information outside Canada or to a new service provider; or combines data sets about individuals.
 4.2 The PIA shows that each data element is necessary for the purpose (collection limited to need), that uses and disclosures stay within the identified purposes, the retention rule and disposal method, safeguards matched to sensitivity, and risks with treatments.
-4.3 Personal information is disposed of (destroyed, erased or anonymised) when its retention rule ends, under the records schedule (v0.7).
+4.3 Personal information is disposed of (destroyed, erased or anonymised) when its retention rule ends, under POL-06 and the STD-RET-01 retention schedule.
 
 ## 5. Access, correction and complaints
 5.1 Access requests are logged on receipt and answered within 30 days. An extension (up to 30 more days, as PIPEDA allows) needs a written notice to the individual before the first 30 days end.

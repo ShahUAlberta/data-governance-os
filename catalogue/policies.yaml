@@ -21,7 +21,9 @@ policies:
   - id: POL-04
     title: Data Classification and Handling Policy
     approver: Executive Risk Committee
-    status: planned
+    status: draft
+    path: docs/02-define/policies/POL-04-classification-handling.md
+    standards: [STD-CLS-01]
   - id: POL-05
     title: Privacy and Personal Information Policy
     approver: Board Risk Committee
@@ -31,7 +33,9 @@ policies:
   - id: POL-06
     title: Records and Data Retention Policy
     approver: Executive Risk Committee
-    status: planned
+    status: draft
+    path: docs/02-define/policies/POL-06-records-retention.md
+    standards: [STD-RET-01]
   - id: POL-07
     title: Metadata, Lineage and Critical Data Elements Policy
     approver: Executive Risk Committee
@@ -108,6 +112,14 @@ standards:
     title: Metadata and Lineage Standard
     status: draft
     path: docs/02-define/standards/STD-MDL-03-metadata-lineage.md
+  - id: STD-CLS-01
+    title: Data Classification and Handling Standard
+    status: draft
+    path: docs/02-define/standards/STD-CLS-01-classification-handling.md
+  - id: STD-RET-01
+    title: Retention Schedule and Disposal Standard
+    status: draft
+    path: docs/02-define/standards/STD-RET-01-retention-disposal.md
   - id: STD-PRV-01
     title: Personal Information Handling Standard
     status: draft

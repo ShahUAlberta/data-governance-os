@@ -26,7 +26,7 @@ Each in-scope input data set has a record with:
 3. Each hop to the point of use, with the system, the job or interface, and its frequency.
 4. Each transformation that changes meaning (filter, join, aggregation, derivation, imputation), described in plain words.
 5. Refresh frequency at the point of use.
-6. Classification level (STD-MDL-01 §6).
+6. Classification level (STD-CLS-01).
 7. Last verified date and who verified it.
 
 A record may be a diagram plus a table, or an extract from a lineage tool. It must be readable by someone outside the team.

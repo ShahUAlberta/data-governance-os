@@ -16,5 +16,6 @@ Data incidents are run under [STD-GOV-03](../02-define/standards/STD-GOV-03-data
 | INC-DQ-02 Regulatory or risk report data error | [PB-DQ-02](playbooks/PB-DQ-02-regulatory-report-error.md) |
 | INC-PRV-01 Privacy breach | [PB-PRV-01](playbooks/PB-PRV-01-privacy-breach.md) |
 | INC-AIM-01 AI or model data incident | [PB-AIM-01](playbooks/PB-AIM-01-ai-model-data-incident.md) |
+| INC-RET-01 Premature destruction or over-retention | [PB-RET-01](playbooks/PB-RET-01-records-retention.md) |
 
-Planned incident types: critical operation disrupted by data loss or corruption, unauthorised access or exfiltration, premature destruction or over-retention, lineage break, third-party data incident, unapproved data sharing, master data duplication with customer impact, misclassification.
+Planned incident types: critical operation disrupted by data loss or corruption, unauthorised access or exfiltration, lineage break, third-party data incident, unapproved data sharing, master data duplication with customer impact, misclassification.
