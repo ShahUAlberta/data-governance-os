@@ -21,7 +21,6 @@ Revised 2026-12-06 after the [roadmap validation research](docs/research/2026-12
 
 - Alberta jurisdiction pack, scoped to provincially regulated private-sector institutions (not ATB Financial, which falls under ATIA).
 - Mappings: ISO/IEC 42001 (with v0.4), ISO/IEC 27701:2025, CDMC (by capability name), ISO 8000 (with the DQ standard).
-- NIST Privacy Framework: remap when version 1.1 is final.
 - Climate data quality guideline (OSFI B-15), enhanced tier.
 - Maturity self-assessment web tool.
 

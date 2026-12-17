@@ -4,7 +4,7 @@
 
 DGOS takes a data governance specialist from *"we've been asked to start a data governance office"* to *"we run a measured, regulator-ready programme that improves every quarter"*. Each policy statement traces down to the control that implements it, the metric that shows it works, the incident it prevents, and the playbook for when it fails. It also traces up to the regulatory or industry requirement it satisfies.
 
-> Status: **v0.1, foundation.** The structure, catalogue schema and first vertical slice (ownership + data quality) are in place. See [ROADMAP.md](ROADMAP.md).
+> Status: **v1.0 (2026-12-17), usable toolkit.** All seven lifecycle stages, 17 framework entries, 97 requirements, 53 controls and 73 metrics, with exports, a starter dashboard and a web site build. See [ROADMAP.md](ROADMAP.md) and [CHANGELOG.md](CHANGELOG.md).
 
 ---
 
@@ -69,13 +69,13 @@ Run `python tools/dgos.py validate` and it fails on any requirement with no cont
 | OSFI Corporate Governance Guideline | Prudential guideline | Board and senior management accountability |
 | OSFI Integrity and Security Guideline | Prudential guideline | Data classification, confidentiality and access to sensitive data |
 | OSFI Technology Risk Bulletin: Generative and Agentic AI (July 2026) | Supervisory bulletin | Data rules for AI tools: approved sources, provenance, leakage |
-| BCBS 239: Principles for effective risk data aggregation and risk reporting | International standard | Risk data aggregation and reporting |
+| BCBS 239: Principles for effective risk data aggregation and risk reporting | International standard | Risk data aggregation and reporting (enhanced tier for D-SIBs; OSFI has not adopted it by guideline) |
 | PIPEDA (Part 1) and Breach of Security Safeguards Regulations | Federal statute | Personal information |
 | Bill C-36: Protecting Privacy and Consumer Data Act (before Parliament) | Proposed statute | Horizon scanning: replaces PIPEDA Part 1 if passed |
 | Consumer-Driven Banking Act and proposed regulations | Federal statute (regulations pending) | Horizon scanning: consent, data sharing and records for open banking |
 | Alberta PIPA | Provincial statute | Provincially regulated private-sector institutions |
 | NIST Cybersecurity Framework 2.0 | Voluntary framework | Govern / Identify / Protect / Detect / Respond / Recover |
-| NIST Privacy Framework | Voluntary framework | Privacy risk engineering |
+| NIST Privacy Framework 1.1 | Voluntary framework | Privacy risk engineering |
 
 Full register with status, applicability and review dates: [catalogue/frameworks.yaml](catalogue/frameworks.yaml) and [frameworks/](frameworks/).
 

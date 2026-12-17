@@ -21,6 +21,9 @@ markdown_extensions:
   - tables
   - toc: {permalink: true}
   - admonition
+# MkDocs always excludes a top-level templates/ folder; the negation below puts DGOS templates back on the site.
+exclude_docs: |
+  !/templates/
 validation:
   links:
     not_found: warn
