@@ -122,8 +122,8 @@ frameworks:
     status: in-force
     applicable: true
     jurisdiction: CA-federal
-    notes: "Breach duties (s.10.1 to s.10.3 and the Breach of Security Safeguards Regulations, in force since 2018-11-01): report to the Privacy Commissioner and notify affected individuals as soon as feasible when a breach creates a real risk of significant harm; notify organisations that can reduce the harm; keep a record of every breach for 24 months. Re-checked 2026-12-15 against OPC guidance (modified 2025-08-11): no change. Bill C-36 would replace Part 1 (tracked separately)."
-    last_reviewed: 2026-12-15
+    notes: "Breach duties (s.10.1 to s.10.3 and the Breach of Security Safeguards Regulations, in force since 2018-11-01): report to the Privacy Commissioner and notify affected individuals as soon as feasible when a breach creates a real risk of significant harm; notify organisations that can reduce the harm; keep a record of every breach for 24 months. Re-checked 2026-12-15 against OPC guidance (modified 2025-08-11): no change. Bill C-36 would replace Part 1 (tracked separately). Re-checked 2026-12-17: no change in force. OPC draft guidance on assessing third-party service providers (2026-09-10, comments closed 2026-12-04) is best practice for principle 4.1.3; revisit when final (v0.8). Ten principles mapped in v0.6 (POL-05, STD-PRV-01)."
+    last_reviewed: 2026-12-17
 
   - id: BILL-C36
     name: "Bill C-36: Protecting Privacy and Consumer Data Act (PPCDA)"
@@ -133,9 +133,9 @@ frameworks:
     applicable: false
     jurisdiction: CA-federal
     url: https://www.parl.ca/legisinfo/en/bill/45-1/c-36
-    notes: "First reading 2026-06-15. At House of Commons second reading (debated 2026-11-30); committee stage not reached; no royal assent. Would replace PIPEDA Part 1 and the OPC's private-sector role with a new Commission. Tracked for horizon scanning; requirements not yet enforced by the validator."
+    notes: "First reading 2026-06-15. At House of Commons second reading (debated 2026-11-30); committee stage not reached; no royal assent. Would replace PIPEDA Part 1 and the OPC's private-sector role with a new Commission. Tracked for horizon scanning; requirements not yet enforced by the validator. Re-checked 2026-12-17: still at second reading (last debated 2026-11-30), not referred to committee. Delta against DGOS: frameworks/bill-c36-delta.md."
     review_by: 2027-03-31
-    last_reviewed: 2026-12-06
+    last_reviewed: 2026-12-17
 
   - id: CDBA
     name: "Consumer-Driven Banking Act (S.C. 2026, c. 3, s. 224) and proposed Consumer-Driven Banking Regulations"
@@ -156,9 +156,9 @@ frameworks:
     status: in-force
     applicable: false
     jurisdiction: CA-AB
-    notes: "Jurisdiction pack: switch on for provincially regulated private-sector institutions. Not for ATB Financial, which as a provincial Crown corporation falls under Alberta's ATIA. Alberta credit unions are widely said to be under PIPA rather than PIPEDA (UNVERIFIED with a primary source). Government consultation on modernising PIPA ran 2026-02-02 to 2026-05-01; no amending bill found."
+    notes: "Jurisdiction pack: switch on for provincially regulated private-sector institutions. Not for ATB Financial, which as a provincial Crown corporation falls under Alberta's ATIA. Alberta credit unions are widely said to be under PIPA rather than PIPEDA (UNVERIFIED with a primary source). Government consultation on modernising PIPA ran 2026-02-02 to 2026-05-01; no amending bill found (re-checked 2026-12-17; Bill 44, assented 2026-12-03, amends election and other statutes, not PIPA)."
     review_by: 2027-06-30
-    last_reviewed: 2026-12-06
+    last_reviewed: 2026-12-17
 
   - id: NIST-CSF2
     name: "NIST Cybersecurity Framework 2.0"

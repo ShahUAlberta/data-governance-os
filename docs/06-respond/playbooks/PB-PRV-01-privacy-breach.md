@@ -4,7 +4,7 @@
 
 **Lead:** Privacy Office (Chief Privacy Officer or delegate), with the data owner of the affected domain. Where the breach is also a cyber incident, Information Security leads the technical response and this playbook runs alongside it as one incident (STD-GOV-03).
 
-This playbook covers PIPEDA's breach of security safeguards duties. It is a baseline; the privacy release (v0.6) extends it with the wider privacy programme. Provincial privacy laws may add duties (jurisdiction packs). This is not legal advice: involve Legal on every S1 and every case where the harm decision is unclear.
+This playbook covers PIPEDA's breach of security safeguards duties. The wider privacy programme is in POL-05 and STD-PRV-01, and the harm assessment method is PRC-PRV-01. Provincial privacy laws may add duties (jurisdiction packs). This is not legal advice: involve Legal on every S1 and every case where the harm decision is unclear.
 
 ## 1. Confirm and log (hour 0 to 4)
 - Anyone who suspects personal information was lost, accessed or disclosed without authority, or kept without proper safeguards, tells the Privacy Office at once.
@@ -21,7 +21,7 @@ This playbook covers PIPEDA's breach of security safeguards duties. It is a base
 - Record each containment step with time and who did it.
 
 ## 3. Assess real risk of significant harm (target: decision within 72 hours of confirming)
-Record the assessment and who decided. Consider:
+Follow [PRC-PRV-01](../../03-implement/PRC-PRV-01-rrosh-assessment.md), which scores sensitivity and probability of misuse and records the decision in the register. Record the assessment and who decided. Consider:
 
 | Factor | Questions |
 |---|---|

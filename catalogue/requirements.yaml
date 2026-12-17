@@ -181,6 +181,51 @@ requirements:
     ref: "Schedule 1, Principle 4.1 Accountability"
     domain: OWN
     summary: "Designate individuals accountable for personal information under the organization's control, and put policies and practices in place to give effect to the principles."
+  - id: REQ-PIPEDA-4.1.3-01
+    framework: PIPEDA
+    ref: "Schedule 1, Principle 4.1.3 Accountability (transfers for processing)"
+    domain: SHR
+    summary: "Stay responsible for personal information transferred to a third party for processing, and use contracts or other means to give it a comparable level of protection."
+  - id: REQ-PIPEDA-4.2-01
+    framework: PIPEDA
+    ref: "Schedule 1, Principle 4.2 Identifying purposes; s.5(3)"
+    domain: PRV
+    summary: "Identify and document the purposes for collecting personal information at or before collection, and limit them to purposes a reasonable person would consider appropriate in the circumstances."
+  - id: REQ-PIPEDA-4.3-01
+    framework: PIPEDA
+    ref: "Schedule 1, Principle 4.3 Consent; s.6.1"
+    domain: PRV
+    summary: "Obtain meaningful consent for collection, use and disclosure, in a form suited to the sensitivity of the information and the individual's reasonable expectations, so the individual understands the nature, purpose and consequences; let individuals withdraw consent on reasonable notice."
+  - id: REQ-PIPEDA-4.4-01
+    framework: PIPEDA
+    ref: "Schedule 1, Principle 4.4 Limiting collection"
+    domain: PRV
+    summary: "Collect only the personal information needed for the identified purposes, by fair and lawful means."
+  - id: REQ-PIPEDA-4.5-01
+    framework: PIPEDA
+    ref: "Schedule 1, Principle 4.5 Limiting use, disclosure and retention"
+    domain: PRV
+    summary: "Use or disclose personal information only for the purposes it was collected for, unless the individual consents or the law requires or permits it; keep it only as long as needed for those purposes, then destroy, erase or anonymise it."
+  - id: REQ-PIPEDA-4.7-01
+    framework: PIPEDA
+    ref: "Schedule 1, Principle 4.7 Safeguards"
+    domain: CLS
+    summary: "Protect personal information with security safeguards (physical, organisational and technological) appropriate to its sensitivity, including during disposal."
+  - id: REQ-PIPEDA-4.8-01
+    framework: PIPEDA
+    ref: "Schedule 1, Principle 4.8 Openness"
+    domain: PRV
+    summary: "Make information about policies and practices for managing personal information readily available and understandable."
+  - id: REQ-PIPEDA-4.9-01
+    framework: PIPEDA
+    ref: "Schedule 1, Principle 4.9 Individual access; s.8"
+    domain: PRV
+    summary: "On written request, tell individuals whether the organisation holds their personal information, give access to it and an account of its use and disclosure, within 30 days unless extended as the Act allows; correct it where shown to be inaccurate or incomplete."
+  - id: REQ-PIPEDA-4.10-01
+    framework: PIPEDA
+    ref: "Schedule 1, Principle 4.10 Challenging compliance"
+    domain: PRV
+    summary: "Have simple, accessible procedures to receive, investigate and respond to complaints about the handling of personal information, and fix practices where a complaint is justified."
   - id: REQ-PIPEDA-4.6-01
     framework: PIPEDA
     ref: "Schedule 1, Principle 4.6 Accuracy"

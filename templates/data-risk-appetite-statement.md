@@ -25,7 +25,7 @@ Appetite levels: **Low** (avoid; act at once on any breach), **Moderate** (accep
 | 4 Integrity | Low | Unauthorised change to critical data is prevented or detected | MET-OPS-02 (integrity checks after restore); more planned (v0.7) |
 | 5 Confidentiality and privacy | Low | No privacy breach with real risk of significant harm through a control failure we could have prevented | MET-PRV-02, MET-GOV-08, MET-CLS-01 |
 | 6 Traceability and aggregation | Low for critical reports; moderate elsewhere | Critical reports can be traced to source and aggregated on demand | MET-ARC-01; lineage KRIs planned (v0.5) |
-| 7 Inappropriate use | Low | Data is used only for its approved purpose and fitness | MET-AIM-04 (model data changes used before review), MET-CLS-02 (sensitive data exposed to unapproved AI tools); privacy measures planned (v0.6) |
+| 7 Inappropriate use | Low | Data is used only for its approved purpose and fitness | MET-AIM-04 (model data changes used before review), MET-CLS-02 (sensitive data exposed to unapproved AI tools); MET-PRV-04 (consent withdrawals actioned on time) |
 | 8 Third-party data | Moderate | Third parties holding critical data are under contract terms that protect it | Planned (v0.8) |
 | 9 Retention and disposal | Moderate | Data is kept and disposed of on the approved schedule | Planned (v0.7) |
 | All | Low | Data risk is assessed, incidents are contained and reported on time, and findings are fixed on time | MET-GOV-03, MET-GOV-04, MET-GOV-08, MET-GOV-09 |

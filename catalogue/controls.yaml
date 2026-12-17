@@ -351,8 +351,9 @@ controls:
     title: Every privacy breach assessed for real risk of significant harm, notified when required and recorded for 24 months
     domain: PRV
     type: detective
-    policy: POL-01
+    policy: POL-05
     standard: STD-GOV-03
+    procedure: PRC-PRV-01
     owner_role: Chief Privacy Officer
     frequency: quarterly
     status: review
@@ -405,7 +406,7 @@ controls:
     evidence: ["CDE inventory extract", "Access review records", "Encryption configuration evidence for Restricted CDEs"]
     metrics: [MET-CLS-01]
     incident_types: [INC-PRV-01]
-    satisfies: [REQ-OSFI-E21-4.7-09]
+    satisfies: [REQ-OSFI-E21-4.7-09, REQ-PIPEDA-4.7-01]
 
   - id: CTL-MDL-003
     title: Critical report CDEs have business metadata and verified attribute-level lineage
@@ -495,4 +496,79 @@ controls:
     metrics: [MET-RMD-01, MET-RMD-02]
     incident_types: [INC-DQ-01]
     satisfies: [REQ-DMBOK-RMD-01, REQ-BCBS239-P2-02]
+
+  - id: CTL-PRV-002
+    title: Personal information inventory records purposes, legal basis, consent form and retention for every processing activity, and privacy notices match it
+    domain: PRV
+    type: preventive
+    policy: POL-05
+    standard: STD-PRV-01
+    owner_role: Chief Privacy Officer
+    frequency: semi-annual
+    status: review
+    test: "Reconcile the personal information inventory (STD-PRV-01 s.2) to the CDE inventory (CDEs flagged as personal information) and the system register. For a sample of processing activities, confirm each records the identified purposes, the appropriateness check (s.5(3)), the consent form or other legal basis, the retention rule and the owner, and that the published privacy notice and privacy policy describe those purposes and are current."
+    evidence: ["Personal information inventory", "Published privacy policy and notices", "Appropriateness assessments"]
+    metrics: [MET-PRV-03]
+    incident_types: [INC-PRV-01]
+    satisfies: [REQ-PIPEDA-4.1-01, REQ-PIPEDA-4.2-01, REQ-PIPEDA-4.8-01]
+
+  - id: CTL-PRV-003
+    title: Consent captured in a form suited to sensitivity, recorded, and withdrawals honoured on time
+    domain: PRV
+    type: preventive
+    policy: POL-05
+    standard: STD-PRV-01
+    owner_role: Data Owner
+    frequency: quarterly
+    status: review
+    test: "For a sample of customers per channel, confirm a consent record exists for each consent-based purpose in the inventory, in the form STD-PRV-01 s.3 requires (express for sensitive information and unexpected uses), with the notice version shown. For a sample of withdrawals in the quarter, confirm downstream systems stopped the use within the STD-PRV-01 s.3 target."
+    evidence: ["Consent records and notice versions", "Withdrawal log with completion dates"]
+    metrics: [MET-PRV-04]
+    incident_types: [INC-PRV-01]
+    satisfies: [REQ-PIPEDA-4.3-01]
+
+  - id: CTL-PRV-004
+    title: Privacy impact assessment completed before new or changed processing of personal information, confirming necessity, use limits and safeguards
+    domain: PRV
+    type: preventive
+    policy: POL-05
+    standard: STD-PRV-01
+    owner_role: Chief Privacy Officer
+    frequency: per-change
+    status: review
+    test: "From the change and project portfolio, list changes that create or change processing of personal information (STD-PRV-01 s.4 triggers). For a sample, confirm a privacy impact assessment was completed and signed off before go-live, covering necessity and minimisation, use and disclosure limits, retention and disposal, safeguards matched to sensitivity, cross-border flows and automated decisions, and that its actions were closed or accepted."
+    evidence: ["Change portfolio extract", "Privacy impact assessments and sign-offs", "Action tracker"]
+    metrics: [MET-PRV-05]
+    incident_types: [INC-PRV-01]
+    satisfies: [REQ-PIPEDA-4.4-01, REQ-PIPEDA-4.5-01, REQ-PIPEDA-4.7-01]
+
+  - id: CTL-PRV-005
+    title: Access, correction and privacy complaint requests answered within legal and internal time limits
+    domain: PRV
+    type: detective
+    policy: POL-05
+    standard: STD-PRV-01
+    owner_role: Chief Privacy Officer
+    frequency: quarterly
+    status: review
+    test: "From the request and complaint log, confirm every access request was answered within 30 days or validly extended with notice, that correction requests were actioned or annotated and corrections sent to third parties that received the information where appropriate, and that complaints were acknowledged, investigated and closed within STD-PRV-01 s.5 targets, with practice changes where justified."
+    evidence: ["Access and correction request log", "Complaint log and outcomes", "Extension notices"]
+    metrics: [MET-PRV-06, MET-PRV-07]
+    incident_types: [INC-PRV-01]
+    satisfies: [REQ-PIPEDA-4.9-01, REQ-PIPEDA-4.10-01, REQ-PIPEDA-4.6-01]
+
+  - id: CTL-PRV-006
+    title: Service providers processing personal information assessed and bound by contract to comparable protection
+    domain: SHR
+    type: preventive
+    policy: POL-05
+    standard: STD-PRV-01
+    owner_role: Chief Privacy Officer
+    frequency: annual
+    status: review
+    test: "Reconcile the third-party register to the personal information inventory. For each provider that processes personal information, confirm a privacy due diligence assessment (STD-PRV-01 s.6) is on file, and that the contract limits use to the institution's purposes, requires safeguards, breach notice to the institution, subcontractor approval, cross-border disclosure and return or destruction at exit."
+    evidence: ["Third-party register", "Privacy due diligence assessments", "Contract clause checklist"]
+    metrics: [MET-PRV-08]
+    incident_types: [INC-PRV-01]
+    satisfies: [REQ-PIPEDA-4.1.3-01, REQ-PIPEDA-4.7-01]
 

@@ -17,5 +17,5 @@ Five levels per capability: 1 Initial · 2 Developing · 3 Defined · 4 Managed 
 | Item | Status | Impact |
 |---|---|---|
 | OSFI E-23 Model Risk Management | Effective May 1, 2027 (re-checked 2026-12-17) | Model data controls CTL-AIM-001 to CTL-AIM-004, CTL-MDL-002, CTL-SHR-001 (v0.4); run the self-check on them before the effective date |
-| Bill C-36 Protecting Privacy and Consumer Data Act | Before Parliament | Would replace PIPEDA Part 1; new Commission; cross-border transfer assessment |
+| Bill C-36 Protecting Privacy and Consumer Data Act | Second reading (re-checked 2026-12-17) | Would replace PIPEDA Part 1; new Commission; cross-border transfer assessment. Delta table: [frameworks/bill-c36-delta.md](../../frameworks/bill-c36-delta.md) |
 | OSFI Credit Risk Management guideline | Draft expected Feb 2027 | Credit data requirements |
