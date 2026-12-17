@@ -16,6 +16,7 @@
 | ID | Title | Status |
 |---|---|---|
 | [PRC-OPS-01](PRC-OPS-01-critical-operations-data-mapping.md) | Critical Operations Data Mapping | draft |
+| [PRC-PRV-01](PRC-PRV-01-rrosh-assessment.md) | Real Risk of Significant Harm Assessment | draft |
 
 ## Domain onboarding playbook (planned)
 Step-by-step guide to onboarding a domain: kickoff → owner acceptance → CDE identification → definitions → lineage → DQ rules → thresholds → dashboard → BAU handover.

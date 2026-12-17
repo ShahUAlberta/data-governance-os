@@ -396,3 +396,57 @@ metrics:
     cadence: quarterly
     audience: Data Owner Council
 
+  - id: MET-PRV-03
+    name: Personal information inventory completeness
+    kind: KPI
+    formula: "Processing activities involving personal information with all STD-PRV-01 s.2 fields recorded and reviewed in the last 12 months / processing activities identified"
+    target: "100%"
+    thresholds: {green: ">=98%", amber: ">=90%", red: "<90%"}
+    cadence: semi-annual
+    audience: Data Owner Council
+
+  - id: MET-PRV-04
+    name: Consent withdrawals actioned on time
+    kind: KRI
+    formula: "Consent withdrawals in the quarter applied in all systems within the STD-PRV-01 s.3 target / withdrawals received"
+    target: "100%"
+    thresholds: {green: ">=99%", amber: ">=95%", red: "<95%"}
+    cadence: quarterly
+    audience: Data Owner Council
+
+  - id: MET-PRV-05
+    name: Privacy impact assessment coverage
+    kind: KPI
+    formula: "Changes meeting a STD-PRV-01 s.4 trigger that went live with a signed-off privacy impact assessment / such changes that went live"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=95%", red: "<95%"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
+  - id: MET-PRV-06
+    name: Access requests answered within 30 days
+    kind: KRI
+    formula: "Access requests answered within 30 days or a valid extension / access requests due in the quarter"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=95%", red: "<95%"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
+  - id: MET-PRV-07
+    name: Privacy complaints closed within target
+    kind: KPI
+    formula: "Privacy complaints closed within the STD-PRV-01 s.5 target / privacy complaints due in the quarter; report complaints escalated to the Privacy Commissioner alongside"
+    target: ">=95%"
+    thresholds: {green: ">=95%", amber: ">=85%", red: "<85%"}
+    cadence: quarterly
+    audience: Data Owner Council
+
+  - id: MET-PRV-08
+    name: Personal information processors with due diligence and contract terms
+    kind: KPI
+    formula: "Service providers processing personal information with a current privacy due diligence assessment and the STD-PRV-01 s.6 contract terms / such providers"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
+    cadence: annual
+    audience: Executive Risk Committee
+

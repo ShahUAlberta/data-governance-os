@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.6.0 (2026-12-17)
+Privacy slice (PIPEDA; Bill C-36 tracked).
+- Policies, standards and procedures: POL-05 Privacy and Personal Information (ten principles mapped to practice and controls); STD-PRV-01 Personal Information Handling (sensitivity, personal information inventory and notices, consent and withdrawal, privacy impact assessment triggers, access, correction and complaints, service provider due diligence); PRC-PRV-01 Real Risk of Significant Harm Assessment (sensitivity and probability scoring, decision and record). PB-PRV-01 and the privacy breach register now use PRC-PRV-01.
+- Requirements: PIPEDA principles 4.1.3, 4.2 (with s.5(3)), 4.3 (with s.6.1), 4.4, 4.5, 4.7, 4.8, 4.9, 4.10 added; all ten principles and the breach duties now covered. 69 requirements.
+- Register: PIPEDA, Bill C-36 (second reading, not in committee) and Alberta PIPA (no amending bill) re-checked 2026-12-17.
+- Controls and metrics: CTL-PRV-002 to 006; MET-PRV-03 to 08; CTL-PRV-001 moves under POL-05 and PRC-PRV-01; CTL-CLS-001 also covers safeguards (principle 4.7). 38 controls, 50 metrics.
+- Templates and packs: personal information inventory (with automated decision fields), privacy impact assessment; Bill C-36 delta table in `frameworks/`.
+
 ## v0.5.0 (2026-12-17)
 Metadata, lineage and BCBS 239 slice.
 - Policies and standards: POL-07 Metadata, Lineage and CDEs (now parent of STD-MDL-01, STD-MDL-02, STD-MDL-03, STD-ARC-01); POL-10 Reference and Master Data (register, golden sources, enterprise identifiers, controlled reference data changes, hierarchies); STD-MDL-03 Metadata and Lineage (glossary, technical metadata, attribute-level lineage for critical report CDEs, verification, data dictionary); STD-RPT-01 Regulatory Reporting and End-User Computing (report inventory, attestation, report content, EUC risk rating and controls, ad hoc and crisis exercises, annual self-assessment).
