@@ -52,3 +52,11 @@ incidents:
     reportable: false
     reporting_note: "Not reportable in itself; Compliance and Legal decide whether a regulator or court must be told (for example if FINTRAC records cannot be produced within 30 days)."
 
+  - id: INC-SHR-01
+    name: Third-party data incident or unauthorised data sharing
+    description: "A third party (or its subcontractor) loses, exposes, corrupts or misuses institution data, cannot return it on exit, or holds it outside the agreed location; or institution data is shared externally without an approved agreement or with an unaccredited recipient."
+    default_severity: S3
+    escalate_to_S2_if: "Confidential or Restricted data, critical data or personal information is involved; a tier 1 third party is affected; or the incident may be reportable to OSFI or the Privacy Commissioner"
+    playbook: PB-SHR-01
+    reportable: false
+    reporting_note: "Not reportable in itself, but run the STD-GOV-03 s.5 notification check: it may meet the OSFI Technology and Cyber Security Incident Reporting Advisory (report within 24 hours) or PIPEDA breach duties (PB-PRV-01); the institution remains accountable even when the third party caused the incident."

@@ -45,7 +45,9 @@ policies:
   - id: POL-08
     title: Data Sharing and Third-Party Data Policy
     approver: Executive Risk Committee
-    status: planned
+    status: draft
+    path: docs/02-define/policies/POL-08-data-sharing-third-party.md
+    standards: [STD-SHR-01]
   - id: POL-09
     title: Data for Models and AI Policy
     approver: Executive Risk Committee
@@ -124,6 +126,10 @@ standards:
     title: Personal Information Handling Standard
     status: draft
     path: docs/02-define/standards/STD-PRV-01-personal-information-handling.md
+  - id: STD-SHR-01
+    title: Third-Party Data and Data Sharing Standard
+    status: draft
+    path: docs/02-define/standards/STD-SHR-01-third-party-data-sharing.md
 
 procedures:
   - id: PRC-OWN-01

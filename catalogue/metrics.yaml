@@ -522,3 +522,74 @@ metrics:
     cadence: annual
     audience: Executive Risk Committee
 
+  - id: MET-SHR-02
+    name: Third parties with data access recorded and risk-assessed
+    kind: KPI
+    formula: "Third parties with access to institution data that are on the third-party data register with a data access tier and a current data due diligence / third parties with access to institution data found by reconciliation"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=95%", red: "<95%"}
+    cadence: semi-annual
+    audience: Executive Risk Committee
+
+  - id: MET-SHR-03
+    name: Overdue third-party data reassessments
+    kind: KRI
+    formula: "Tier 1 and 2 third parties whose data due diligence is past its reassessment date"
+    target: "0"
+    thresholds: {green: "0", amber: "1-3", red: ">3"}
+    cadence: quarterly
+    audience: Data Owner Council
+
+  - id: MET-SHR-04
+    name: Tier 1 and 2 contracts with the data provisions
+    kind: KPI
+    formula: "Tier 1 and 2 third-party contracts that contain the data provisions (or have an approved dated remediation plan) / tier 1 and 2 third-party contracts"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
+    cadence: annual
+    audience: Executive Risk Committee
+
+  - id: MET-SHR-05
+    name: Third-party records in permitted locations and producible
+    kind: KPI
+    formula: "Third parties holding required records whose locations are confirmed and whose sample was produced within target / third parties holding required records"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=95%", red: "<95%"}
+    cadence: annual
+    audience: Executive Risk Committee
+
+  - id: MET-SHR-06
+    name: Tier 1 third parties with a tested data exit plan
+    kind: KPI
+    formula: "Tier 1 third parties with a data exit plan tested in the last 2 years / tier 1 third parties"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=80%", red: "<80%"}
+    cadence: annual
+    audience: Executive Risk Committee
+
+  - id: MET-SHR-07
+    name: External data flows under an approved data sharing agreement
+    kind: KPI
+    formula: "Sampled external data flows outside service contracts with a current approved data sharing agreement / sampled external data flows outside service contracts"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=95%", red: "<95%"}
+    cadence: annual
+    audience: Data Owner Council
+
+  - id: MET-SHR-08
+    name: Consumer-driven banking shares to verified accredited recipients
+    kind: KRI
+    formula: "Consumer-driven banking data shares where the recipient's accreditation was not verified at the time of sharing (reported once the institution participates)"
+    target: "0"
+    thresholds: {green: "0", amber: "n/a", red: ">=1"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
+  - id: MET-SHR-09
+    name: Third-party data incidents notified late
+    kind: KRI
+    formula: "Third-party incidents affecting institution data where the third party notified the institution after the contract notice time"
+    target: "0"
+    thresholds: {green: "0", amber: "1", red: ">1"}
+    cadence: quarterly
+    audience: Executive Risk Committee

@@ -20,6 +20,9 @@
 | [Incident report and post-incident review](data-incident-report.md) | 06 Respond | draft |
 | [Privacy breach register (CSV)](privacy-breach-register.csv) | 06 Respond | draft |
 | [Retention schedule (CSV)](retention-schedule.csv) | 02 Define | draft |
+| [Third-party data register (CSV)](third-party-data-register.csv) | 03 Implement | draft |
+| [Third-party data clause checklist](third-party-data-clause.md) | 03 Implement | draft |
+| [Data sharing agreement](data-sharing-agreement.md) | 03 Implement | draft |
 | [Personal information inventory (CSV)](personal-information-inventory.csv) | 03 Implement | draft |
 | [Privacy impact assessment](privacy-impact-assessment.md) | 03 Implement | draft |
 | [Maturity self-check (generated, short form)](../docs/generated/maturity-selfcheck.csv) | 07 Improve | draft |
