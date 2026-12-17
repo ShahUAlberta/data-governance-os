@@ -38,3 +38,14 @@ python tools/dgos.py assess examples/maturity/assessment-example.csv
 
 `assess` prints each capability's level, its target from `catalogue/maturity.yaml`, the gap and the first unmet criterion, then the average, the lowest capability and the share at target (MET-GOV-13). It warns when criteria are missing, unanswered or marked Y without an evidence reference, and when the file has criteria the model no longer has (for example after a control is retired). CI runs it on this example.
 
+## Dashboard values
+- [dashboard/metric-values-example.csv](dashboard/metric-values-example.csv): illustrative values for 17 metrics in one quarter. Columns: `metric_id`, `period`, `value`, `rag_override` (optional, to set the status by hand) and `commentary`.
+
+Build the dashboard:
+
+```
+python tools/dgos.py dashboard examples/dashboard/metric-values-example.csv
+```
+
+It writes `dist/dashboard.html`: counts by status, a table by audience and every reported metric with its status (computed from the thresholds in `catalogue/metrics.yaml`, shown with an icon and label as well as a colour), target, owning control and commentary. CI builds it from this example.
+

@@ -9,4 +9,6 @@
 
 - **Data risk appetite:** the board-approved [data risk appetite statement](../../templates/data-risk-appetite-statement.md) (POL-02 §5) names the KRIs and limits; MET-GOV-06 is the headline board measure, and red KRIs are escalated under CTL-GOV-006.
 
-Planned: dashboard specification, control self-assessment template.
+- **Starter dashboard:** `python tools/dgos.py dashboard <values.csv>` turns a period's metric values (columns `metric_id`, `period`, `value`, optional `rag_override`, `commentary`) into `dist/dashboard.html`. RAG is computed from each metric's thresholds, with an icon and label beside every colour. See the [example values](../../examples/dashboard/metric-values-example.csv). Replace it with the institution's BI tool once metrics feed automatically.
+
+Planned: control self-assessment template.

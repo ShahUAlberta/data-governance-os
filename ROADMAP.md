@@ -15,7 +15,7 @@ Revised 2026-12-06 after the [roadmap validation research](docs/research/2026-12
 | v0.7 ✅ | Classification, security and retention | POL-04; POL-06; B-13 classification and protection requirements; Integrity and Security requirements; NIST CSF 2.0 mapping; retention schedule incl. FINTRAC record-keeping; records management | B-13, Integrity and Security, FINTRAC (in force) | Baseline: four-level scheme, FINTRAC five-year rules. Enhanced: discovery scans, DLP metrics, foreign-interference lens |
 | v0.8 ✅ | Third parties, sharing and open banking | POL-08; B-10 requirements (contract data provisions, records in Canada, subcontracting, exit and data return); data sharing agreement template; consumer-driven banking consent and records (switch on when final regulations set start dates) | B-10 (amended 2026-11); Consumer-Driven Banking regulations pending | Baseline: contract clauses. Enhanced: concentration and subcontractor data mapping |
 | v0.9 ✅ | Maturity and improvement | Full maturity model and assessment workbook (aligned to DCAM by capability name only); regulatory change procedure using `review_by`; culture and literacy measures | n/a | Baseline: short self-check (from v0.2). Enhanced: full assessment with evidence |
-| v1.0 | Usable toolkit | Generated policy pack; starter dashboard; web site (GitHub Pages); "DGO in a box" guide; Excel, CSV and Word exports | n/a | n/a |
+| v1.0 ✅ | Usable toolkit | Generated policy pack; starter dashboard; web site (GitHub Pages); "DGO in a box" guide; Excel, CSV and Word exports | n/a | n/a |
 
 ## Ideas backlog
 

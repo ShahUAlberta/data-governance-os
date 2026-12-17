@@ -13,6 +13,8 @@ You have been asked to set up a data governance office. This page tells you what
 | 5 | Pick 6–10 critical data domains and draft the owner list | Ownership is the foundation for everything else | [Data Owner Council](../01-establish/data-owner-council.md) |
 | 6 | Draft a one-page operating model and a 12-month roadmap | Gets sponsor sign-off on scope and resourcing | [Operating model](../01-establish/operating-model.md) |
 
+For the full first-year route and the toolkit commands, read [DGO in a box](dgo-in-a-box.md).
+
 ## How to use DGOS
 
 - **Reading path:** follow the stage folders in order, 01 to 07. Each stage README lists its outputs, the controls it supports, and a "minimum viable" versus "world-class" bar.
