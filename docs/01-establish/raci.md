@@ -94,7 +94,7 @@ For a smaller institution with a single council and no domain councils. Privacy,
 | Reconcile ownership to HR changes | | | A/R | I | C | | | | | | | |
 | Approve access and sharing for domain data | | | C | | A | C | R | | C | C | | |
 
-Two operate activities are owned by first-line roles outside this table: the **report owner** is accountable for reconciling regulatory and risk reports before submission (CTL-DQ-003), with stewards and custodians responsible for the source data; the **model owner** is accountable for assessing the fitness of model development data (CTL-AIM-001), with stewards supplying evidence and Model Risk challenging.
+Two operate activities are owned by first-line roles outside this table: the **report owner** is accountable for reconciling regulatory and risk reports before submission (CTL-DQ-003), with stewards and custodians responsible for the source data; the **model owner** is accountable for model data under STD-AIM-01 (data card, inventory data fields, consistency checks and drift monitoring: CTL-AIM-001 to CTL-AIM-004, CTL-SHR-001), with stewards supplying evidence and lineage (CTL-MDL-002) and Model Risk challenging. AI use owners are accountable for running registered AI uses within STD-AIM-02, with the Data Governance Office keeping the register (CTL-AIM-005) and the CDO owning the AI data guardrails (CTL-CLS-002).
 
 
 ### 05 Monitor

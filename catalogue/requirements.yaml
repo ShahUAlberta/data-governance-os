@@ -163,7 +163,89 @@ requirements:
     framework: OSFI-E23
     ref: "s.D.2 Components of the model lifecycle: Model data"
     domain: AIM
-    summary: "Ensure data used to build and run models is fit for use: accurate, relevant, traceable and representative, with its quality documented."
+    summary: "Ensure data used to build and run models suits its intended use and is governed under enterprise data standards: accurate, fit for use and compliant with legal, regulatory, internal and privacy requirements, with regular quality checks (outliers, missing values, consistency)."
+  - id: REQ-OSFI-E23-D-02
+    framework: OSFI-E23
+    ref: "s.D.2 Model data; Model rationale (AI/ML)"
+    domain: AIM
+    summary: "Make sure model data is relevant to and representative of the population the model will be used on, and that unwanted bias in the data is understood and managed, since AI and ML models can reproduce it in their outcomes."
+  - id: REQ-OSFI-E23-D-03
+    framework: OSFI-E23
+    ref: "s.D.2 Model data"
+    domain: MDL
+    summary: "Document the lineage and provenance of model data, and refresh it at a frequency suited to the model's use."
+  - id: REQ-OSFI-E23-D-04
+    framework: OSFI-E23
+    ref: "s.D.2 Model data"
+    domain: AIM
+    summary: "Control the cleansing of inaccurate or missing values, and the use of synthetic and proxy data, with documented provenance and rationale."
+  - id: REQ-OSFI-E23-D-05
+    framework: OSFI-E23
+    ref: "s.D.2 Model development; Model review"
+    domain: AIM
+    summary: "Document how development data was selected, created, transformed, accessed and maintained; review the model when its data changes significantly (for example a new source or a shift in data quality)."
+  - id: REQ-OSFI-E23-D-06
+    framework: OSFI-E23
+    ref: "s.D.2 Model deployment"
+    domain: AIM
+    summary: "Before deployment, confirm production data is consistent with the data the model was developed on, and assess data-related risks such as infrastructure and cyber security."
+  - id: REQ-OSFI-E23-D-07
+    framework: OSFI-E23
+    ref: "s.D.2 Model monitoring"
+    domain: AIM
+    summary: "Monitor changes in model input data, including drift, against set thresholds, with contingency plans and escalation when thresholds are breached."
+  - id: REQ-OSFI-E23-C.1-01
+    framework: OSFI-E23
+    ref: "s.C.1 Model identification and inventory; Appendix 1"
+    domain: AIM
+    summary: "Keep an accurate, current model inventory that records each model's origin (including vendor and third-party models), its dependencies and its data sources, and captures changes to the model, including data changes."
+  - id: REQ-OSFI-E23-C.2-01
+    framework: OSFI-E23
+    ref: "s.C.2 Model risk assessment"
+    domain: AIM
+    summary: "Consider the reliability of data inputs when rating model risk, and review the rating when the model's data changes significantly."
+  - id: REQ-OSFI-E23-B.2-01
+    framework: OSFI-E23
+    ref: "s.B.2 Model risk management framework"
+    domain: SHR
+    summary: "Cover models and data sourced from third parties and foreign offices in the model risk framework, consistent with OSFI B-10 on third-party risk."
+  - id: REQ-OSFI-E23-B.1-01
+    framework: OSFI-E23
+    ref: "s.B.1 Organizational enablement"
+    domain: GOV
+    summary: "Make sure staff working on models have the skills to manage the data and AI aspects of model risk, drawing on multidisciplinary teams where appropriate."
+
+  # --- OSFI generative and agentic AI bulletin (sound practice, July 2026) ---
+  - id: REQ-OSFI-AI-BULLETIN-01
+    framework: OSFI-AI-BULLETIN
+    ref: "Maintain information and decision integrity"
+    domain: MDL
+    summary: "Apply classification and provenance controls to data used by AI so its lineage and integrity are kept, and use only trusted, approved data sources as AI inputs and for training."
+  - id: REQ-OSFI-AI-BULLETIN-02
+    framework: OSFI-AI-BULLETIN
+    ref: "Maintain information and decision integrity"
+    domain: CLS
+    summary: "Keep sensitive data out of public or unapproved AI tools, and guard against leakage through prompts, outputs, logs, third-party providers and users."
+  - id: REQ-OSFI-AI-BULLETIN-03
+    framework: OSFI-AI-BULLETIN
+    ref: "Maintain information and decision integrity"
+    domain: AIM
+    summary: "Treat AI output as one input to a decision, keep a named human accountable for material decisions, keep an auditable record of how AI output was used, and monitor prompts and outputs for anomalies and policy breaches."
+  - id: REQ-OSFI-AI-BULLETIN-04
+    framework: OSFI-AI-BULLETIN
+    ref: "Controlled software development and changes; Governance"
+    domain: AIM
+    summary: "Manage AI models, data, tools and agents as controlled assets with defined ownership across the AI lifecycle and approval checkpoints for high-risk AI actions."
+  - id: REQ-OSFI-AI-BULLETIN-05
+    framework: OSFI-AI-BULLETIN
+    ref: "Control AI agent autonomy and access"
+    domain: CLS
+    summary: "Give AI agents their own identities with least-privilege, scoped and time-limited access to data, and log and periodically review what they access and do."
+  - id: REQ-OSFI-AI-BULLETIN-06
+    framework: OSFI-AI-BULLETIN
+    ref: "Increase resilience and manage third-party risk"
+    domain: SHR
+    summary: "Map AI dependencies, including third-party models, data and APIs, to critical operations; extend third-party risk management to AI use, including asking providers to disclose whether and how they use AI to deliver services."
 
   # --- DAMA-DMBOK ---
   - id: REQ-DMBOK-DG-01

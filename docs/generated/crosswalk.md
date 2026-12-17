@@ -32,6 +32,17 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 |---|---|---|---|---|---|---|
 | REQ-NISTPF-GVPO-01 | GV.PO-P Governance Policies, Processes, and Procedures | Establish and maintain organizational policies, processes and procedures for managing privacy risk, with defined roles. | CTL-GOV-001 | POL-01 | MET-GOV-01 |  |
 
+## Technology Risk Bulletin: Generative and Agentic Artificial Intelligence
+
+| Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
+|---|---|---|---|---|---|---|
+| REQ-OSFI-AI-BULLETIN-01 | Maintain information and decision integrity | Apply classification and provenance controls to data used by AI so its lineage and integrity are kept, and use only trusted, approved data sources as AI inputs and for training. | CTL-MDL-002; CTL-AIM-005 | POL-09 | MET-AIM-08; MET-MDL-02 | INC-AIM-01 |
+| REQ-OSFI-AI-BULLETIN-02 | Maintain information and decision integrity | Keep sensitive data out of public or unapproved AI tools, and guard against leakage through prompts, outputs, logs, third-party providers and users. | CTL-CLS-002 | POL-09 | MET-CLS-02; MET-CLS-03 | INC-AIM-01; INC-PRV-01 |
+| REQ-OSFI-AI-BULLETIN-03 | Maintain information and decision integrity | Treat AI output as one input to a decision, keep a named human accountable for material decisions, keep an auditable record of how AI output was used, and monitor prompts and outputs for anomalies and policy breaches. | CTL-AIM-006 | POL-09 | MET-AIM-09 | INC-AIM-01 |
+| REQ-OSFI-AI-BULLETIN-04 | Controlled software development and changes; Governance | Manage AI models, data, tools and agents as controlled assets with defined ownership across the AI lifecycle and approval checkpoints for high-risk AI actions. | CTL-AIM-005 | POL-09 | MET-AIM-08 | INC-AIM-01 |
+| REQ-OSFI-AI-BULLETIN-05 | Control AI agent autonomy and access | Give AI agents their own identities with least-privilege, scoped and time-limited access to data, and log and periodically review what they access and do. | CTL-CLS-002 | POL-09 | MET-CLS-02; MET-CLS-03 | INC-AIM-01; INC-PRV-01 |
+| REQ-OSFI-AI-BULLETIN-06 | Increase resilience and manage third-party risk | Map AI dependencies, including third-party models, data and APIs, to critical operations; extend third-party risk management to AI use, including asking providers to disclose whether and how they use AI to deliver services. | CTL-AIM-005; CTL-SHR-001 | POL-09 | MET-AIM-08; MET-SHR-01 | INC-AIM-01 |
+
 ## Guideline B-13: Technology and Cyber Risk Management
 
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
@@ -67,7 +78,17 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
-| REQ-OSFI-E23-D-01 | s.D.2 Components of the model lifecycle: Model data | Ensure data used to build and run models is fit for use: accurate, relevant, traceable and representative, with its quality documented. | CTL-AIM-001 | POL-09 | MET-AIM-01 | INC-DQ-01 |
+| REQ-OSFI-E23-B.1-01 | s.B.1 Organizational enablement | Make sure staff working on models have the skills to manage the data and AI aspects of model risk, drawing on multidisciplinary teams where appropriate. | CTL-GOV-008 | POL-01 | MET-GOV-10 | INC-OWN-01 |
+| REQ-OSFI-E23-B.2-01 | s.B.2 Model risk management framework | Cover models and data sourced from third parties and foreign offices in the model risk framework, consistent with OSFI B-10 on third-party risk. | CTL-SHR-001 | POL-09 | MET-SHR-01 | INC-AIM-01 |
+| REQ-OSFI-E23-C.1-01 | s.C.1 Model identification and inventory; Appendix 1 | Keep an accurate, current model inventory that records each model's origin (including vendor and third-party models), its dependencies and its data sources, and captures changes to the model, including data changes. | CTL-AIM-002 | POL-09 | MET-AIM-03; MET-AIM-04 | INC-AIM-01 |
+| REQ-OSFI-E23-C.2-01 | s.C.2 Model risk assessment | Consider the reliability of data inputs when rating model risk, and review the rating when the model's data changes significantly. | CTL-AIM-002 | POL-09 | MET-AIM-03; MET-AIM-04 | INC-AIM-01 |
+| REQ-OSFI-E23-D-01 | s.D.2 Components of the model lifecycle: Model data | Ensure data used to build and run models suits its intended use and is governed under enterprise data standards: accurate, fit for use and compliant with legal, regulatory, internal and privacy requirements, with regular quality checks (outliers, missing values, consistency). | CTL-AIM-001 | POL-09 | MET-AIM-01; MET-AIM-02 | INC-AIM-01; INC-DQ-01 |
+| REQ-OSFI-E23-D-02 | s.D.2 Model data; Model rationale (AI/ML) | Make sure model data is relevant to and representative of the population the model will be used on, and that unwanted bias in the data is understood and managed, since AI and ML models can reproduce it in their outcomes. | CTL-AIM-001 | POL-09 | MET-AIM-01; MET-AIM-02 | INC-AIM-01; INC-DQ-01 |
+| REQ-OSFI-E23-D-03 | s.D.2 Model data | Document the lineage and provenance of model data, and refresh it at a frequency suited to the model's use. | CTL-MDL-002 | POL-09 | MET-MDL-02 | INC-AIM-01 |
+| REQ-OSFI-E23-D-04 | s.D.2 Model data | Control the cleansing of inaccurate or missing values, and the use of synthetic and proxy data, with documented provenance and rationale. | CTL-AIM-004 | POL-09 | MET-AIM-07 | INC-AIM-01 |
+| REQ-OSFI-E23-D-05 | s.D.2 Model development; Model review | Document how development data was selected, created, transformed, accessed and maintained; review the model when its data changes significantly (for example a new source or a shift in data quality). | CTL-AIM-002 | POL-09 | MET-AIM-03; MET-AIM-04 | INC-AIM-01 |
+| REQ-OSFI-E23-D-06 | s.D.2 Model deployment | Before deployment, confirm production data is consistent with the data the model was developed on, and assess data-related risks such as infrastructure and cyber security. | CTL-AIM-003 | POL-09 | MET-AIM-05; MET-AIM-06 | INC-AIM-01 |
+| REQ-OSFI-E23-D-07 | s.D.2 Model monitoring | Monitor changes in model input data, including drift, against set thresholds, with contingency plans and escalation when thresholds are breached. | CTL-AIM-003 | POL-09 | MET-AIM-05; MET-AIM-06 | INC-AIM-01 |
 
 ## Technology and Cyber Security Incident Reporting (Advisory)
 
@@ -101,10 +122,18 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 | CTL-DQ-001 | Automated data quality rules run on every CDE against approved thresholds | detective | Data Steward | daily | REQ-OSFI-E21-4.7-03, REQ-BCBS239-P3-01, REQ-PIPEDA-4.6-01, REQ-DMBOK-DQ-01 |
 | CTL-DQ-002 | Data quality issues logged, prioritised and remediated within SLA | corrective | Data Owner | monthly | REQ-OSFI-E21-4.7-03, REQ-BCBS239-P3-01, REQ-DMBOK-DQ-01 |
 | CTL-DQ-003 | Regulatory and risk reports reconciled to source before submission | detective | Report Owner | per-report | REQ-BCBS239-P3-01, REQ-BCBS239-P4-01 |
-| CTL-AIM-001 | Model development data assessed for fitness for use before approval | preventive | Model Owner | per-model | REQ-OSFI-E23-D-01 |
+| CTL-AIM-001 | Model data assessed for fitness, representativeness and bias before approval | preventive | Model Owner | per-model | REQ-OSFI-E23-D-01, REQ-OSFI-E23-D-02 |
+| CTL-AIM-002 | Model inventory records data sources and origin, and significant data changes trigger rating and model review | detective | Model Owner | quarterly | REQ-OSFI-E23-C.1-01, REQ-OSFI-E23-C.2-01, REQ-OSFI-E23-D-05 |
+| CTL-AIM-003 | Production data checked against development data before deployment, and input drift monitored with thresholds and escalation | detective | Model Owner | monthly | REQ-OSFI-E23-D-06, REQ-OSFI-E23-D-07 |
+| CTL-AIM-004 | Data cleansing, synthetic data and proxy data for models approved and documented | preventive | Model Owner | per-model | REQ-OSFI-E23-D-04 |
+| CTL-MDL-002 | Lineage and provenance documented to the minimum standard for model inputs and AI data sources | preventive | Data Steward | semi-annual | REQ-OSFI-E23-D-03, REQ-OSFI-AI-BULLETIN-01 |
+| CTL-AIM-005 | Every AI use registered with an owner, an approved tool, approved data sources and a data classification ceiling | preventive | Head of Data Governance | quarterly | REQ-OSFI-AI-BULLETIN-01, REQ-OSFI-AI-BULLETIN-04, REQ-OSFI-AI-BULLETIN-06 |
+| CTL-CLS-002 | Sensitive data kept out of unapproved AI tools, and AI agent access to data scoped, logged and reviewed | preventive | Chief Data Officer | quarterly | REQ-OSFI-AI-BULLETIN-02, REQ-OSFI-AI-BULLETIN-05 |
+| CTL-AIM-006 | Material AI-assisted decisions have a named accountable person and an auditable record, and prompts and outputs are monitored | detective | Data Owner | quarterly | REQ-OSFI-AI-BULLETIN-03 |
+| CTL-SHR-001 | Vendor and third-party model and AI contracts include the model data clause, with vendor data documentation on file | preventive | Model Owner | annual | REQ-OSFI-E23-B.2-01, REQ-OSFI-AI-BULLETIN-06 |
 | CTL-OPS-001 | Critical data mapped to critical operations, with restore tests within disruption tolerance | detective | Head of Data Governance | annual | REQ-OSFI-E21-3.1-01, REQ-OSFI-E21-3.2-01, REQ-OSFI-E21-4.7-05, REQ-OSFI-B13-2.2-01 |
 | CTL-GOV-007 | Data incidents logged, rated, escalated and notified externally within STD-GOV-03 timelines | detective | Head of Data Governance | quarterly | REQ-OSFI-E21-4.7-06, REQ-OSFI-TCSIR-01, REQ-OSFI-E21-1.2-01 |
 | CTL-PRV-001 | Every privacy breach assessed for real risk of significant harm, notified when required and recorded for 24 months | detective | Chief Privacy Officer | quarterly | REQ-PIPEDA-10.1-01, REQ-PIPEDA-10.2-01, REQ-PIPEDA-10.3-01, REQ-OSFI-E21-4.7-06, REQ-PIPEDA-4.1-01 |
-| CTL-GOV-008 | Role-based data training completed on time by owners, custodians, executives and data risk staff | preventive | Head of Data Governance | semi-annual | REQ-OSFI-E21-4.7-07, REQ-NISTCSF2-GVRR-01 |
+| CTL-GOV-008 | Role-based data training completed on time by owners, custodians, model and AI roles, executives and data risk staff | preventive | Head of Data Governance | semi-annual | REQ-OSFI-E21-4.7-07, REQ-NISTCSF2-GVRR-01, REQ-OSFI-E23-B.1-01 |
 | CTL-ARC-001 | Data architecture sign-off for changes affecting CDEs or critical operations' data | preventive | Chief Data Officer | quarterly | REQ-OSFI-E21-4.7-08, REQ-BCBS239-P4-01 |
 | CTL-CLS-001 | Every CDE classified under the interim scheme, with access to its system of record matching the level | preventive | Data Owner | semi-annual | REQ-OSFI-E21-4.7-09 |
