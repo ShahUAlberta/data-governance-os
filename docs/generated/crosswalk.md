@@ -27,7 +27,7 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
-| REQ-DMBOK-DG-01 | Data Governance knowledge area | Exercise authority and control (planning, monitoring, enforcement) over data assets through defined decision rights and bodies. | CTL-GOV-001; CTL-GOV-002; CTL-GOV-004 | POL-01 | MET-GOV-01; MET-GOV-02; MET-GOV-04; MET-GOV-05 |  |
+| REQ-DMBOK-DG-01 | Data Governance knowledge area | Exercise authority and control (planning, monitoring, enforcement) over data assets through defined decision rights and bodies. | CTL-GOV-001; CTL-GOV-002; CTL-GOV-004; CTL-GOV-010 | POL-01 | MET-GOV-01; MET-GOV-02; MET-GOV-04; MET-GOV-05; MET-GOV-13; MET-GOV-14 | INC-OWN-01 |
 | REQ-DMBOK-DII-01 | Data Integration and Interoperability; Data Security knowledge areas (data sharing agreements) | Share data with, and obtain data from, external parties under agreements that set purpose, permitted use, quality, security, retention and return or deletion. | CTL-SHR-006 | POL-08 | MET-SHR-07 | INC-PRV-01; INC-SHR-01 |
 | REQ-DMBOK-DQ-01 | Data Quality knowledge area | Define quality requirements by business need, measure against them, and run a continuous improvement cycle. | CTL-DQ-001; CTL-DQ-002 | POL-03 | MET-DQ-01; MET-DQ-02; MET-DQ-03 | INC-DQ-01; INC-DQ-02 |
 | REQ-DMBOK-MD-01 | Metadata Management knowledge area | Manage business, technical and operational metadata, including lineage, so data can be found, understood and trusted. | CTL-MDL-003 | POL-07 | MET-MDL-03; MET-MDL-04 | INC-DQ-02 |
@@ -44,6 +44,8 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
+| REQ-NISTCSF2-GVOC-03 | GV.OC-03 Organizational Context | Understand and manage the legal, regulatory and contractual requirements that apply, including privacy obligations. | CTL-GOV-009 | POL-01 | MET-GOV-11; MET-GOV-12 | INC-OWN-01 |
+| REQ-NISTCSF2-GVOV-01 | GV.OV-01 Oversight | Review the outcomes of the risk management strategy and use them to adjust strategy and direction. | CTL-GOV-010 | POL-01 | MET-GOV-13; MET-GOV-14 | INC-OWN-01 |
 | REQ-NISTCSF2-GVRR-01 | GV.RR Roles, Responsibilities, and Authorities | Establish, communicate and enforce roles, responsibilities and authorities, including leadership accountability. | CTL-OWN-001; CTL-OWN-002; CTL-GOV-008 | POL-01 | MET-GOV-10; MET-OWN-01; MET-OWN-02 | INC-OWN-01 |
 | REQ-NISTCSF2-IDAM-01 | ID.AM-07 | Maintain inventories of data and the related metadata for designated data types. | CTL-MDL-001 | POL-07 | MET-MDL-01 | INC-DQ-02 |
 | REQ-NISTCSF2-IDAM-08 | ID.AM-08 | Manage systems, services and data throughout their lifecycles, including disposal. | CTL-RET-001; CTL-RET-002 | POL-06 | MET-RET-01; MET-RET-02; MET-RET-03 | INC-RET-01 |
@@ -139,6 +141,7 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
+| REQ-OSFI-IS-2-01 | s.3.2 Principle 2 Culture | Foster a culture of integrity and security across the institution, with expected behaviours communicated, reinforced and monitored. | CTL-GOV-011 | POL-01 | MET-GOV-15; MET-GOV-16; MET-GOV-17 | INC-OWN-01 |
 | REQ-OSFI-IS-8-01 | s.4.4 Principle 8 Data and information | Keep data confidential, accurate and available across its lifecycle; identify, classify and protect structured and unstructured data by access need, taking account of exposure to malicious activity, undue influence and foreign interference. | CTL-CLS-003 | POL-04 | MET-CLS-04; MET-CLS-05 | INC-PRV-01 |
 | REQ-OSFI-IS-8-02 | s.4.4 Principle 8 Data and information | Set personnel access requirements for sensitive data, and have ways to detect and escalate unauthorised access by people or systems, with defences proportionate to the threat and the harm. | CTL-CLS-005 | POL-04 | MET-CLS-07 | INC-PRV-01 |
 | REQ-OSFI-IS-9-01 | s.4.5 Principle 9 Third-party risks | Hold third parties to protections equivalent to the institution's own and proportionate to risk; scale due diligence to their access to premises, people, technology and data, before engagement and on an ongoing basis, weighing foreign interference factors such as locations, ownership and ties to foreign governments. | CTL-SHR-002 | POL-08 | MET-SHR-02; MET-SHR-03 | INC-SHR-01 |
@@ -222,3 +225,6 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 | CTL-SHR-005 | Tier 1 third parties have a data exit plan that has been tested | preventive | Business Owner of the arrangement | annual | REQ-OSFI-B10-2.3.5-01 |
 | CTL-SHR-006 | Data shared with or obtained from external parties outside a service contract is covered by an approved data sharing agreement | preventive | Data Owner | annual | REQ-DMBOK-DII-01, REQ-PIPEDA-4.3-01 |
 | CTL-SHR-007 | Consumer-driven banking data is shared only with accredited participants, with residual data integrity and cyber risk monitored | preventive | Head of Open Banking | quarterly | REQ-OSFI-B10-2.2.1-02 |
+| CTL-GOV-009 | Regulatory change tracked, with register entries reviewed on time and new obligations mapped to controls within target | detective | Head of Data Governance | quarterly | REQ-NISTCSF2-GVOC-03 |
+| CTL-GOV-010 | Annual evidence-based maturity assessment, challenged by the second line, with gaps to target in a tracked improvement plan | detective | Chief Data Officer | annual | REQ-NISTCSF2-GVOV-01, REQ-DMBOK-DG-01 |
+| CTL-GOV-011 | Data culture and literacy measured and acted on | detective | Head of Data Governance | annual | REQ-OSFI-IS-2-01 |

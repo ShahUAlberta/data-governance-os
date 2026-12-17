@@ -1,0 +1,5 @@
+action_id,raised_date,source,source_reference,capability,description,owner,due_date,status,closed_date,closure_evidence
+IMP-001,2026-12-17,maturity assessment,DQ-L4-MET-DQ-02,DQ,Add DQ rules for the missing required dimensions on CDE-DOM03-002,Head of Retail Credit Data,2027-03-31,open,,
+IMP-002,2026-12-17,incident,INC-DQ-01 2026-014,DQ,Fix the source system validation that let negative limits through,Head of Lending Technology,2027-02-28,open,,
+IMP-003,2026-12-17,regulatory change,Consumer-Driven Banking Regulations (proposed 2026-06-27),SHR,Re-check for final regulations and run the switch-on checklist in frameworks/consumer-driven-banking.md,Head of Data Governance,2027-03-31,open,,
+IMP-004,2026-12-17,culture survey,2026 survey statement 4,CUL,Run steward community sessions in business lines that scored below 60% on knowing how to raise a data issue,Head of Data Governance,2027-06-30,open,,

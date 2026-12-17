@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.9.0 (2026-12-17)
+Maturity and improvement slice.
+- Maturity model: `catalogue/maturity.yaml` with 14 capabilities (one per domain plus data culture and literacy), five staged levels tied to the catalogue (level 2 documents and scope, level 3 controls operating, level 4 tests passed and metrics reported, level 5 enhanced criteria and learning), and targets (4 for governance, ownership, data quality and risk reporting; 3 elsewhere). Method in `docs/07-improve/maturity-model.md`; comparable industry model components named for orientation only.
+- Tooling: `dgos.py maturity` generates the full assessment workbook (263 criteria); `dgos.py assess FILE.csv` scores a completed copy against targets; `dgos.py horizon` generates the regulatory horizon by next review date; all three run in `generate`. `validate` checks that every control sits in exactly one capability. CI scores an example assessment (`examples/maturity/`).
+- Regulatory change: PRC-GOV-01 (sources, 10-day triage, 90-day mapping, review dates); CTL-GOV-009; MET-GOV-11, MET-GOV-12.
+- Culture and literacy: STD-GOV-04 §4 (literacy assessment, culture survey, self-identified issue ratio); CTL-GOV-011; MET-GOV-15 to 17; culture survey template.
+- Maturity assessment control CTL-GOV-010; MET-GOV-13, MET-GOV-14; improvement backlog template.
+- Requirements: NIST CSF 2.0 GV.OC-03 and GV.OV-01; Integrity and Security principle 2 (culture). 97 requirements, 53 controls, 73 metrics.
+
 ## v0.8.0 (2026-12-17)
 Third parties, data sharing and open banking slice (OSFI B-10, Integrity and Security principle 9; consumer-driven banking tracked).
 - Policy and standard: POL-08 Data Sharing and Third-Party Data (accountability stays with the institution, data access tiers, contract before data, data back at exit); STD-SHR-01 (tiers, third-party data register, data due diligence with foreign interference factors, contract data provisions, subcontractors, records location and OSFI access, incident notice, exit and data return, data sharing agreements, consumer-driven banking, concentration).

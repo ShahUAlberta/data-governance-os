@@ -26,3 +26,15 @@ DGOS reads three optional `customProperties` on a CDE property: `dgosCdeId`, `dg
 | MET-DQ-04 Regulatory report restatements | n/a: a process metric | Report inventory and incident log (STD-RPT-01, INC-DQ-02) |
 
 A failed rule on a regulatory reporting CDE at red opens INC-DQ-01 ([PB-DQ-01](../docs/06-respond/playbooks/PB-DQ-01-dq-threshold-breach.md)).
+
+## Maturity assessment
+- [maturity/assessment-example.csv](maturity/assessment-example.csv): an illustrative completed copy of the [maturity assessment workbook](../docs/generated/maturity-assessment.md) for a programme in its first year. Answers and evidence references are made up.
+
+Score it:
+
+```
+python tools/dgos.py assess examples/maturity/assessment-example.csv
+```
+
+`assess` prints each capability's level, its target from `catalogue/maturity.yaml`, the gap and the first unmet criterion, then the average, the lowest capability and the share at target (MET-GOV-13). It warns when criteria are missing, unanswered or marked Y without an evidence reference, and when the file has criteria the model no longer has (for example after a control is retired). CI runs it on this example.
+

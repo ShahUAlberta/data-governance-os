@@ -751,3 +751,49 @@ controls:
     metrics: [MET-SHR-08]
     incident_types: [INC-SHR-01, INC-PRV-01]
     satisfies: [REQ-OSFI-B10-2.2.1-02]
+
+  - id: CTL-GOV-009
+    title: Regulatory change tracked, with register entries reviewed on time and new obligations mapped to controls within target
+    domain: GOV
+    type: detective
+    policy: POL-01
+    standard: STD-GOV-01
+    procedure: PRC-GOV-01
+    owner_role: Head of Data Governance
+    frequency: quarterly
+    status: review
+    test: "Run `dgos.py validate` and confirm no framework is past its review_by date or older than 180 days since last_reviewed. From the regulatory change log (PRC-GOV-01), take every item closed or open in the period and confirm it was triaged within 10 business days, and that new or changed obligations with an effective date became REQ- entries mapped to controls within 90 days of publication (or before the effective date if sooner)."
+    evidence: ["validate output", "Regulatory change log", "Generated regulatory horizon", "Catalogue commits"]
+    metrics: [MET-GOV-11, MET-GOV-12]
+    incident_types: [INC-OWN-01]
+    satisfies: [REQ-NISTCSF2-GVOC-03]
+
+  - id: CTL-GOV-010
+    title: Annual evidence-based maturity assessment, challenged by the second line, with gaps to target in a tracked improvement plan
+    domain: GOV
+    type: detective
+    policy: POL-01
+    standard: STD-GOV-01
+    owner_role: Chief Data Officer
+    frequency: annual
+    status: review
+    test: "Confirm the maturity assessment workbook (docs/generated/maturity-assessment.csv) was completed in the last 12 months with evidence references for every criterion marked met, that Operational Risk challenged and signed off the ratings, that `dgos.py assess` results and gaps to target were reported to the Executive Risk Committee, and that each gap has an action in the improvement backlog with an owner and date."
+    evidence: ["Completed assessment workbook", "Second-line challenge record", "ERC report", "Improvement backlog"]
+    metrics: [MET-GOV-13, MET-GOV-14]
+    incident_types: [INC-OWN-01]
+    satisfies: [REQ-NISTCSF2-GVOV-01, REQ-DMBOK-DG-01]
+
+  - id: CTL-GOV-011
+    title: Data culture and literacy measured and acted on
+    domain: GOV
+    type: detective
+    policy: POL-01
+    standard: STD-GOV-04
+    owner_role: Head of Data Governance
+    frequency: annual
+    status: review
+    test: "Confirm the literacy assessment and data culture survey (STD-GOV-04 s.4) ran on their cycle with response rates recorded, that results and the share of data issues self-identified by the first line were reported to the Data Owner Council, and that low-scoring areas have actions in the improvement backlog."
+    evidence: ["Literacy assessment results", "Culture survey results", "Issue log source analysis", "Council minutes", "Improvement backlog"]
+    metrics: [MET-GOV-15, MET-GOV-16, MET-GOV-17]
+    incident_types: [INC-OWN-01]
+    satisfies: [REQ-OSFI-IS-2-01]
