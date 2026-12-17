@@ -26,4 +26,6 @@
 | [Personal information inventory (CSV)](personal-information-inventory.csv) | 03 Implement | draft |
 | [Privacy impact assessment](privacy-impact-assessment.md) | 03 Implement | draft |
 | [Maturity self-check (generated, short form)](../docs/generated/maturity-selfcheck.csv) | 07 Improve | draft |
-| Maturity assessment workbook (full) | 07 Improve | planned (v0.9) |
+| [Maturity assessment workbook (generated, full)](../docs/generated/maturity-assessment.csv) | 07 Improve | draft |
+| [Improvement backlog (CSV)](improvement-backlog.csv) | 07 Improve | draft |
+| [Data culture survey](data-culture-survey.md) | 07 Improve | draft |

@@ -4,10 +4,10 @@
 |---|---|
 | Parent policy | POL-01 §5.11 |
 | Approver | Data Owner Council, with Human Resources (learning) consulted |
-| Status | Draft v0.2 (revised 2026-12-17) |
+| Status | Draft v0.3 (revised 2026-12-17) |
 | Review cycle | Annual, and after any post-incident review that finds a training gap |
-| Controls | CTL-GOV-008; CTL-OWN-002 (stewards) |
-| Supports | REQ-OSFI-E21-4.7-07, REQ-OSFI-E21-4.7-02, REQ-NISTCSF2-GVRR-01, REQ-OSFI-E23-B.1-01 |
+| Controls | CTL-GOV-008; CTL-OWN-002 (stewards); CTL-GOV-011 (culture and literacy measures) |
+| Supports | REQ-OSFI-E21-4.7-07, REQ-OSFI-E21-4.7-02, REQ-NISTCSF2-GVRR-01, REQ-OSFI-E23-B.1-01, REQ-OSFI-IS-2-01 |
 
 This standard sets who must be trained on data governance and data risk, what they learn, and by when. It gives E-21 §4.7's expectation of training for people who manage or oversee data a concrete shape. Steward training timing is set in STD-OWN-01 and repeated here so there is one view.
 
@@ -27,8 +27,16 @@ This standard sets who must be trained on data governance and data risk, what th
 1. Human Resources or the learning system keeps completion records for every role in §1, linked to the role register or [accountability map](../../../templates/accountability-map.csv).
 2. Role holders who miss a deadline by more than 30 days are reported to their executive and the Data Owner Council; owners or stewards who miss it by more than 90 days are treated as an ownership gap (INC-OWN-01).
 3. Content is reviewed annually by the DGO and updated within 90 days of a material change to a policy, standard or regulation, or a post-incident review that found a training cause.
-4. **Enhanced:** the steward and custodian courses include an assessment; the DGO runs a literacy survey every 2 years and reports results against charter objectives.
+4. **Enhanced:** the steward and custodian courses include an assessment.
 
-## 3. Testing and metrics
+## 4. Culture and literacy measures
+Training completion shows people attended, not that they understand or act. Three measures show whether the culture is moving (CTL-GOV-011):
+1. **Literacy assessment (MET-GOV-15).** Staff in data roles take a short assessment (scenario questions on classification, quality, incidents, AI tool use and their role) at least every 2 years; pass mark 80%. Results by role and business line guide training content.
+2. **Culture survey (MET-GOV-16).** The [data culture survey](../../../templates/data-culture-survey.md) runs every 2 years (baseline) or annually (enhanced). The index is the average favourable share across the all-staff statements.
+3. **Self-identified issues (MET-GOV-17).** The share of data issues and incidents first raised by the first line, from the issue log and incident register. A low share means problems are found late, by testing, audit or a regulator.
+The DGO reports all three to the Data Owner Council with the training completion metrics, and statements or groups below target get actions in the [improvement backlog](../../../templates/improvement-backlog.csv). Results feed the CUL capability in the [maturity model](../../07-improve/maturity-model.md). This responds to the Integrity and Security Guideline's expectation (principle 2) that institutions foster and monitor a culture of integrity and security.
+
+## 5. Testing and metrics
 - CTL-GOV-008 tests completion for owners, custodians, model and AI roles, executives and staff in §1, and follow-up of overdue role holders (MET-GOV-10).
 - CTL-OWN-002 tests steward training (MET-OWN-02).
+- CTL-GOV-011 tests that the literacy assessment, culture survey and self-identified issue ratio were measured, reported and acted on (MET-GOV-15 to MET-GOV-17).

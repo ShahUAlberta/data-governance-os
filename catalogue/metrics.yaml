@@ -593,3 +593,66 @@ metrics:
     thresholds: {green: "0", amber: "1", red: ">1"}
     cadence: quarterly
     audience: Executive Risk Committee
+
+  - id: MET-GOV-11
+    name: Framework register reviewed on time
+    kind: KPI
+    formula: "Frameworks in the register reviewed by their review_by date, or within 180 days of last_reviewed / frameworks in the register"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
+    cadence: quarterly
+    audience: Data Owner Council
+
+  - id: MET-GOV-12
+    name: New obligations mapped within target
+    kind: KPI
+    formula: "New or changed obligations mapped to REQ- entries and controls within 90 days of publication (or before the effective date if sooner) / new or changed obligations in the period"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=80%", red: "<80%"}
+    cadence: quarterly
+    audience: Data Owner Council
+
+  - id: MET-GOV-13
+    name: Capabilities at or above target maturity
+    kind: KPI
+    formula: "Capabilities whose assessed level (dgos.py assess) meets their target in catalogue/maturity.yaml / capabilities"
+    target: "100% by the date set in the charter"
+    thresholds: {green: ">=80%", amber: ">=50%", red: "<50%"}
+    cadence: annual
+    audience: Executive Risk Committee
+
+  - id: MET-GOV-14
+    name: Improvement actions on time
+    kind: KPI
+    formula: "Improvement backlog actions closed by their due date, or open and not yet due / improvement backlog actions due or open in the period"
+    target: ">=90%"
+    thresholds: {green: ">=90%", amber: ">=75%", red: "<75%"}
+    cadence: quarterly
+    audience: Data Owner Council
+
+  - id: MET-GOV-15
+    name: Data literacy assessment pass rate
+    kind: KPI
+    formula: "Staff in data roles who passed the literacy assessment (pass mark 80%) / staff in data roles assessed"
+    target: ">=90%"
+    thresholds: {green: ">=90%", amber: ">=80%", red: "<80%"}
+    cadence: annual
+    audience: Data Owner Council
+
+  - id: MET-GOV-16
+    name: Data culture index
+    kind: KPI
+    formula: "Average favourable response (agree or strongly agree) across the data culture survey statements, with response rate shown"
+    target: ">=75% favourable, response rate >=40%"
+    thresholds: {green: ">=75%", amber: ">=60%", red: "<60%"}
+    cadence: biennial
+    audience: Executive Risk Committee
+
+  - id: MET-GOV-17
+    name: Self-identified data issues
+    kind: KRI
+    formula: "Data issues and incidents first raised by the first line / all data issues and incidents raised (first line, second-line testing, Internal Audit, regulator)"
+    target: ">=70%"
+    thresholds: {green: ">=70%", amber: ">=50%", red: "<50%"}
+    cadence: semi-annual
+    audience: Data Owner Council

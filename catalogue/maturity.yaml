@@ -1,0 +1,154 @@
+# Maturity model: one capability per domain, plus data culture and literacy.
+# Levels 2 to 4 criteria are generated from the catalogue (documents, controls, metrics); level 5 uses the
+# 'enhanced' criteria below. See docs/07-improve/maturity-model.md. Targets are starting points to calibrate.
+# 'comparable' names the broadly comparable component of other industry models by name only, for orientation;
+# DGOS does not reproduce or claim alignment with their content.
+levels:
+  - {level: 1, name: Initial, summary: "Practice depends on individuals; little is documented or repeatable."}
+  - {level: 2, name: Developing, summary: "Rules are written and owners named; scope is known; controls are being put in place."}
+  - {level: 3, name: Defined, summary: "Every control for the capability operates at the baseline tier of its standard, with evidence."}
+  - {level: 4, name: Managed, summary: "Controls pass their tests and metrics are reported on cadence, within appetite or on a plan."}
+  - {level: 5, name: Optimised, summary: "Enhanced practice in place, automated where it pays, and improved from incidents, findings and trends."}
+
+capabilities:
+  - id: GOV
+    name: Governance and operating model
+    domains: [GOV]
+    documents: [POL-01, POL-02, STD-GOV-01, STD-GOV-02, STD-GOV-03, PRC-GOV-01]
+    foundation: "Charter, operating model decision record and RACI approved; Data Owner Council constituted"
+    target: 4
+    comparable: "Data management strategy and business case; Data management programme and funding; Data governance"
+    enhanced:
+      - "Data risk is part of the institution's ICAAP or ORSA scenario work and strategic planning, not only of operational risk"
+      - "Board and ERC reporting combines KRIs, incident trends and maturity in one view, and decisions taken on it are recorded"
+  - id: CUL
+    name: Data culture and literacy
+    domains: [GOV]
+    controls: [CTL-GOV-008, CTL-GOV-011, CTL-OWN-002]
+    documents: [STD-GOV-04]
+    foundation: "Curriculum by role approved; role register or accountability map links people to required training"
+    target: 3
+    comparable: "Data governance (culture and training)"
+    enhanced:
+      - "Literacy assessment and culture survey run at least every 2 years, with results broken down by business line and acted on"
+      - "Most data issues are raised by the first line before second-line testing or audit finds them (MET-GOV-17 green for 2 years)"
+  - id: OWN
+    name: Ownership and stewardship
+    domains: [OWN]
+    documents: [STD-OWN-01]
+    foundation: "Domain register lists every critical data domain with a named owner"
+    target: 4
+    comparable: "Data governance"
+    enhanced:
+      - "Owners' and stewards' data duties are in their objectives and performance reviews"
+      - "Ownership coverage extends beyond critical domains to all data stores in the register"
+  - id: MDL
+    name: Metadata, lineage and critical data elements
+    domains: [MDL]
+    documents: [POL-07, STD-MDL-01, STD-MDL-02, STD-MDL-03]
+    foundation: "CDE inventory exists with owners and definitions for the critical domains"
+    target: 3
+    comparable: "Business and data architecture; Data and technology architecture"
+    enhanced:
+      - "Lineage for CDEs is captured automatically from systems and verified, not drawn by hand"
+      - "A business glossary and technical metadata are linked and searchable across the institution"
+  - id: DQ
+    name: Data quality
+    domains: [DQ]
+    documents: [POL-03, STD-DQ-01]
+    foundation: "Data quality dimensions and thresholds defined for CDEs; issue log in use"
+    target: 4
+    comparable: "Data quality management"
+    enhanced:
+      - "Data quality rules run automatically in pipelines (for example as data contracts) and block or flag bad data before use"
+      - "Root causes of recurring issues are fixed at source, and issue volumes fall year on year"
+  - id: CLS
+    name: Classification and handling
+    domains: [CLS]
+    documents: [POL-04, STD-CLS-01]
+    foundation: "Data store register lists stores with their classification"
+    target: 3
+    comparable: "Data control environment"
+    enhanced:
+      - "Discovery scans and data loss prevention cover structured and unstructured stores, cloud and endpoints"
+      - "Labels are applied automatically and drive access and encryption controls"
+  - id: PRV
+    name: Privacy and personal information
+    domains: [PRV]
+    documents: [POL-05, STD-PRV-01, PRC-PRV-01]
+    foundation: "Personal information inventory and notices exist; Chief Privacy Officer named"
+    target: 3
+    comparable: "Data control environment"
+    enhanced:
+      - "Privacy by design is built into the change process, with PIAs linked to the inventory and tracked to closure"
+      - "Customer requests (access, correction, consent withdrawal) are tracked end to end and trend reporting drives fixes"
+  - id: RET
+    name: Records and retention
+    domains: [RET]
+    documents: [POL-06, STD-RET-01]
+    foundation: "Retention schedule approved by Legal and Compliance"
+    target: 3
+    comparable: "Data control environment"
+    enhanced:
+      - "Retention and disposal are automated in systems, email, collaboration tools and backups"
+      - "Legal holds are applied and lifted through a system that blocks disposal automatically"
+  - id: SHR
+    name: Data sharing and third parties
+    domains: [SHR]
+    documents: [POL-08, STD-SHR-01]
+    foundation: "Third-party data register lists tier 1 and tier 2 third parties"
+    target: 3
+    comparable: "Data control environment"
+    enhanced:
+      - "Subcontractor and fourth-party data flows and cloud regions are mapped, with concentration tolerances"
+      - "Contract data provisions are in all existing tier 1 and 2 contracts, not only new ones"
+  - id: ARC
+    name: Architecture and design
+    domains: [ARC]
+    documents: [STD-ARC-01]
+    foundation: "Architecture principles approved and used in design review"
+    target: 3
+    comparable: "Data and technology architecture"
+    enhanced:
+      - "Authoritative sources are designated for each CDE and duplicate copies are retired on a plan"
+      - "Architecture review checks data principles automatically (for example in design templates or pipeline checks)"
+  - id: RMD
+    name: Reference and master data
+    domains: [RMD]
+    documents: [POL-10]
+    foundation: "Master data entities and reference code sets listed with owners"
+    target: 3
+    comparable: "Business and data architecture"
+    enhanced:
+      - "A single golden record for key entities (for example customer and counterparty) is used across systems"
+      - "Reference data changes are versioned and pushed to consuming systems automatically"
+  - id: RPT
+    name: Risk data aggregation and reporting
+    domains: [RPT]
+    documents: [STD-RPT-01]
+    foundation: "Inventory of regulatory and risk reports with owners"
+    target: 4
+    comparable: "Data control environment; Analytics management"
+    enhanced:
+      - "Risk data can be aggregated across the group within the crisis timeframe, proven in an exercise"
+      - "End-user computing for regulatory reports is replaced by controlled pipelines on a plan"
+  - id: AIM
+    name: Data for models and AI
+    domains: [AIM]
+    documents: [POL-09, STD-AIM-01, STD-AIM-02]
+    foundation: "Model inventory and AI use register record data sources for each model and AI use"
+    target: 3
+    comparable: "Analytics management"
+    enhanced:
+      - "Drift and bias monitoring on model input data runs automatically with alerts to model owners"
+      - "Training and input data for material models have end-to-end lineage and data cards kept current"
+  - id: OPS
+    name: Storage, operations and resilience
+    domains: [OPS]
+    documents: [PRC-OPS-01]
+    foundation: "Critical operations mapped to the data they depend on"
+    target: 3
+    comparable: "Data and technology architecture"
+    enhanced:
+      - "Restore tests for critical data run on a schedule against disruption tolerances, including severe but plausible cyber scenarios"
+      - "Immutable or isolated backups protect critical data"

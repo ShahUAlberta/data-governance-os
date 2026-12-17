@@ -495,3 +495,18 @@ requirements:
     ref: "Data Integration and Interoperability; Data Security knowledge areas (data sharing agreements)"
     domain: SHR
     summary: "Share data with, and obtain data from, external parties under agreements that set purpose, permitted use, quality, security, retention and return or deletion."
+  - id: REQ-NISTCSF2-GVOC-03
+    framework: NIST-CSF2
+    ref: "GV.OC-03 Organizational Context"
+    domain: GOV
+    summary: "Understand and manage the legal, regulatory and contractual requirements that apply, including privacy obligations."
+  - id: REQ-NISTCSF2-GVOV-01
+    framework: NIST-CSF2
+    ref: "GV.OV-01 Oversight"
+    domain: GOV
+    summary: "Review the outcomes of the risk management strategy and use them to adjust strategy and direction."
+  - id: REQ-OSFI-IS-2-01
+    framework: OSFI-IS
+    ref: "s.3.2 Principle 2 Culture"
+    domain: GOV
+    summary: "Foster a culture of integrity and security across the institution, with expected behaviours communicated, reinforced and monitored."

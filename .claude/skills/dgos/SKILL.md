@@ -20,6 +20,8 @@ Then open the documents it names (paths are in `catalogue/policies.yaml`; playbo
 
 To run data quality rules kept as an ODCS data contract, use `python tools/dgos.py dqcheck <contract.yaml> <extract.csv> [object]` (worked example in `examples/`).
 
+To score a completed maturity assessment workbook (a copy of `docs/generated/maturity-assessment.csv`), use `python tools/dgos.py assess <file.csv>`; capabilities and targets live in `catalogue/maturity.yaml`. `docs/generated/regulatory-horizon.md` lists frameworks by next review date; follow PRC-GOV-01 for regulatory change.
+
 ## Add or change a catalogue entry
 Follow `ARCHITECTURE.md` §2 (ID prefixes and domain codes) and §5 (conventions). In short:
 

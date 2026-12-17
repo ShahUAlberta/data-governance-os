@@ -79,7 +79,7 @@ frameworks:
     applicable: true
     jurisdiction: CA-federal
     url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/integrity-security-guideline
-    notes: "Published 2024-01-31; applies to all FRFIs, risk-based. Principle 8 (s.4.4) expects data confidentiality, integrity and availability across the lifecycle; structured and unstructured data identified, classified and protected by access need, considering foreign interference; defined access to sensitive data, with detection and escalation of unauthorised access. Re-checked 2026-12-17: no revision found. Principle 8 mapped in v0.7 (STD-CLS-01); principle 9 (s.4.5, third-party due diligence scaled to data access, with foreign interference factors) mapped in v0.8 (STD-SHR-01 s.3)."
+    notes: "Published 2024-01-31; applies to all FRFIs, risk-based. Principle 8 (s.4.4) expects data confidentiality, integrity and availability across the lifecycle; structured and unstructured data identified, classified and protected by access need, considering foreign interference; defined access to sensitive data, with detection and escalation of unauthorised access. Re-checked 2026-12-17: no revision found. Principle 8 mapped in v0.7 (STD-CLS-01); principle 9 (s.4.5, third-party due diligence scaled to data access, with foreign interference factors) mapped in v0.8 (STD-SHR-01 s.3). Principle 2 (s.3.2, culture) mapped in v0.9 to the culture and literacy measures (STD-GOV-04 s.4)."
     last_reviewed: 2026-12-17
 
   - id: OSFI-AI-BULLETIN
