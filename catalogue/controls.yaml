@@ -146,7 +146,7 @@ controls:
     frequency: daily
     status: review
     test: "Confirm each CDE has rules for its required dimensions, thresholds approved by the owner, and results logged for the period."
-    evidence: ["DQ tool rule catalogue", "Run logs", "Threshold approvals"]
+    evidence: ["DQ tool rule catalogue or data contracts (examples/data-contracts/)", "Run logs (for example dgos.py dqcheck output)", "Threshold approvals"]
     metrics: [MET-DQ-01, MET-DQ-02]
     incident_types: [INC-DQ-01]
     satisfies: [REQ-OSFI-E21-4.7-03, REQ-BCBS239-P3-01, REQ-PIPEDA-4.6-01, REQ-DMBOK-DQ-01]
@@ -390,7 +390,7 @@ controls:
     evidence: ["Change records with sign-off", "CDE inventory change history", "Exception register"]
     metrics: [MET-ARC-01]
     incident_types: []
-    satisfies: [REQ-OSFI-E21-4.7-08, REQ-BCBS239-P4-01]
+    satisfies: [REQ-OSFI-E21-4.7-08, REQ-BCBS239-P4-01, REQ-BCBS239-P2-01]
 
   - id: CTL-CLS-001
     title: Every CDE classified under the interim scheme, with access to its system of record matching the level
@@ -406,3 +406,93 @@ controls:
     metrics: [MET-CLS-01]
     incident_types: [INC-PRV-01]
     satisfies: [REQ-OSFI-E21-4.7-09]
+
+  - id: CTL-MDL-003
+    title: Critical report CDEs have business metadata and verified attribute-level lineage
+    domain: MDL
+    type: preventive
+    policy: POL-07
+    standard: STD-MDL-03
+    owner_role: Data Steward
+    frequency: semi-annual
+    status: review
+    test: "For a sample of critical reports in the report inventory (STD-RPT-01 s.2), confirm every CDE feeding the report has a glossary term with an approved definition, technical metadata linked to its physical location, and an attribute-level lineage record from authoritative source to report line meeting STD-MDL-03 s.4, verified within the required period. Trace one figure per report end to end and confirm the lineage matches the run."
+    evidence: ["Business glossary extract", "Lineage records and verification sign-offs", "End-to-end trace workpapers"]
+    metrics: [MET-MDL-03, MET-MDL-04]
+    incident_types: [INC-DQ-02]
+    satisfies: [REQ-BCBS239-P2-02, REQ-BCBS239-P3-02, REQ-OSFI-E21-4.7-08, REQ-DMBOK-MD-01]
+
+  - id: CTL-RPT-001
+    title: Regulatory and risk reports inventoried with owner, frequency and distribution, and attested each cycle
+    domain: RPT
+    type: preventive
+    policy: POL-03
+    standard: STD-RPT-01
+    owner_role: Report Owner
+    frequency: per-report
+    status: review
+    test: "Confirm the report inventory lists every regulatory return and board or senior management risk report with owner, frequency approved by the receiving committee, deadline, accuracy requirement, CDEs and distribution list. For a sample of report runs, confirm the owner's attestation (accuracy, completeness, timeliness, approximations disclosed) was signed before submission or distribution, that the deadline was met, and that distribution matched the approved list."
+    evidence: ["Report inventory", "Attestation records", "Submission and distribution logs"]
+    metrics: [MET-RPT-01]
+    incident_types: [INC-DQ-02]
+    satisfies: [REQ-BCBS239-P5-01, REQ-BCBS239-P7-01, REQ-BCBS239-P10-01, REQ-BCBS239-P11-01]
+
+  - id: CTL-RPT-002
+    title: End-user computing tools in critical reporting inventoried, risk-rated and controlled
+    domain: RPT
+    type: preventive
+    policy: POL-03
+    standard: STD-RPT-01
+    owner_role: Report Owner
+    frequency: quarterly
+    status: review
+    test: "Reconcile the EUC inventory to the report inventory's data flows. For a sample of high-risk EUCs, confirm the STD-RPT-01 s.5 controls are in place: owner, version control, restricted change access, documented logic, independent review of changes, input-to-output reconciliation and backup; and that each has a replacement or acceptance decision."
+    evidence: ["EUC inventory with risk ratings", "Version history and change reviews", "Reconciliation evidence"]
+    metrics: [MET-RPT-02]
+    incident_types: [INC-DQ-02]
+    satisfies: [REQ-BCBS239-P3-02]
+
+  - id: CTL-RPT-003
+    title: Ad hoc and crisis risk reporting capability tested against target times
+    domain: RPT
+    type: detective
+    policy: POL-03
+    standard: STD-RPT-01
+    owner_role: Chief Risk Officer
+    frequency: annual
+    status: review
+    test: "Confirm at least one ad hoc or crisis reporting exercise (STD-RPT-01 s.6) ran in the period, using a scenario not known in advance to the report producers, and that results (time to produce, accuracy against later reconciled figures, manual steps used) were compared with target times and gaps were logged with owners."
+    evidence: ["Exercise plan and scenario", "Timed results", "Gap log"]
+    metrics: [MET-RPT-03]
+    incident_types: [INC-DQ-02]
+    satisfies: [REQ-BCBS239-P6-01, REQ-BCBS239-P5-01]
+
+  - id: CTL-RPT-004
+    title: Annual risk data aggregation and reporting self-assessment, independently validated and reported to the board
+    domain: RPT
+    type: detective
+    policy: POL-03
+    standard: STD-RPT-01
+    owner_role: Chief Risk Officer
+    frequency: annual
+    status: review
+    test: "Confirm the annual self-assessment against BCBS 239 principles 1 to 11 (frameworks/bcbs-239.md) was completed, that it included recipients' feedback on comprehensiveness and clarity of the main risk reports, that Internal Audit or another independent function validated it, and that results and remediation were reported to the Board Risk Committee."
+    evidence: ["Completed self-assessment", "Recipient feedback", "Independent validation report", "Board Risk Committee minutes"]
+    metrics: [MET-RPT-04]
+    incident_types: [INC-DQ-02]
+    satisfies: [REQ-BCBS239-P1-02, REQ-BCBS239-P8-01, REQ-BCBS239-P9-01, REQ-BCBS239-P1-01]
+
+  - id: CTL-RMD-001
+    title: Master and reference data have designated golden sources, controlled changes and monitored duplicates
+    domain: RMD
+    type: preventive
+    policy: POL-10
+    owner_role: Data Owner
+    frequency: quarterly
+    status: review
+    test: "For each master data domain and critical reference data set in POL-10 s.4, confirm a golden source and owner are designated, that a sample of reference data changes was approved before taking effect and distributed to consuming systems, and that duplicate and unmatched master records are measured against thresholds with breaches remediated."
+    evidence: ["Master and reference data register", "Change approval records", "Match and duplicate reports"]
+    metrics: [MET-RMD-01, MET-RMD-02]
+    incident_types: [INC-DQ-01]
+    satisfies: [REQ-DMBOK-RMD-01, REQ-BCBS239-P2-02]
+

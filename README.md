@@ -55,7 +55,7 @@ Policy / Standard      Metric               Incident type
 POL-01 §4 / STD-OWN-01 MET-OWN-01           INC-OWN-01 → Playbook PB-OWN-01
 ```
 
-Run `python tools/dgos.py validate` and it fails on any requirement with no control, any control with no metric, and any incident with no playbook. Run `python tools/dgos.py generate` to regenerate the audit-ready [crosswalk](docs/generated/crosswalk.md) the programme [scorecard](docs/generated/scorecard.md) and the [maturity self-check](docs/generated/maturity-selfcheck.md). Run `python tools/dgos.py trace <ID>` to walk the chain from any framework, requirement, control, metric, incident or document ID. Claude Code sessions in this repo also get a thin [DGOS skill](.claude/skills/dgos/SKILL.md) that wraps these commands and the catalogue conventions.
+Run `python tools/dgos.py validate` and it fails on any requirement with no control, any control with no metric, and any incident with no playbook. Run `python tools/dgos.py generate` to regenerate the audit-ready [crosswalk](docs/generated/crosswalk.md) the programme [scorecard](docs/generated/scorecard.md) and the [maturity self-check](docs/generated/maturity-selfcheck.md). Run `python tools/dgos.py trace <ID>` to walk the chain from any framework, requirement, control, metric, incident or document ID. Run `python tools/dgos.py dqcheck <contract> <data.csv>` to run an ODCS data contract's quality rules on an extract (see [examples](examples/README.md)). Claude Code sessions in this repo also get a thin [DGOS skill](.claude/skills/dgos/SKILL.md) that wraps these commands and the catalogue conventions.
 
 ## Frameworks aligned
 

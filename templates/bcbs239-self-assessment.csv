@@ -1,0 +1,12 @@
+principle,name,dgos_requirements,dgos_controls,tier,rating_0_4,evidence_reference,gaps,gap_owner,due_date,independent_validation_comment
+1,Governance,REQ-BCBS239-P1-01; REQ-BCBS239-P1-02,CTL-GOV-001; CTL-GOV-002; CTL-RPT-004,Baseline,,,,,,
+2,Data architecture and IT infrastructure,REQ-BCBS239-P2-01; REQ-BCBS239-P2-02,CTL-ARC-001; CTL-MDL-003; CTL-RMD-001,Baseline,,,,,,
+3,Accuracy and integrity,REQ-BCBS239-P3-01; REQ-BCBS239-P3-02,CTL-DQ-001; CTL-DQ-002; CTL-DQ-003; CTL-MDL-003; CTL-RPT-002,Baseline,,,,,,
+4,Completeness,REQ-BCBS239-P4-01,CTL-MDL-001; CTL-DQ-003; CTL-ARC-001,Baseline,,,,,,
+5,Timeliness,REQ-BCBS239-P5-01,CTL-RPT-001; CTL-RPT-003,Baseline,,,,,,
+6,Adaptability,REQ-BCBS239-P6-01,CTL-RPT-003,Enhanced,,,,,,
+7,Accuracy (reporting),REQ-BCBS239-P7-01,CTL-RPT-001,Baseline,,,,,,
+8,Comprehensiveness,REQ-BCBS239-P8-01,CTL-RPT-004,Enhanced,,,,,,
+9,Clarity and usefulness,REQ-BCBS239-P9-01,CTL-RPT-004,Enhanced,,,,,,
+10,Frequency,REQ-BCBS239-P10-01,CTL-RPT-001,Enhanced,,,,,,
+11,Distribution,REQ-BCBS239-P11-01,CTL-RPT-001,Enhanced,,,,,,

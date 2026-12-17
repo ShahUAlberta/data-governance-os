@@ -21,7 +21,9 @@ Keep policies short (principles, accountabilities, mandatory outcomes) and put t
 | [POL-01](policies/POL-01-enterprise-data-governance.md) | Enterprise Data Governance Policy | draft |
 | [POL-02](policies/POL-02-data-risk-management.md) | Data Risk Management Policy | draft |
 | [POL-03](policies/POL-03-data-quality.md) | Data Quality Policy | draft |
+| [POL-07](policies/POL-07-metadata-lineage-cde.md) | Metadata, Lineage and Critical Data Elements Policy | draft |
 | [POL-09](policies/POL-09-data-for-models-ai.md) | Data for Models and AI Policy | draft |
+| [POL-10](policies/POL-10-reference-master-data.md) | Reference and Master Data Policy | draft |
 | [STD-GOV-01](standards/STD-GOV-01-bodies-decision-rights.md) | Data Governance Bodies and Decision Rights Standard | draft |
 | [STD-GOV-02](standards/STD-GOV-02-data-risk-assessment.md) | Data Risk Assessment Standard | draft |
 | [STD-GOV-03](standards/STD-GOV-03-data-incident-management.md) | Data Incident Management and Escalation Standard | draft |
@@ -29,6 +31,8 @@ Keep policies short (principles, accountabilities, mandatory outcomes) and put t
 | [STD-ARC-01](standards/STD-ARC-01-data-architecture-principles.md) | Data Architecture Principles Standard | draft |
 | [STD-MDL-01](standards/STD-MDL-01-cde-identification.md) | CDE Identification and Inventory Standard | draft |
 | [STD-MDL-02](standards/STD-MDL-02-lineage-provenance-minimum.md) | Minimum Lineage and Provenance Standard | draft |
+| [STD-MDL-03](standards/STD-MDL-03-metadata-lineage.md) | Metadata and Lineage Standard | draft |
+| [STD-RPT-01](standards/STD-RPT-01-regulatory-reporting-euc.md) | Regulatory Reporting and End-User Computing Standard | draft |
 | [STD-AIM-01](standards/STD-AIM-01-model-data.md) | Model Data Standard | draft |
 | [STD-AIM-02](standards/STD-AIM-02-ai-tool-data-use.md) | AI Tool Data Use Standard | draft |
 | [STD-OWN-01](standards/STD-OWN-01-ownership-stewardship.md) | Data Ownership and Stewardship Standard | draft |

@@ -4,7 +4,7 @@
 |---|---|
 | Parent policy | POL-03 |
 | Approver | Data Owner Council |
-| Status | Draft v0.3 (revised 2026-12-17) |
+| Status | Draft v0.4 (revised 2026-12-17) |
 | Controls | CTL-DQ-001, CTL-DQ-002, CTL-DQ-003 (model data: see STD-AIM-01) |
 
 ## 1. Required dimensions by CDE use
@@ -31,6 +31,9 @@ Each CDE is weighted by its most critical use in the table in §1: regulatory re
 - Rules are catalogued with ID, CDE, dimension, logic, threshold, owner approval date.
 - Rules run at least as often as the data is refreshed for its critical use.
 - Rule changes follow change control and are approved by the steward and owner.
+
+### 3.1 Machine-readable rules (optional, recommended for critical reports)
+Rules may be kept as data contracts in Open Data Contract Standard (ODCS) format, one per interface carrying CDEs. `python tools/dgos.py dqcheck` runs the contract's library rules on an extract and reports the inputs to MET-DQ-01 and MET-DQ-02. See the [worked example](../../../examples/README.md).
 
 ## 4. Issue management
 Breaches create issues in the DQ issue register with severity per POL-03 §3. Issues past SLA escalate to the Data Owner Council (MET-DQ-03). A red breach on a regulatory reporting CDE opens incident INC-DQ-01 automatically.

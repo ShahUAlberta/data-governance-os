@@ -18,6 +18,8 @@ framework → requirement → control → policy / standard / procedure → metr
 
 Then open the documents it names (paths are in `catalogue/policies.yaml`; playbooks are in `docs/06-respond/playbooks/`). For a whole framework's coverage, use `python tools/dgos.py coverage` or `docs/generated/crosswalk.md`. If you don't know the ID, search `catalogue/*.yaml` for the topic word first.
 
+To run data quality rules kept as an ODCS data contract, use `python tools/dgos.py dqcheck <contract.yaml> <extract.csv> [object]` (worked example in `examples/`).
+
 ## Add or change a catalogue entry
 Follow `ARCHITECTURE.md` §2 (ID prefixes and domain codes) and §5 (conventions). In short:
 

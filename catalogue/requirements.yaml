@@ -119,6 +119,61 @@ requirements:
     ref: "Principle 4 Completeness"
     domain: DQ
     summary: "Capture and aggregate all material risk data across the group, and identify any gaps."
+  - id: REQ-BCBS239-P1-02
+    framework: BCBS-239
+    ref: "Principle 1 Governance"
+    domain: GOV
+    summary: "Document risk data aggregation capabilities and reporting practices, have them validated independently, and consider them when making changes such as new products, acquisitions or system changes."
+  - id: REQ-BCBS239-P2-01
+    framework: BCBS-239
+    ref: "Principle 2 Data architecture and IT infrastructure"
+    domain: ARC
+    summary: "Design, build and maintain data architecture and IT infrastructure that support risk data aggregation and reporting in normal times and in stress or crisis."
+  - id: REQ-BCBS239-P2-02
+    framework: BCBS-239
+    ref: "Principle 2 Data architecture and IT infrastructure"
+    domain: MDL
+    summary: "Use integrated data taxonomies and metadata across the group (consistent definitions and identifiers for entities such as legal entities, counterparties, customers and accounts), with owners named for data and for aggregation processes."
+  - id: REQ-BCBS239-P3-02
+    framework: BCBS-239
+    ref: "Principle 3 Accuracy and integrity"
+    domain: RPT
+    summary: "Reconcile risk data with accounting and other authoritative sources; document aggregation processes and lineage in a data dictionary; and control manual processes and end-user computing in proportion to their risk."
+  - id: REQ-BCBS239-P5-01
+    framework: BCBS-239
+    ref: "Principle 5 Timeliness"
+    domain: RPT
+    summary: "Produce aggregated, up-to-date risk data in time to meet the frequency and deadlines of each risk report, in normal times and in stress or crisis."
+  - id: REQ-BCBS239-P6-01
+    framework: BCBS-239
+    ref: "Principle 6 Adaptability"
+    domain: RPT
+    summary: "Be able to produce aggregated risk data for ad hoc, on-demand, stress and crisis requests, and adapt to internal and regulatory change."
+  - id: REQ-BCBS239-P7-01
+    framework: BCBS-239
+    ref: "Principle 7 Accuracy (risk reporting)"
+    domain: RPT
+    summary: "Make risk reports accurate and precise: reconcile and validate them, set accuracy requirements for each report, and explain any approximations used."
+  - id: REQ-BCBS239-P8-01
+    framework: BCBS-239
+    ref: "Principle 8 Comprehensiveness"
+    domain: RPT
+    summary: "Cover all material risk areas in risk reports, in proportion to the institution's size, complexity and risk profile, including a forward-looking view."
+  - id: REQ-BCBS239-P9-01
+    framework: BCBS-239
+    ref: "Principle 9 Clarity and usefulness"
+    domain: RPT
+    summary: "Make risk reports clear, concise and suited to their recipients, so the board and senior management get what they need to decide."
+  - id: REQ-BCBS239-P10-01
+    framework: BCBS-239
+    ref: "Principle 10 Frequency"
+    domain: RPT
+    summary: "Have the board and senior management set how often each risk report is produced, according to the risk's nature, volatility and importance, and increase it in stress."
+  - id: REQ-BCBS239-P11-01
+    framework: BCBS-239
+    ref: "Principle 11 Distribution"
+    domain: RPT
+    summary: "Distribute risk reports promptly to the right recipients while keeping them confidential."
 
   # --- PIPEDA ---
   - id: REQ-PIPEDA-4.1-01
@@ -258,3 +313,13 @@ requirements:
     ref: "Data Quality knowledge area"
     domain: DQ
     summary: "Define quality requirements by business need, measure against them, and run a continuous improvement cycle."
+  - id: REQ-DMBOK-MD-01
+    framework: DAMA-DMBOK
+    ref: "Metadata Management knowledge area"
+    domain: MDL
+    summary: "Manage business, technical and operational metadata, including lineage, so data can be found, understood and trusted."
+  - id: REQ-DMBOK-RMD-01
+    framework: DAMA-DMBOK
+    ref: "Reference and Master Data knowledge area"
+    domain: RMD
+    summary: "Manage shared reference and master data so that core entities and code sets are consistent, authoritative and controlled across systems."

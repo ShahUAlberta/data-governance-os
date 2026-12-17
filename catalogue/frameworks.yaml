@@ -112,8 +112,8 @@ frameworks:
     status: in-force
     applicable: true
     jurisdiction: global
-    notes: "Expected of D-SIBs; good practice for all deposit-taking institutions. UNVERIFIED: no current OSFI primary source confirming how OSFI applies the principles to D-SIBs and smaller institutions was found at last review (see docs/research/2026-12-06-roadmap-validation-report.md, A6)."
-    last_reviewed: 2026-12-06
+    notes: "Published 2013; principles 1 to 11 are for banks, 12 to 14 for supervisors. Latest formal progress report 2023-11-28 (G-SIBs); Newsletter 36 (2026-01-06, informational) names governance, lineage, ad hoc and crisis reporting and cross-border alignment as persistent difficulties, and accepts risk-based compensating controls where gaps remain. Re-checked 2026-12-17: no newer BCBS progress report found. Expected of D-SIBs; good practice for all deposit-taking institutions. UNVERIFIED: no current OSFI primary source confirming how OSFI applies the principles to D-SIBs and smaller institutions was found (searched again 2026-12-17; see docs/research/2026-12-06-roadmap-validation-report.md, A6). DGOS pack: frameworks/bcbs-239.md."
+    last_reviewed: 2026-12-17
 
   - id: PIPEDA
     name: "Personal Information Protection and Electronic Documents Act, Part 1 (incl. Schedule 1 principles and Breach of Security Safeguards Regulations)"

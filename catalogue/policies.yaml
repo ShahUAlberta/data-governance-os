@@ -33,8 +33,9 @@ policies:
   - id: POL-07
     title: Metadata, Lineage and Critical Data Elements Policy
     approver: Executive Risk Committee
-    status: planned
-    standards: [STD-MDL-01, STD-ARC-01]
+    status: draft
+    path: docs/02-define/policies/POL-07-metadata-lineage-cde.md
+    standards: [STD-MDL-01, STD-MDL-02, STD-MDL-03, STD-ARC-01]
   - id: POL-08
     title: Data Sharing and Third-Party Data Policy
     approver: Executive Risk Committee
@@ -44,11 +45,12 @@ policies:
     approver: Executive Risk Committee
     status: draft
     path: docs/02-define/policies/POL-09-data-for-models-ai.md
-    standards: [STD-AIM-01, STD-AIM-02, STD-MDL-02]
+    standards: [STD-AIM-01, STD-AIM-02]
   - id: POL-10
     title: Reference and Master Data Policy
     approver: Executive Risk Committee
-    status: planned
+    status: draft
+    path: docs/02-define/policies/POL-10-reference-master-data.md
 
 standards:
   - id: STD-GOV-01
@@ -86,7 +88,8 @@ standards:
     path: docs/02-define/standards/STD-ARC-01-data-architecture-principles.md
   - id: STD-RPT-01
     title: Regulatory Reporting and End-User Computing Standard
-    status: planned
+    status: draft
+    path: docs/02-define/standards/STD-RPT-01-regulatory-reporting-euc.md
   - id: STD-AIM-01
     title: Model Data Standard
     status: draft
@@ -99,6 +102,10 @@ standards:
     title: Minimum Lineage and Provenance Standard
     status: draft
     path: docs/02-define/standards/STD-MDL-02-lineage-provenance-minimum.md
+  - id: STD-MDL-03
+    title: Metadata and Lineage Standard
+    status: draft
+    path: docs/02-define/standards/STD-MDL-03-metadata-lineage.md
 
 procedures:
   - id: PRC-OWN-01

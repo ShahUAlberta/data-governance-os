@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Parent policy | POL-07 (planned); until it is approved, POL-01 §5.1 |
+| Parent policy | POL-07 (draft); until it is approved, POL-01 §5.1 |
 | Approver | Data Owner Council |
 | Status | Draft v0.1 (2026-12-15) |
 | Review cycle | Annual |
