@@ -65,6 +65,7 @@ incidents.yaml    1 ── playbook (docs/06-respond/playbooks/PB-*.md)
 | Every control has ≥1 metric and a test procedure | error |
 | Every incident type has a playbook file | error |
 | Every control has a named owner role and frequency | error |
+| Every catalogue ID cited in a Claude skill (`.claude/skills/**/*.md`) exists | error |
 | A requirement covered only by controls in `draft` status | warning |
 | A framework whose `last_reviewed` is older than 180 days | warning |
 | A framework whose `review_by` date has passed | warning |

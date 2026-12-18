@@ -32,6 +32,14 @@ Follow `ARCHITECTURE.md` §2 (ID prefixes and domain codes) and §5 (conventions
 5. **New controls start at `review`** when they are written to the same level as existing ones; use `draft` only when the content is a placeholder (it makes `validate` warn).
 6. Run `python tools/dgos.py validate` (must show 0 errors; explain any new warning), then `python tools/dgos.py generate` and commit the generated files. CI fails if they are stale.
 
+## Guideline skills
+For work on a specific OSFI guideline, also load its skill. Each has a SKILL.md (scope, status, workflows, how the guideline reads, pitfalls) and a reference.md (section-by-section map to DGOS IDs, with what is out of scope):
+- `osfi-e21`: Operational Risk Management and Resilience, especially §4.7 data risk.
+- `osfi-e23`: Model Risk Management (2027), model and AI data.
+- `osfi-b10`: Third-Party Risk Management, third-party data.
+
+To add a skill for another framework, copy one of these, keep paraphrase only, and cite catalogue IDs exactly: `validate` fails on any ID cited in a skill that the catalogue doesn't have.
+
 ## Proportionality
 Standards give a **baseline** tier (any institution) and an **enhanced** tier (D-SIBs and complex institutions). When you add requirements to a standard, say which tier they belong to.
 
