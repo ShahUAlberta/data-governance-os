@@ -1,6 +1,6 @@
 # Incident taxonomy. Severity: S1 critical, S2 high, S3 medium, S4 low (see docs/06-respond/severity-matrix.md).
 # The escalation key names the next severity up: escalate_to_S2_if for types that start at S3,
-# escalate_to_S1_if for types that start at S2 (INC-DQ-02, INC-PRV-01).
+# escalate_to_S1_if for types that start at S2 (INC-DQ-02, INC-PRV-01, INC-OPS-01, INC-CLS-01).
 incidents:
   - id: INC-OWN-01
     name: Ownership gap on critical data
@@ -62,3 +62,49 @@ incidents:
     playbook: PB-SHR-01
     reportable: false
     reporting_note: "Not reportable in itself, but run the STD-GOV-03 s.5 notification check: it may meet the OSFI Technology and Cyber Security Incident Reporting Advisory (report within 24 hours) or PIPEDA breach duties (PB-PRV-01); the institution remains accountable even when the third party caused the incident."
+
+  # v1.1 (2026-12-18)
+  - id: INC-OPS-01
+    name: Critical operation disrupted by data loss or corruption
+    description: "Data that a critical operation depends on is lost, corrupted, encrypted by an attacker or unavailable, so that the operation is disrupted or degraded, or cannot be restored from a known good copy."
+    default_severity: S2
+    escalate_to_S1_if: "The critical operation's disruption tolerance is breached or likely to be breached, or data cannot be restored to a known good point within the recovery target"
+    playbook: PB-OPS-01
+    reportable: true
+    reporting_note: "Run the STD-GOV-03 s.5 notification check at once: a disruption to a critical operation is likely a reportable technology or cyber incident under the OSFI advisory (24 hours). Record it as an operational risk event. If personal information is lost or exposed, run PB-PRV-01 in parallel."
+
+  - id: INC-CLS-01
+    name: Unauthorised access to or exfiltration of sensitive data
+    description: "Confidential or Restricted data is accessed by a person, system or AI agent without approval, or copied or sent outside the institution's control (insider misuse, compromised account, excessive access used, malicious exfiltration)."
+    default_severity: S2
+    escalate_to_S1_if: "Restricted data, or many customers' personal information, has left the institution's control to an unknown party, or the access is linked to fraud, coercion or foreign interference"
+    playbook: PB-CLS-01
+    reportable: true
+    reporting_note: "Information Security leads the security response; the data owner leads the data response. Run the notification check: OSFI technology and cyber incident reporting (24 hours), PIPEDA breach reporting through PB-PRV-01 if personal information is involved, and law enforcement where Legal advises."
+
+  - id: INC-CLS-02
+    name: Data misclassified or handled below its classification
+    description: "Data is labelled at a lower classification than its content requires, or is stored, shared, printed or processed with weaker controls than its classification needs (for example Restricted data on an open file share or in an unapproved AI tool), without evidence of unauthorised access."
+    default_severity: S3
+    escalate_to_S2_if: "Restricted data or personal information was reachable by people or parties without a need to know, or the mishandling was systemic (a whole data store or feed)"
+    playbook: PB-CLS-02
+    reportable: false
+    reporting_note: "Not reportable in itself. If logs show the data was actually accessed or taken, reclassify as INC-CLS-01; if personal information may have been accessed, run PB-PRV-01."
+
+  - id: INC-MDL-01
+    name: Lineage break or undocumented change on a critical data path
+    description: "A critical report, model or critical operation can no longer be traced to its sources: a source, feed or transformation changed without the lineage, metadata or data contract being updated, or a lineage review finds a hop that cannot be explained."
+    default_severity: S3
+    escalate_to_S2_if: "The break affects a regulatory report due or already filed, a board risk report or a material model, and the output cannot be shown to be correct"
+    playbook: PB-MDL-01
+    reportable: false
+    reporting_note: "Not reportable in itself. If a filed report is wrong, run PB-DQ-02; if a model ran on changed data, run PB-AIM-01."
+
+  - id: INC-RMD-01
+    name: Master or reference data duplication or corruption with customer impact
+    description: "Duplicate, merged, stale or corrupted master data (customer, account, counterparty, product) or reference data (code sets, rates, hierarchies) causes customers to be treated wrongly or makes downstream records inconsistent."
+    default_severity: S3
+    escalate_to_S2_if: "Customers are wrongly charged, contacted, refused or reported, or the error affects regulatory reporting, anti-money laundering monitoring or sanctions screening"
+    playbook: PB-RMD-01
+    reportable: false
+    reporting_note: "Not reportable in itself. Check customer remediation and complaint obligations; if a merge exposed one customer's information to another, run PB-PRV-01; if a filed report is affected, run PB-DQ-02."

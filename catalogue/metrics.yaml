@@ -658,3 +658,85 @@ metrics:
     thresholds: {green: ">=70%", amber: ">=50%", red: "<50%"}
     cadence: semi-annual
     audience: Data Owner Council
+
+  # v1.1 (2026-12-18)
+  - id: MET-OWN-03
+    name: Owner vacancies covered on time
+    kind: KRI
+    formula: "Owner vacancies on critical domains in the period with an interim owner named within the STD-OWN-01 time (10 business days baseline, 5 enhanced) / owner vacancies arising in the period"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=90%", red: "<90%"}
+    cadence: quarterly
+    audience: Data Owner Council
+
+  - id: MET-OWN-04
+    name: Domain onboarding progress
+    kind: KPI
+    formula: "Critical data domains with onboarding complete and handover signed / critical domains due to be onboarded by now under the approved plan"
+    target: "100%"
+    thresholds: {green: ">=90%", amber: ">=75%", red: "<75%"}
+    cadence: quarterly
+    audience: Data Owner Council
+
+  - id: MET-GOV-18
+    name: Overdue high and critical data issues
+    kind: KRI
+    formula: "High and critical data issues open past their due date at period end / high and critical data issues open at period end"
+    target: "0%"
+    thresholds: {green: "<=5%", amber: "<=15%", red: ">15%"}
+    cadence: monthly
+    audience: Data Owner Council
+
+  - id: MET-GOV-19
+    name: Issue closure validated
+    kind: KPI
+    formula: "Data issues closed in the period with closure evidence validated by someone other than the action owner / data issues closed in the period"
+    target: "100%"
+    thresholds: {green: ">=95%", amber: ">=85%", red: "<85%"}
+    cadence: quarterly
+    audience: Data Owner Council
+
+  - id: MET-GOV-20
+    name: Expired policy exceptions
+    kind: KRI
+    formula: "Exceptions to data policies and standards past their expiry date and not closed or renewed / exceptions open at period end"
+    target: "0%"
+    thresholds: {green: "0%", amber: "<=5%", red: ">5%"}
+    cadence: quarterly
+    audience: Executive Risk Committee
+
+  - id: MET-GOV-21
+    name: Exceptions with checked compensating controls
+    kind: KPI
+    formula: "Open exceptions whose compensating controls were checked in the period / open exceptions"
+    target: "100%"
+    thresholds: {green: ">=95%", amber: ">=85%", red: "<85%"}
+    cadence: quarterly
+    audience: Data Owner Council
+
+  - id: MET-GOV-22
+    name: Control self-assessment completion
+    kind: KPI
+    formula: "Controls in scope with a signed self-assessment for the period / controls in scope"
+    target: "100%"
+    thresholds: {green: ">=95%", amber: ">=85%", red: "<85%"}
+    cadence: semi-annual
+    audience: Data Owner Council
+
+  - id: MET-GOV-23
+    name: Self-assessment ratings overturned
+    kind: KRI
+    formula: "Controls in the second-line sample whose rating the second line lowered / controls in the second-line sample"
+    target: "<=10%"
+    thresholds: {green: "<=10%", amber: "<=20%", red: ">20%"}
+    cadence: semi-annual
+    audience: Executive Risk Committee
+
+  - id: MET-ARC-02
+    name: Changes causing data incidents
+    kind: KRI
+    formula: "Data incidents in the period whose root cause is a change that went live in the last 90 days / data incidents in the period"
+    target: "<=10%"
+    thresholds: {green: "<=10%", amber: "<=20%", red: ">20%"}
+    cadence: quarterly
+    audience: Data Owner Council

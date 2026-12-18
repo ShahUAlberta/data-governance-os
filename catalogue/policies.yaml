@@ -135,7 +135,8 @@ procedures:
   - id: PRC-OWN-01
     title: Data Owner Appointment, Acceptance and Vacancy Procedure
     parent: STD-OWN-01
-    status: planned
+    status: draft
+    path: docs/01-establish/PRC-OWN-01-owner-appointment.md
   - id: PRC-OPS-01
     title: Critical Operations Data Mapping Procedure
     parent: STD-GOV-02
@@ -151,3 +152,23 @@ procedures:
     parent: STD-GOV-01
     status: draft
     path: docs/07-improve/PRC-GOV-01-regulatory-change.md
+  - id: PRC-OWN-02
+    title: Domain Onboarding Procedure
+    parent: STD-OWN-01
+    status: draft
+    path: docs/03-implement/PRC-OWN-02-domain-onboarding.md
+  - id: PRC-GOV-02
+    title: Data Issue Management Procedure
+    parent: STD-GOV-01
+    status: draft
+    path: docs/04-operate/PRC-GOV-02-data-issue-management.md
+  - id: PRC-GOV-03
+    title: Policy and Standard Exception Procedure
+    parent: STD-GOV-01
+    status: draft
+    path: docs/04-operate/PRC-GOV-03-policy-exceptions.md
+  - id: PRC-ARC-01
+    title: Data Change Control Procedure
+    parent: STD-ARC-01
+    status: draft
+    path: docs/04-operate/PRC-ARC-01-data-change-control.md

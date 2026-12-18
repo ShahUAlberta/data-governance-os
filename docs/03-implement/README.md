@@ -17,6 +17,7 @@
 |---|---|---|
 | [PRC-OPS-01](PRC-OPS-01-critical-operations-data-mapping.md) | Critical Operations Data Mapping | draft |
 | [PRC-PRV-01](PRC-PRV-01-rrosh-assessment.md) | Real Risk of Significant Harm Assessment | draft |
+| [PRC-OWN-02](PRC-OWN-02-domain-onboarding.md) | Domain Onboarding | draft |
 
-## Domain onboarding playbook (planned)
-Step-by-step guide to onboarding a domain: kickoff → owner acceptance → CDE identification → definitions → lineage → DQ rules → thresholds → dashboard → BAU handover.
+## Domain onboarding
+[PRC-OWN-02](PRC-OWN-02-domain-onboarding.md) takes one domain from the register to business as usual in about 12 weeks: kick-off → owner acceptance → CDE identification → definitions → classification → lineage → DQ rules and thresholds → privacy, retention and third-party registers → data risk assessment → dashboard → signed handover. Track each domain on the [onboarding checklist](../../templates/domain-onboarding-checklist.csv); CTL-OWN-003 and MET-OWN-04 report progress against the plan the Council approves.

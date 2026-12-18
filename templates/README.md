@@ -15,8 +15,16 @@
 | [Vendor model and AI data clause](vendor-model-data-clause.md) | 03 Implement | draft |
 | [BCBS 239 self-assessment (CSV)](bcbs239-self-assessment.csv) | 05 Monitor | draft |
 | [Example ODCS data contract](../examples/data-contracts/loan-facility-balances.odcs.yaml) | 03 Implement | example |
-| Policy shell | 02 Define | planned |
-| Council agenda and decision log | 04 Operate | planned |
+| [Policy, standard and procedure shells](policy-shell.md) | 02 Define | draft |
+| [Council agenda and minutes](council-agenda.md) | 04 Operate | draft |
+| [Council decision log (CSV)](council-decision-log.csv) | 04 Operate | draft |
+| [Domain onboarding checklist (CSV)](domain-onboarding-checklist.csv) | 03 Implement | draft |
+| [Data issue log (CSV)](data-issue-log.csv) | 04 Operate | draft |
+| [Policy exception request](policy-exception-request.md) | 04 Operate | draft |
+| [Policy exception register (CSV)](policy-exception-register.csv) | 04 Operate | draft |
+| [Data impact assessment](data-impact-assessment.md) | 04 Operate | draft |
+| [Governance calendar (generated)](../docs/generated/governance-calendar.csv) | 04 Operate | draft |
+| [Control self-assessment workbook (generated)](../docs/generated/control-self-assessment.csv) | 05 Monitor | draft |
 | [Incident report and post-incident review](data-incident-report.md) | 06 Respond | draft |
 | [Privacy breach register (CSV)](privacy-breach-register.csv) | 06 Respond | draft |
 | [Retention schedule (CSV)](retention-schedule.csv) | 02 Define | draft |

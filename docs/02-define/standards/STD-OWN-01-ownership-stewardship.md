@@ -5,7 +5,8 @@
 | Parent policy | POL-01 §5.2 |
 | Approver | Data Owner Council |
 | Status | Draft v0.2 (revised 2026-12-06) |
-| Controls | CTL-OWN-001, CTL-OWN-002 |
+| Controls | CTL-OWN-001, CTL-OWN-002, CTL-OWN-003 |
+| Procedures | [PRC-OWN-01](../../01-establish/PRC-OWN-01-owner-appointment.md) (appointment and vacancy), [PRC-OWN-02](../../03-implement/PRC-OWN-02-domain-onboarding.md) (domain onboarding) |
 
 ## 1. Role definitions and minimum requirements
 

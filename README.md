@@ -4,7 +4,7 @@
 
 DGOS takes a data governance specialist from *"we've been asked to start a data governance office"* to *"we run a measured, audit-ready programme that improves every quarter"*. Each policy statement traces down to the control that implements it, the metric that shows it works, the incident it prevents, and the playbook for when it fails. It also traces up to the regulatory or industry requirement it satisfies.
 
-> Status: **v1.0 (2026-12-17), usable toolkit.** All seven lifecycle stages, 17 framework entries, 97 requirements, 53 controls and 73 metrics, with exports, a starter dashboard and a web site build. See [ROADMAP.md](ROADMAP.md) and [CHANGELOG.md](CHANGELOG.md).
+> Status: **v1.1 (2026-12-18), operating procedures.** All seven lifecycle stages, 17 framework entries, 97 requirements, 57 controls, 82 metrics and 12 incident types, with domain onboarding, issue, exception and change control procedures, a generated governance calendar and control self-assessment, exports, a starter dashboard and a web site build. See [ROADMAP.md](ROADMAP.md) and [CHANGELOG.md](CHANGELOG.md).
 
 ---
 
@@ -17,7 +17,8 @@ DGOS takes a data governance specialist from *"we've been asked to start a data 
 | Writing or refreshing policies | [Policy architecture](docs/02-define/README.md) |
 | Preparing for an OSFI review or internal audit | [Generated crosswalk](docs/generated/crosswalk.md) |
 | Reporting programme KPIs and KRIs | [Generated scorecard](docs/generated/scorecard.md) |
-| Running BAU governance | [Operate](docs/04-operate/README.md) and [Monitor](docs/05-monitor/README.md) |
+| Running BAU governance | [Operate](docs/04-operate/README.md) (calendar, issues, exceptions, change control) and [Monitor](docs/05-monitor/README.md) |
+| Onboarding a data domain | [Domain onboarding procedure](docs/03-implement/PRC-OWN-02-domain-onboarding.md) |
 | Handling a data incident right now | [Respond](docs/06-respond/README.md) |
 
 ## The lifecycle
@@ -55,7 +56,7 @@ Policy / Standard      Metric               Incident type
 POL-01 §4 / STD-OWN-01 MET-OWN-01           INC-OWN-01 → Playbook PB-OWN-01
 ```
 
-Run `python tools/dgos.py validate` and it fails on any requirement with no control, any control with no metric, and any incident with no playbook. Run `python tools/dgos.py generate` to regenerate the audit-ready [crosswalk](docs/generated/crosswalk.md) the programme [scorecard](docs/generated/scorecard.md) and the [maturity self-check](docs/generated/maturity-selfcheck.md). Run `python tools/dgos.py trace <ID>` to walk the chain from any framework, requirement, control, metric, incident or document ID. Run `python tools/dgos.py dqcheck <contract> <data.csv>` to run an ODCS data contract's quality rules on an extract (see [examples](examples/README.md)). Run `python tools/dgos.py assess <workbook.csv>` to score a completed [maturity assessment](docs/generated/maturity-assessment.md); the [regulatory horizon](docs/generated/regulatory-horizon.md) lists every framework by its next review date. Run `python tools/dgos.py export` for an Excel workbook, CSV files and a Word [policy pack](docs/generated/policy-pack.md) in `dist/`, and `python tools/dgos.py dashboard <values.csv>` for a starter HTML dashboard. New to DGOS? Start with [DGO in a box](docs/00-start-here/dgo-in-a-box.md). Claude Code sessions in this repo also get a thin [DGOS skill](.claude/skills/dgos/SKILL.md) that wraps these commands and the catalogue conventions, and guideline skills for [OSFI Guideline E-21](.claude/skills/osfi-e21/SKILL.md), [OSFI Guideline E-23](.claude/skills/osfi-e23/SKILL.md) and [OSFI Guideline B-10](.claude/skills/osfi-b10/SKILL.md) that map each section to DGOS IDs.
+Run `python tools/dgos.py validate` and it fails on any requirement with no control, any control with no metric, and any incident with no playbook. Run `python tools/dgos.py generate` to regenerate the audit-ready [crosswalk](docs/generated/crosswalk.md), the programme [scorecard](docs/generated/scorecard.md), the [maturity self-check](docs/generated/maturity-selfcheck.md), the [governance calendar](docs/generated/governance-calendar.md) and the [control self-assessment workbook](docs/generated/control-self-assessment.md). Run `python tools/dgos.py trace <ID>` to walk the chain from any framework, requirement, control, metric, incident or document ID. Run `python tools/dgos.py dqcheck <contract> <data.csv>` to run an ODCS data contract's quality rules on an extract (see [examples](examples/README.md)). Run `python tools/dgos.py assess <workbook.csv>` to score a completed [maturity assessment](docs/generated/maturity-assessment.md); the [regulatory horizon](docs/generated/regulatory-horizon.md) lists every framework by its next review date. Run `python tools/dgos.py export` for an Excel workbook, CSV files and a Word [policy pack](docs/generated/policy-pack.md) in `dist/`, and `python tools/dgos.py dashboard <values.csv>` for a starter HTML dashboard. New to DGOS? Start with [DGO in a box](docs/00-start-here/dgo-in-a-box.md). Claude Code sessions in this repo also get a thin [DGOS skill](.claude/skills/dgos/SKILL.md) that wraps these commands and the catalogue conventions, and guideline skills for [OSFI Guideline E-21](.claude/skills/osfi-e21/SKILL.md), [OSFI Guideline E-23](.claude/skills/osfi-e23/SKILL.md) and [OSFI Guideline B-10](.claude/skills/osfi-b10/SKILL.md) that map each section to DGOS IDs.
 
 ## Frameworks aligned
 

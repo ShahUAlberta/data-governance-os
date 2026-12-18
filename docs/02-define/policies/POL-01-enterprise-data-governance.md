@@ -50,7 +50,7 @@ All data created, acquired, stored, processed, shared or disposed of by [Institu
 5.12 Critical data is mapped to the critical operations it supports, so that data loss and corruption are considered when setting disruption tolerances, and restore tests show it can be recovered within them (PRC-OPS-01, CTL-OPS-001).
 
 ## 6. Exceptions
-Exceptions are requested through the DGO, risk-assessed, approved by the data owner and the CDO (or the Executive Risk Committee if beyond appetite), limited to 12 months, and tracked to closure.
+Exceptions are requested through the DGO, risk-assessed, approved by the data owner and the CDO (or the Executive Risk Committee if beyond appetite), limited to 12 months, and tracked to closure, following [PRC-GOV-03](../../04-operate/PRC-GOV-03-policy-exceptions.md).
 
 ## 7. Monitoring and reporting
 Data risk is measured against the approved appetite. The CDO reports programme KPIs and data KRIs quarterly to the Executive Risk Committee and annually to the Board Risk Committee (MET-GOV-01, MET-GOV-03, MET-GOV-04, MET-OWN-01, MET-DQ-01, MET-DQ-04).
