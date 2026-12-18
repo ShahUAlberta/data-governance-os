@@ -7,7 +7,7 @@ One plain-language summary per framework is planned here: what it is, who it app
 | Layer | Framework(s) | DGOS uses it for |
 |---|---|---|
 | Taxonomy | DAMA-DMBOK | Organising knowledge areas and domain codes |
-| Regulatory obligations | OSFI E-21, B-13, B-10, E-23, Corporate Governance, Integrity and Security; PIPEDA; FINTRAC record keeping; provincial packs | `REQ-` entries the validator enforces |
+| Regulatory obligations | OSFI Guideline E-21, OSFI Guideline B-13, OSFI Guideline B-10, OSFI Guideline E-23, Corporate Governance, Integrity and Security; PIPEDA; FINTRAC record keeping; provincial packs | `REQ-` entries the validator enforces |
 | Supervisory standard | BCBS 239 | Risk data aggregation and reporting requirements |
 | Control vocabulary | NIST CSF 2.0, NIST Privacy Framework | Cross-referencing controls to widely understood outcomes |
 | Supervisory guidance | OSFI Generative and Agentic AI bulletin; OSFI Technology and Cyber Security Incident Reporting Advisory | AI bulletin applies existing guidelines to AI (mapped with model and AI data); the incident reporting advisory sets the 24-hour OSFI report (mapped in STD-GOV-03) |

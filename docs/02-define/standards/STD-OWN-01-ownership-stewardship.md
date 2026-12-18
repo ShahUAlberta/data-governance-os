@@ -27,7 +27,7 @@
 4. Approve access and sharing for the domain's data where not delegated.
 5. Accept, or escalate, data risk for the domain.
 6. Attend the Data Owner Council, or delegate per its terms of reference.
-7. Identify which critical operations depend on the domain's critical data, and confirm the mapping at least annually (supports OSFI E-21 §3.1).
+7. Identify which critical operations depend on the domain's critical data, and confirm the mapping at least annually (supports OSFI Guideline E-21 §3.1).
 
 ## 3. Steward responsibilities
 1. Maintain definitions and metadata in the catalogue.

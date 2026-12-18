@@ -3,7 +3,7 @@ name: osfi-e23
 description: Use for OSFI Guideline E-23 (model risk management, 2027) work in DGOS - model or AI/ML data, model inventory fields, data in model risk ratings, synthetic or proxy data, drift, vendor models, or an E-23 gap check or catalogue change.
 ---
 
-# OSFI E-23 Model Risk Management (2027), the DGOS way
+# OSFI Guideline E-23 Model Risk Management (2027), the DGOS way
 
 E-23 sets OSFI's expectations for enterprise-wide model risk management, including AI and machine learning models, using a risk-based approach across the model lifecycle. DGOS maps the parts that concern **data**: model data (D.2), data fields in the inventory (C.1 and Appendix 1), data reliability in risk ratings (C.2), development-to-production data consistency and input drift (D.2 deployment and monitoring), third-party models and data (B.2) and staff skills (B.1). Model review independence, approval authority and decommissioning are model risk management functions; DGOS points to them but does not build them.
 
@@ -38,7 +38,7 @@ Record results in a copy of `docs/generated/maturity-assessment.csv` and score i
 - **Model data** should be governed under enterprise data governance and be accurate and fit for use (bias understood and managed), relevant and representative, compliant with law and internal rules on ethics and privacy, traceable (lineage and provenance) and timely. Run routine quality checks; control cleansing; document and control synthetic and proxy data.
 - **Review triggers** include significant data changes such as new sources, changed definitions or shifts in quality.
 - **Deployment** checks that production data matches development data; **monitoring** tracks input data and drift against thresholds, with contingency and escalation.
-- **Third parties**: the framework covers models and data from vendors and foreign offices (with B-10); vendor models get their own standalone rating.
+- **Third parties**: the framework covers models and data from vendors and foreign offices (with OSFI Guideline B-10); vendor models get their own standalone rating.
 
 ## Pitfalls
 - Older notes and some secondary sources call model data "§3.2"; the final guideline puts it in D.2 (principle 3.2). Use D.2 in `ref`.

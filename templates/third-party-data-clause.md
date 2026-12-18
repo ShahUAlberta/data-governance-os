@@ -4,9 +4,9 @@ Use with [STD-SHR-01](../docs/02-define/standards/STD-SHR-01-third-party-data-sh
 
 | # | Outcome the contract must secure | Source | In contract? (Y / N / plan date) |
 |---|---|---|---|
-| 1 | The institution data in scope is defined, with its classification, and the third party may use it only to deliver the service | B-10 §2.3.2; PIPEDA 4.1.3 | |
+| 1 | The institution data in scope is defined, with its classification, and the third party may use it only to deliver the service | OSFI Guideline B-10 §2.3.2; PIPEDA 4.1.3 | |
 | 2 | [Institution] owns its data and any derived records, and can get access to them at any time | B-10 Annex 2 | |
-| 3 | Safeguards matched to the classification (encryption, access control, logging, separation from other clients' data) and consistent with [Institution]'s standards | B-10 §2.3.2; B-13; STD-CLS-01 | |
+| 3 | Safeguards matched to the classification (encryption, access control, logging, separation from other clients' data) and consistent with [Institution]'s standards | B-10 §2.3.2; OSFI Guideline B-13; STD-CLS-01 | |
 | 4 | Data storage, processing and access locations are stated, and changes need advance notice and approval | B-10 Annex 2; Integrity and Security principle 9 | |
 | 5 | Records [Institution] must keep are held where its statute allows, kept current, and producible to [Institution] and OSFI on request | B-10 §2.3.2.2 | |
 | 6 | [Institution] and OSFI may obtain information and audit, directly or through independent auditors, and receive the third party's assurance reports | B-10 §2.3.3 | |

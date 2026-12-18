@@ -12,7 +12,7 @@
 | Satisfies | REQ-OSFI-E21-4.7-09, REQ-OSFI-B13-3.1.4-01, REQ-OSFI-B13-3.2.2-01, REQ-OSFI-B13-3.2.5-01, REQ-OSFI-IS-8-01, REQ-OSFI-IS-8-02, REQ-PIPEDA-4.7-01, REQ-NISTCSF2-PRDS-01 |
 
 ## 1. Purpose
-Make sure every piece of [Institution]'s data is protected in proportion to the harm its disclosure, change or loss would cause. OSFI E-21 §4.7 expects data to be classified and protected, B-13 §3.1.4 and §3.2.5 set the technology expectations, and the Integrity and Security Guideline (principle 8) adds that classification should consider exposure to malicious activity, undue influence and foreign interference. This policy replaces the interim scheme in STD-MDL-01 §6 with an enterprise one.
+Make sure every piece of [Institution]'s data is protected in proportion to the harm its disclosure, change or loss would cause. OSFI Guideline E-21 §4.7 expects data to be classified and protected, OSFI Guideline B-13 §3.1.4 and §3.2.5 set the technology expectations, and the Integrity and Security Guideline (principle 8) adds that classification should consider exposure to malicious activity, undue influence and foreign interference. This policy replaces the interim scheme in STD-MDL-01 §6 with an enterprise one.
 
 ## 2. Scope
 All data in scope of POL-01, structured and unstructured, in any form or location (systems, files, email, collaboration tools, cloud services, devices, paper), including data held by third parties and data entered into AI tools (STD-AIM-02).

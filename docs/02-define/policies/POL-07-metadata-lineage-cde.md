@@ -12,7 +12,7 @@
 | Satisfies | REQ-OSFI-E21-4.7-08, REQ-BCBS239-P2-02, REQ-BCBS239-P3-02, REQ-BCBS239-P4-01, REQ-DMBOK-MD-01, REQ-OSFI-E23-D-03 |
 
 ## 1. Purpose
-Make [Institution]'s important data findable, understood and traceable: which data is critical, what it means, where it lives, where it came from and how it was changed on the way to a report, a model or a decision. OSFI E-21 §4.7 expects architecture that can trace the lineage of critical data, and lineage is the most persistent weakness found in BCBS 239 reviews.
+Make [Institution]'s important data findable, understood and traceable: which data is critical, what it means, where it lives, where it came from and how it was changed on the way to a report, a model or a decision. OSFI Guideline E-21 §4.7 expects architecture that can trace the lineage of critical data, and lineage is the most persistent weakness found in BCBS 239 reviews.
 
 ## 2. Scope
 All data in scope of POL-01. The rules are strictest for critical data elements (CDEs), for data feeding regulatory and risk reports, and for data feeding models and AI.

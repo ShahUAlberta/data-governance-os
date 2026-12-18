@@ -5,11 +5,11 @@
 | Parent policy | POL-09 |
 | Approver | Data Owner Council (endorsed), with the Model Risk Committee co-approving |
 | Status | Draft v0.1 (2026-12-17) |
-| Review cycle | Annual, or when OSFI E-23 or the MRM policy changes |
+| Review cycle | Annual, or when OSFI Guideline E-23 or the MRM policy changes |
 | Controls | CTL-AIM-001, CTL-AIM-002, CTL-AIM-003, CTL-AIM-004, CTL-SHR-001 |
 | Supports | REQ-OSFI-E23-D-01, -D-02, -D-04, -D-05, -D-06, -D-07, REQ-OSFI-E23-C.1-01, REQ-OSFI-E23-C.2-01, REQ-OSFI-E23-B.2-01 |
 
-This standard sets the minimum data requirements across the model lifecycle in OSFI E-23 §D.2 (data, development, review, deployment, monitoring) and the data fields of the model inventory (§C.1, Appendix 1). It replaces the interim section 5 of STD-DQ-01. Lineage and provenance are in STD-MDL-02.
+This standard sets the minimum data requirements across the model lifecycle in E-23 §D.2 (data, development, review, deployment, monitoring) and the data fields of the model inventory (§C.1, Appendix 1). It replaces the interim section 5 of STD-DQ-01. Lineage and provenance are in STD-MDL-02.
 
 ## 1. Who does what
 The **model owner** is accountable for each requirement here. **Data stewards** supply the source evidence. **Model Risk** challenges and approves as set out below. Where a model is bought or built by a third party, the model owner still meets this standard, using the vendor's documentation (§10).

@@ -7,7 +7,7 @@ You have been asked to set up a data governance office. This page tells you what
 | # | Do this | Why | DGOS resource |
 |---|---|---|---|
 | 1 | Find your mandate: who asked, what problem they want solved, what authority you have | Governance without a mandate is advice | [Establish › Charter](../01-establish/README.md) |
-| 2 | List the regulatory drivers that apply (OSFI E-21 §4.7, BCBS 239, PIPEDA, ...) | It sets your non-negotiables and your urgency | [Framework register](../../catalogue/frameworks.yaml) |
+| 2 | List the regulatory drivers that apply (OSFI Guideline E-21 §4.7, BCBS 239, PIPEDA, ...) | It sets your non-negotiables and your urgency | [Framework register](../../catalogue/frameworks.yaml) |
 | 3 | Interview 10–15 senior stakeholders: their top data pain points | You need early wins people care about | [Stakeholder interview guide](../../templates/dg-charter.md#appendix-a-stakeholder-interview-guide) |
 | 4 | Run a baseline maturity assessment | You can't show improvement without a baseline | [Improve › Maturity](../07-improve/README.md) |
 | 5 | Pick 6–10 critical data domains and draft the owner list | Ownership is the foundation for everything else | [Data Owner Council](../01-establish/data-owner-council.md) |
@@ -30,4 +30,4 @@ For the full first-year route and the toolkit commands, read [DGO in a box](dgo-
 | Data custodian | Technology role that operates the systems that store and move the data. |
 | Critical data element (CDE) | A data element whose error would materially affect regulatory reporting, financial statements, risk measurement, material models or customers. |
 | Data domain | A logical grouping of data with a single owner (e.g., Customer, Product, General Ledger). |
-| Data risk | Risk of loss from the collection, storage, processing, use, sharing or disposal of data (aligned to OSFI E-21). |
+| Data risk | Risk of loss from the collection, storage, processing, use, sharing or disposal of data (aligned to E-21). |

@@ -3,7 +3,7 @@ name: osfi-b10
 description: Use for OSFI Guideline B-10 (third-party risk management) work in DGOS - vendor, outsourcing or cloud data, contract data clauses, records in Canada, subcontractors, concentration, exit and data return, third-party incidents, consumer-driven banking access, or a B-10 gap check or catalogue change.
 ---
 
-# OSFI B-10 Third-Party Risk Management, the DGOS way
+# OSFI Guideline B-10 Third-Party Risk Management, the DGOS way
 
 B-10 sets OSFI's expectations for managing risk from every kind of third-party arrangement, scaled to each arrangement's risk and criticality. The institution stays accountable for outsourced activities **and for data exchanged with, or reachable by, third parties**. DGOS maps the data side: the third-party inventory and data access tiers, risk assessment and due diligence of data handling, concentration, subcontractors, contract data provisions, records location and regulator access, information and audit rights, exit and data return, incident notice, and the consumer-driven banking carve-out. Commercial, financial, external auditor and general continuity expectations stay with the third-party risk function.
 

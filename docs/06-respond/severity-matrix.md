@@ -11,7 +11,7 @@ Rate on each impact dimension and take the **highest** rating.
 | Financial | Above materiality threshold | 25–100% of materiality | < 25% of materiality | Negligible |
 | Decision-making | Board or regulator relied on wrong data | Executive or credit or model decision relied on wrong data | Operational decision affected | Cosmetic |
 | Scope | Enterprise-wide or multiple domains | One domain, multiple CDEs | One CDE | Non-critical data |
-| Operational resilience | Data loss or corruption disrupts a critical operation or puts its disruption tolerance at risk (OSFI E-21) | Critical operation degraded but within tolerance | Non-critical operation disrupted | No operational impact |
+| Operational resilience | Data loss or corruption disrupts a critical operation or puts its disruption tolerance at risk (OSFI Guideline E-21) | Critical operation degraded but within tolerance | Non-critical operation disrupted | No operational impact |
 
 ## Response expectations
 

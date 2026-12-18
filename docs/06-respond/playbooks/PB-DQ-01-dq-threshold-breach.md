@@ -6,11 +6,11 @@
 - Alert fires on a red breach. Steward confirms it is real (not a rule or load fault).
 - Identify downstream consumers using lineage: reports, models, customer processes.
 - Rate severity with the [matrix](../severity-matrix.md). If S2 or above, notify the data owner and Operational Risk.
-- If the CDE feeds a model, tell the model owner: a material data issue is a trigger for model review and monitoring under OSFI E-23.
+- If the CDE feeds a model, tell the model owner: a material data issue is a trigger for model review and monitoring under OSFI Guideline E-23.
 - **Notification check (within 4 hours of confirming the incident).** Record the answer to each question, with who decided, in the [incident report](../../../templates/data-incident-report.md) (STD-GOV-03 §5 lists the rules and clocks):
   - Could this be reportable to OSFI under the Technology and Cyber Security Incident Reporting Advisory (initial report within 24 hours when key systems, infrastructure or data are affected)? Engage Technology Risk and Compliance.
   - Does it involve personal information, for example data disclosed to the wrong customer? Hand it to the Privacy Office to assess real risk of significant harm under PIPEDA. Run [PB-PRV-01](PB-PRV-01-privacy-breach.md) alongside this playbook.
-  - Was it caused by a third party? Invoke the contract's incident notification terms and inform Third-Party Risk Management (OSFI B-10).
+  - Was it caused by a third party? Invoke the contract's incident notification terms and inform Third-Party Risk Management (OSFI Guideline B-10).
 
 ## 2. Contain (same day for S2)
 - Stop or flag downstream use: hold the report run, put a data-quality caveat on dashboards, pause the automated decision if customers could be harmed.

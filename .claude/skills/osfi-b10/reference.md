@@ -1,4 +1,4 @@
-# B-10 section map (paraphrased)
+# OSFI Guideline B-10 section map (paraphrased)
 
 A navigation aid, not the guideline. Summaries are DGOS's own paraphrase; read OSFI's text (URL in `catalogue/frameworks.yaml`, entry `OSFI-B10`) before relying on any point. Coverage is as of 2026-12-17; confirm with `python tools/dgos.py trace OSFI-B10`. `validate` fails if an ID here stops existing.
 
@@ -10,7 +10,7 @@ Scope key: **Mapped** = DGOS requirement and control exist. **Data side only** =
 | Preamble | The institution stays accountable for outsourced work; gives OSFI information on arrangements on request; tells OSFI promptly of substantive issues affecting critical operations; OSFI's powers are not limited by outsourcing. | Data side only: regulator access in REQ-OSFI-B10-2.3.2-02 and REQ-OSFI-B10-2.3.3-01 |
 | A1, A2 | Applies to all federally regulated institutions including branches; intensity scales with each arrangement's risk and criticality and the institution's own profile; non-negotiable or absent contracts still need risk management. | Data access tiers in STD-SHR-01 §1 |
 | A3 | Definitions: cloud portability, concentration (institution-specific and systemic), contingency and exit plans, criticality, subcontractor, third-party arrangement (broad; excludes customers and employment), third-party risk (including data loss, corruption and breaches at the third party or in transit). | Used in POL-08 |
-| A4, A5 | Six outcomes; read with E-21, B-13 and the Corporate Governance Guideline. | Context only |
+| A4, A5 | Six outcomes; read with OSFI Guideline E-21, OSFI Guideline B-13 and the Corporate Governance Guideline. | Context only |
 
 ## 1. Governance
 | Section | What it expects | DGOS |

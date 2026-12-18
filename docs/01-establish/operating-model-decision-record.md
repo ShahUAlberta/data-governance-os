@@ -13,7 +13,7 @@ The options and their trade-offs are in [operating-model.md](operating-model.md)
 
 ## 1. Context (example)
 
-A mid-sized federally regulated deposit-taking institution with about $40B in assets. Data platforms are being consolidated under a newly appointed Chief Data Officer, who reports to the COO. Operational Risk sits under the CRO and already owns the operational risk taxonomy and system of record. OSFI E-21 expects data risk to be managed within operational risk under clear three-lines roles. The 2025 internal audit raised a finding that no one independently challenges data quality thresholds.
+A mid-sized federally regulated deposit-taking institution with about $40B in assets. Data platforms are being consolidated under a newly appointed Chief Data Officer, who reports to the COO. Operational Risk sits under the CRO and already owns the operational risk taxonomy and system of record. OSFI Guideline E-21 expects data risk to be managed within operational risk under clear three-lines roles. The 2025 internal audit raised a finding that no one independently challenges data quality thresholds.
 
 ## 2. Decision
 
