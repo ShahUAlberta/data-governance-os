@@ -49,6 +49,8 @@ nav:
       - Maturity assessment: docs/generated/maturity-assessment.md
       - Maturity self-check: docs/generated/maturity-selfcheck.md
       - Regulatory horizon: docs/generated/regulatory-horizon.md
+      - Governance calendar: docs/generated/governance-calendar.md
+      - Control self-assessment: docs/generated/control-self-assessment.md
   - Frameworks: frameworks/README.md
   - Templates: templates/README.md
   - Examples: examples/README.md

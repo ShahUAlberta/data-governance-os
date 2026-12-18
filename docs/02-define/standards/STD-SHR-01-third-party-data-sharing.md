@@ -7,7 +7,7 @@
 | Status | Draft v0.1 (2026-12-17) |
 | Review cycle | Annual |
 | Controls | CTL-SHR-002, CTL-SHR-003, CTL-SHR-004, CTL-SHR-005, CTL-SHR-006, CTL-SHR-007 |
-| Supports | OSFI B-10 §1.2.2, §2.2.1 to §2.2.4, §2.3.2, §2.3.3, §2.3.5, §2.4.2, §4.4; Integrity and Security principle 9; PIPEDA principles 4.1.3 and 4.3; DAMA-DMBOK data sharing |
+| Supports | OSFI Guideline B-10 §1.2.2, §2.2.1 to §2.2.4, §2.3.2, §2.3.3, §2.3.5, §2.4.2, §4.4; Integrity and Security principle 9; PIPEDA principles 4.1.3 and 4.3; DAMA-DMBOK data sharing |
 
 This standard sets the data-specific steps of the third-party lifecycle. The enterprise third-party risk management framework still covers financial, operational and other risks.
 
@@ -28,7 +28,7 @@ Kept by Third-Party Risk Management, as part of the third-party inventory ([temp
 ## 3. Data due diligence
 Before contract and on the tier's cycle, Third-Party Risk Management collects evidence on:
 1. **Data in scope** and its classification, and whether the third party really needs it (minimise or de-identify where possible).
-2. **Security safeguards** matched to the classification: encryption in transit and at rest, access control and logging, separation from other clients' data, vulnerability management, independent assurance reports (for example SOC 2 Type II or ISO 27001), consistent with B-13 and STD-CLS-01.
+2. **Security safeguards** matched to the classification: encryption in transit and at rest, access control and logging, separation from other clients' data, vulnerability management, independent assurance reports (for example SOC 2 Type II or ISO 27001), consistent with OSFI Guideline B-13 and STD-CLS-01.
 3. **Locations** where data is stored, processed and accessed, including remote support and backups.
 4. **Subcontractors** that touch the data, their locations, and how the third party oversees them.
 5. **Incident handling**: how fast the third party will notify [Institution], and its own breach record.

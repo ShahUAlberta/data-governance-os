@@ -3,7 +3,7 @@ name: osfi-e21
 description: Use for OSFI Guideline E-21 (operational risk management and resilience) work in DGOS - section 4.7 data risk, data risk appetite and KRIs, critical operations and disruption tolerances, data incidents, or an E-21 gap check or catalogue change.
 ---
 
-# OSFI E-21 Operational Risk Management and Resilience, the DGOS way
+# OSFI Guideline E-21 Operational Risk Management and Resilience, the DGOS way
 
 E-21 is OSFI's guideline on operational risk management and operational resilience. DGOS maps only the parts that bear on **data**: section 4.7 (data risk management) in full, plus the governance, appetite, critical operations, tolerance and incident expectations that data risk inherits from sections 1 to 3. Business continuity, disaster recovery, crisis and change management (4.1 to 4.4) are operational risk programmes in their own right and stay out of scope unless data is the subject.
 
@@ -33,7 +33,7 @@ Work section by section through the 4.7 programme elements in [reference.md](ref
 - **Data risk** is defined across the whole lifecycle: collecting, storing, processing, using, sharing and disposing of data. Section 4.7 asks for a specific data risk framework with a strategy and a programme, aligned to the general operational risk expectations in section 2.
 - **Data that matters most**: data tied to critical operations, data used for decisions, personal information and proprietary data.
 - **Three lines**: business and central functions own the risk, risk and compliance challenge it, internal audit gives assurance.
-- E-21 points to B-13 for classification and protection detail, to B-10 for third parties, and to the Corporate Governance Guideline for board and appetite expectations. Use the `osfi-b10` skill for third-party data.
+- E-21 points to OSFI Guideline B-13 for classification and protection detail, to OSFI Guideline B-10 for third parties, and to the Corporate Governance Guideline for board and appetite expectations. Use the `osfi-b10` skill for third-party data.
 
 ## Pitfalls
 - The section 4 deadline (2025-09-01) is earlier than the full-guideline date; do not describe 4.7 as "coming".

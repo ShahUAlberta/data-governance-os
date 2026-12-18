@@ -5,14 +5,14 @@
 | Owner | Chief Data Officer, with the head of Model Risk Management for §5 and §6 |
 | Approver | Executive Risk Committee |
 | Status | Draft v0.1 (2026-12-17) |
-| Review cycle | Every 2 years, or on material regulatory change (for example a final E-23 FAQ or a new OSFI AI guideline) |
+| Review cycle | Every 2 years, or on material regulatory change (for example a final OSFI Guideline E-23 FAQ or a new OSFI AI guideline) |
 | Parent | POL-01; POL-02 §4 category 7 (inappropriate use) |
 | Standards | STD-AIM-01 Model Data; STD-AIM-02 AI Tool Data Use; uses STD-MDL-02 Minimum Lineage and Provenance (under POL-07) |
 | Controls | CTL-AIM-001 to CTL-AIM-006, CTL-MDL-002, CTL-CLS-002, CTL-SHR-001 |
-| Satisfies | OSFI E-23 data expectations (REQ-OSFI-E23-*), OSFI generative and agentic AI bulletin (REQ-OSFI-AI-BULLETIN-*) |
+| Satisfies | E-23 data expectations (REQ-OSFI-E23-*), OSFI generative and agentic AI bulletin (REQ-OSFI-AI-BULLETIN-*) |
 
 ## 1. Purpose
-Set the rules for data that feeds models and AI systems at [Institution], so that the data is fit for its use, traceable to approved sources, fair to the people it describes, monitored once in production, and not exposed through AI tools. This policy is the data half of model risk management: the enterprise model risk management (MRM) policy under OSFI E-23 stays the parent for model governance, and this policy adds the data rules it relies on.
+Set the rules for data that feeds models and AI systems at [Institution], so that the data is fit for its use, traceable to approved sources, fair to the people it describes, monitored once in production, and not exposed through AI tools. This policy is the data half of model risk management: the enterprise model risk management (MRM) policy under E-23 stays the parent for model governance, and this policy adds the data rules it relies on.
 
 ## 2. Scope
 - **Models:** every model in scope of the MRM policy, whatever its method (statistical, rules-based, machine learning, generative AI) and wherever it comes from (built in house, vendor, third party, foreign office). E-23 takes effect for all federally regulated financial institutions on 2027-05-01.
@@ -34,7 +34,7 @@ Set the rules for data that feeds models and AI systems at [Institution], so tha
 5. **Declared and controlled.** Cleansing, synthetic data and proxy data are allowed but never silent: each is documented, justified and approved.
 6. **Kept in bounds.** Sensitive data is used only in approved AI tools, within a classification ceiling, and AI agents see only the data their register entry allows.
 7. **Human accountability.** A named person is accountable for every material decision made with AI assistance, with a record of how the AI output was used.
-8. **Third parties included.** Vendor and third-party models and AI services meet the same data expectations, secured through contract (OSFI B-10).
+8. **Third parties included.** Vendor and third-party models and AI services meet the same data expectations, secured through contract (OSFI Guideline B-10).
 
 ## 5. Requirements
 5.1 Model owners complete a model data card (STD-AIM-01 §4) before a model is approved or materially changed. Model Risk challenges it as part of validation (CTL-AIM-001).

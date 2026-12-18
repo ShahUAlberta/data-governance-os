@@ -7,7 +7,7 @@ Where the Data Governance Office (DGO) sits shapes everything that follows. Ther
 | Option | DGO reports to | Strengths | Watch-outs | Fits |
 |---|---|---|---|---|
 | A. CDO in the business (1st line) | Chief Data / Digital Officer, under COO or CIO | Close to delivery; can fund and build tooling | Can't independently challenge itself; second-line oversight must sit elsewhere (Operational Risk) | Institutions investing heavily in data platforms |
-| B. Second-line oversight | CRO, via Operational Risk | Independence; natural fit with E-21 data risk oversight | Can drift into "policy police"; weaker at driving remediation | Smaller institutions; strongly compliance-driven programmes |
+| B. Second-line oversight | CRO, via Operational Risk | Independence; natural fit with OSFI Guideline E-21 data risk oversight | Can drift into "policy police"; weaker at driving remediation | Smaller institutions; strongly compliance-driven programmes |
 | C. Hybrid (recommended for most FIs) | CDO (1st line) runs the programme; ORM (2nd line) owns data risk oversight and challenge | Clear three-lines separation; delivery plus independent challenge | Needs a crisp RACI between CDO and ORM | Mid to large FIs, D-SIBs |
 
 ## Hybrid model RACI (option C)

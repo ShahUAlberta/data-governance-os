@@ -12,7 +12,7 @@ Two tracks share this playbook. **Track A, exposure:** sensitive data entered in
 - **Notification check (within 4 hours of confirming the incident).** Record each answer, with who decided, in the [incident report](../../../templates/data-incident-report.md):
   - Personal information involved? Hand to the Privacy Office and run [PB-PRV-01](PB-PRV-01-privacy-breach.md) in parallel.
   - Material technology or cyber incident (for example an agent compromise or a provider breach)? Engage Technology Risk and Compliance on the OSFI 24-hour report.
-  - A provider involved? Invoke the contract's notification terms and inform Third-Party Risk Management (B-10).
+  - A provider involved? Invoke the contract's notification terms and inform Third-Party Risk Management (OSFI Guideline B-10).
 
 ## 2. Contain
 **Track A**

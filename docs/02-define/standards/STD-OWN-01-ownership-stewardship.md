@@ -5,7 +5,8 @@
 | Parent policy | POL-01 §5.2 |
 | Approver | Data Owner Council |
 | Status | Draft v0.2 (revised 2026-12-06) |
-| Controls | CTL-OWN-001, CTL-OWN-002 |
+| Controls | CTL-OWN-001, CTL-OWN-002, CTL-OWN-003 |
+| Procedures | [PRC-OWN-01](../../01-establish/PRC-OWN-01-owner-appointment.md) (appointment and vacancy), [PRC-OWN-02](../../03-implement/PRC-OWN-02-domain-onboarding.md) (domain onboarding) |
 
 ## 1. Role definitions and minimum requirements
 
@@ -27,7 +28,7 @@
 4. Approve access and sharing for the domain's data where not delegated.
 5. Accept, or escalate, data risk for the domain.
 6. Attend the Data Owner Council, or delegate per its terms of reference.
-7. Identify which critical operations depend on the domain's critical data, and confirm the mapping at least annually (supports OSFI E-21 §3.1).
+7. Identify which critical operations depend on the domain's critical data, and confirm the mapping at least annually (supports OSFI Guideline E-21 §3.1).
 
 ## 3. Steward responsibilities
 1. Maintain definitions and metadata in the catalogue.

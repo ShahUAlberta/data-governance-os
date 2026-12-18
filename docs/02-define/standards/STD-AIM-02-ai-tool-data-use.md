@@ -9,7 +9,7 @@
 | Controls | CTL-AIM-005, CTL-CLS-002, CTL-AIM-006 |
 | Supports | REQ-OSFI-AI-BULLETIN-01 to -06 |
 
-This standard sets the data rules for generative AI tools, AI features in software, and AI agents. It draws on OSFI's generative and agentic AI technology risk bulletin (July 2026), which applies B-13, E-21, B-10, E-23 and the Corporate Governance Guideline to these technologies. Security controls themselves (identity, logging platforms, network blocking) belong to Information Security under B-13; this standard sets what they must achieve for data.
+This standard sets the data rules for generative AI tools, AI features in software, and AI agents. It draws on OSFI's generative and agentic AI technology risk bulletin (July 2026), which applies OSFI Guideline B-13, OSFI Guideline E-21, OSFI Guideline B-10, OSFI Guideline E-23 and the Corporate Governance Guideline to these technologies. Security controls themselves (identity, logging platforms, network blocking) belong to Information Security under B-13; this standard sets what they must achieve for data.
 
 ## 1. Scope
 Any use of an AI tool, service or agent by [Institution] staff, contractors or systems on [Institution] data, including AI built into vendor products. If a use is also a model under the MRM policy, STD-AIM-01 applies as well.

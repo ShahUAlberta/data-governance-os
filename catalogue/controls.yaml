@@ -102,7 +102,7 @@ controls:
     status: review
     test: "Reconcile the domain register (STD-MDL-01 §1) to the HR directory; confirm every critical domain has exactly one owner who signed acceptance and is still in role; confirm the Data Owner Council reviewed the register within the last 12 months."
     evidence: ["Data domain register", "Signed owner acceptances", "Council decision log entry for the annual register review"]
-    metrics: [MET-OWN-01]
+    metrics: [MET-OWN-01, MET-OWN-03]
     incident_types: [INC-OWN-01]
     satisfies: [REQ-OSFI-E21-4.7-02, REQ-PIPEDA-4.1-01, REQ-NISTCSF2-GVRR-01, REQ-OSFI-E21-1.2-01, REQ-OSFI-CG-II-02]
 
@@ -253,7 +253,7 @@ controls:
     test: "For a sample of in-scope models and registered AI uses, confirm each input data set has a lineage record meeting STD-MDL-02 s.3 (authoritative source, each hop and transformation, owner, refresh frequency, last verified date), that provenance is recorded for external, synthetic and proxy data, that every source is on the approved data source list, and that the record was verified within the required period."
     evidence: ["Lineage records", "Approved data source list", "Verification sign-offs"]
     metrics: [MET-MDL-02]
-    incident_types: [INC-AIM-01]
+    incident_types: [INC-AIM-01, INC-MDL-01]
     satisfies: [REQ-OSFI-E23-D-03, REQ-OSFI-AI-BULLETIN-01]
 
   - id: CTL-AIM-005
@@ -283,7 +283,7 @@ controls:
     test: "Confirm technical controls (blocking, data loss prevention or equivalent) stop Confidential and Restricted data reaching public or unapproved AI tools, and review the quarter's alerts and confirmed events. For a sample of AI agents, confirm each has its own non-human identity, access limited to the data sets in its register entry, time-limited credentials, activity logs kept, and an access recertification within STD-AIM-02 s.7 timelines."
     evidence: ["DLP or blocking configuration and alert log", "Agent identity and entitlement extracts", "Access recertification records"]
     metrics: [MET-CLS-02, MET-CLS-03]
-    incident_types: [INC-AIM-01, INC-PRV-01]
+    incident_types: [INC-AIM-01, INC-PRV-01, INC-CLS-01]
     satisfies: [REQ-OSFI-AI-BULLETIN-02, REQ-OSFI-AI-BULLETIN-05]
 
   - id: CTL-AIM-006
@@ -329,7 +329,7 @@ controls:
     test: "For every critical operation, confirm its domains and CDEs are recorded in the domain register and CDE inventory with maximum tolerable data loss and unavailability agreed by the operation owner, reviewed within the last 12 months. For a sample of operations, confirm a restore test in the last 12 months recovered the critical data with integrity checks passed and actual data loss and time inside the recorded tolerance; confirm any failure was recorded as a data risk and escalated under POL-02 s.6.4, and that scenario testing included a data loss or corruption scenario."
     evidence: ["Critical operations list with tolerances", "Domain register and CDE inventory extracts", "Restore test records", "Scenario test results", "Operational risk entries for gaps"]
     metrics: [MET-OPS-01, MET-OPS-02]
-    incident_types: []
+    incident_types: [INC-OPS-01]
     satisfies: [REQ-OSFI-E21-3.1-01, REQ-OSFI-E21-3.2-01, REQ-OSFI-E21-4.7-05, REQ-OSFI-B13-2.2-01, REQ-OSFI-B13-2.9-01, REQ-NISTCSF2-PRDS-11]
 
   - id: CTL-GOV-007
@@ -344,7 +344,7 @@ controls:
     test: "Sample data incidents from the quarter, including every S1, every S2 and every reportable incident. For each, confirm it was logged, rated and escalated within the STD-GOV-03 s.3 timelines; the notification check was completed and recorded with decider and time; any OSFI report was made within 24 hours of confirmation with updates until closure; it was recorded in the operational risk event system where required; and S1/S2 incidents had a post-incident review within 30 days of closure with actions tracked. Reconcile the data incident log to technology, cyber and privacy incident logs for the quarter to find data incidents that were not logged."
     evidence: ["Data incident log extract", "Incident reports with notification checks", "OSFI and other notices sent", "Operational risk event entries", "Post-incident reviews and action tracker"]
     metrics: [MET-GOV-08, MET-GOV-09]
-    incident_types: [INC-OWN-01, INC-DQ-01, INC-DQ-02, INC-PRV-01]
+    incident_types: [INC-OWN-01, INC-DQ-01, INC-DQ-02, INC-PRV-01, INC-OPS-01, INC-CLS-01, INC-CLS-02, INC-MDL-01, INC-RMD-01]
     satisfies: [REQ-OSFI-E21-4.7-06, REQ-OSFI-TCSIR-01, REQ-OSFI-E21-1.2-01]
 
   - id: CTL-PRV-001
@@ -384,13 +384,14 @@ controls:
     type: preventive
     policy: POL-01
     standard: STD-ARC-01
+    procedure: PRC-ARC-01
     owner_role: Chief Data Officer
     frequency: quarterly
     status: review
-    test: "From change management, select changes gone live in the quarter that added, moved, transformed or retired a CDE or changed a system a critical operation's data depends on. For a sample, confirm data architecture sign-off before go-live against STD-ARC-01 principles A1 to A9, that the CDE inventory and domain register were updated, and that any gap was fixed or accepted as a time-bound exception with a risk ID. Report changes without sign-off to the council."
-    evidence: ["Change records with sign-off", "CDE inventory change history", "Exception register"]
-    metrics: [MET-ARC-01]
-    incident_types: []
+    test: "From change management, select changes gone live in the quarter that added, moved, transformed or retired a CDE or changed a system a critical operation's data depends on. For a sample, confirm data architecture sign-off before go-live against STD-ARC-01 principles A1 to A9, that the CDE inventory and domain register were updated, and that any gap was fixed or accepted as a time-bound exception with a risk ID. Confirm each sampled change had a data impact assessment under PRC-ARC-01 before design sign-off. Report changes without sign-off to the council, and review data incidents caused by recent changes (MET-ARC-02)."
+    evidence: ["Change records with sign-off", "Data impact assessments", "CDE inventory change history", "Exception register"]
+    metrics: [MET-ARC-01, MET-ARC-02]
+    incident_types: [INC-MDL-01, INC-OPS-01]
     satisfies: [REQ-OSFI-E21-4.7-08, REQ-BCBS239-P4-01, REQ-BCBS239-P2-01]
 
   - id: CTL-CLS-001
@@ -405,7 +406,7 @@ controls:
     test: "Confirm every active CDE in the inventory has a classification under STD-CLS-01 s.2 (or a mapped institutional scheme), and that CDEs with personal information are at least Confidential. For a sample of Confidential and Restricted CDEs, confirm the latest access review of the system of record was within the required period and that access matches the STD-CLS-01 s.3 handling rule for the level."
     evidence: ["CDE inventory extract", "Access review records", "Encryption configuration evidence for Restricted CDEs"]
     metrics: [MET-CLS-01]
-    incident_types: [INC-PRV-01]
+    incident_types: [INC-PRV-01, INC-CLS-02]
     satisfies: [REQ-OSFI-E21-4.7-09, REQ-PIPEDA-4.7-01]
 
   - id: CTL-MDL-003
@@ -420,7 +421,7 @@ controls:
     test: "For a sample of critical reports in the report inventory (STD-RPT-01 s.2), confirm every CDE feeding the report has a glossary term with an approved definition, technical metadata linked to its physical location, and an attribute-level lineage record from authoritative source to report line meeting STD-MDL-03 s.4, verified within the required period. Trace one figure per report end to end and confirm the lineage matches the run."
     evidence: ["Business glossary extract", "Lineage records and verification sign-offs", "End-to-end trace workpapers"]
     metrics: [MET-MDL-03, MET-MDL-04]
-    incident_types: [INC-DQ-02]
+    incident_types: [INC-DQ-02, INC-MDL-01]
     satisfies: [REQ-BCBS239-P2-02, REQ-BCBS239-P3-02, REQ-OSFI-E21-4.7-08, REQ-DMBOK-MD-01]
 
   - id: CTL-RPT-001
@@ -494,7 +495,7 @@ controls:
     test: "For each master data domain and critical reference data set in POL-10 s.4, confirm a golden source and owner are designated, that a sample of reference data changes was approved before taking effect and distributed to consuming systems, and that duplicate and unmatched master records are measured against thresholds with breaches remediated."
     evidence: ["Master and reference data register", "Change approval records", "Match and duplicate reports"]
     metrics: [MET-RMD-01, MET-RMD-02]
-    incident_types: [INC-DQ-01]
+    incident_types: [INC-DQ-01, INC-RMD-01]
     satisfies: [REQ-DMBOK-RMD-01, REQ-BCBS239-P2-02]
 
   - id: CTL-PRV-002
@@ -584,7 +585,7 @@ controls:
     test: "Reconcile the data store register (databases, file shares, collaboration sites, cloud storage) to the technology asset inventory and confirm each store has an owner and a classification (STD-CLS-01 s.4). Confirm discovery scans ran on the STD-CLS-01 s.5 schedule, that findings (for example Restricted data in an Internal store) were triaged, and that open findings past target were escalated. Confirm the classification considered foreign interference exposure for Restricted data."
     evidence: ["Data store register", "Discovery scan reports and finding tracker", "Classification records"]
     metrics: [MET-CLS-04, MET-CLS-05]
-    incident_types: [INC-PRV-01]
+    incident_types: [INC-PRV-01, INC-CLS-02]
     satisfies: [REQ-OSFI-B13-3.1.4-01, REQ-OSFI-IS-8-01, REQ-OSFI-E21-4.7-09]
 
   - id: CTL-CLS-004
@@ -599,7 +600,7 @@ controls:
     test: "For a sample of Confidential and Restricted data stores and transfer channels, confirm encryption at rest and in transit as STD-CLS-01 s.3 requires, keys held in the approved key management service with rotation and access logged, and data loss prevention rules covering the channels that level allows. Confirm Information Security reviewed cryptographic standards in the last 12 months."
     evidence: ["Encryption configuration evidence", "Key management records", "DLP policy and coverage report", "Cryptographic standard review"]
     metrics: [MET-CLS-06]
-    incident_types: [INC-PRV-01]
+    incident_types: [INC-PRV-01, INC-CLS-01]
     satisfies: [REQ-OSFI-B13-3.2.2-01, REQ-OSFI-B13-3.2.5-01, REQ-NISTCSF2-PRDS-01, REQ-PIPEDA-4.7-01]
 
   - id: CTL-CLS-005
@@ -614,7 +615,7 @@ controls:
     test: "For a sample of Restricted data stores, confirm everyone with access meets the STD-CLS-01 s.6 personnel requirements (role, screening level), access was approved by the data owner and recertified on time, and monitoring rules for unusual access are active. Review the quarter's unauthorised access alerts and confirm each was triaged within target and escalated where confirmed (STD-GOV-03; OSFI to be informed immediately for suspected foreign interference)."
     evidence: ["Access lists and screening records", "Recertification records", "Access monitoring alerts and triage log"]
     metrics: [MET-CLS-07]
-    incident_types: [INC-PRV-01]
+    incident_types: [INC-PRV-01, INC-CLS-01]
     satisfies: [REQ-OSFI-IS-8-02]
 
   - id: CTL-RET-001
@@ -797,3 +798,68 @@ controls:
     metrics: [MET-GOV-15, MET-GOV-16, MET-GOV-17]
     incident_types: [INC-OWN-01]
     satisfies: [REQ-OSFI-IS-2-01]
+
+  # v1.1 (2026-12-18): operating procedures (owner appointment, domain onboarding, issues, exceptions, change control)
+  # and control self-assessment.
+  - id: CTL-OWN-003
+    title: Critical data domains onboarded through the domain onboarding procedure, each with a signed handover to business as usual
+    domain: OWN
+    type: directive
+    policy: POL-01
+    standard: STD-OWN-01
+    procedure: PRC-OWN-02
+    owner_role: Head of Data Governance
+    frequency: quarterly
+    status: review
+    test: "From the domain register, take every critical domain due for onboarding in the plan approved by the Data Owner Council. For a sample of domains marked onboarded, confirm the onboarding checklist (PRC-OWN-02) is complete: owner acceptance signed, stewards named, CDEs identified and in the inventory, definitions approved, lineage to the minimum standard for critical report and model CDEs, DQ rules and thresholds live, classification set, data risks assessed, and a handover note signed by the owner and the DGO. Confirm domains behind plan were reported to the Council."
+    evidence: ["Domain register", "Onboarding plan and Council approval", "Completed onboarding checklists", "Signed handover notes"]
+    metrics: [MET-OWN-04]
+    incident_types: [INC-OWN-01]
+    satisfies: [REQ-OSFI-E21-4.7-02, REQ-OSFI-E21-4.7-04, REQ-DMBOK-DG-01]
+
+  - id: CTL-GOV-012
+    title: Data issues from every source logged in one issue log, rated, owned and closed within target, with closure validated
+    domain: GOV
+    type: corrective
+    policy: POL-01
+    standard: STD-GOV-01
+    procedure: PRC-GOV-02
+    owner_role: Head of Data Governance
+    frequency: monthly
+    status: review
+    test: "Reconcile the data issue log (PRC-GOV-02) to its sources for the period: DQ breaches past their triage time (STD-DQ-01 s.4), control self-assessment and second-line testing results rated other than Effective, internal audit and regulator findings on data, and closed incidents with follow-up actions. Confirm each has a log entry with rating, owner, action plan and due date. For a sample of closed issues, confirm closure evidence was validated by someone other than the action owner (the DGO for high and critical issues). Confirm overdue high and critical issues were reported to the Data Owner Council and any due date was moved only with the approval PRC-GOV-02 requires."
+    evidence: ["Data issue log", "Source extracts (DQ, testing, audit, regulator findings)", "Closure validation records", "Council reports"]
+    metrics: [MET-GOV-18, MET-GOV-19]
+    incident_types: [INC-DQ-01]
+    satisfies: [REQ-OSFI-E21-4.7-03, REQ-OSFI-E21-4.7-01, REQ-DMBOK-DQ-01]
+
+  - id: CTL-GOV-013
+    title: Exceptions to data policies and standards approved at the right level, time-bound, covered by compensating controls and tracked to expiry
+    domain: GOV
+    type: directive
+    policy: POL-01
+    standard: STD-GOV-01
+    procedure: PRC-GOV-03
+    owner_role: Head of Data Governance
+    frequency: quarterly
+    status: review
+    test: "From the exception register (PRC-GOV-03), confirm for every exception open in the period: a risk assessment, approval by the data owner and the CDO (or the Executive Risk Committee when beyond appetite) as STD-GOV-01 s.3 requires, an expiry no more than 12 months from approval, compensating controls named and checked, and a remediation plan. Confirm expired exceptions were closed, renewed with fresh approval, or escalated, and that the register was reported to the Data Owner Council. Sample known non-compliance (control self-assessment, audit findings) and confirm it is either an approved exception or an open issue."
+    evidence: ["Exception register", "Exception requests and approvals", "Compensating control checks", "Council reports"]
+    metrics: [MET-GOV-20, MET-GOV-21]
+    incident_types: [INC-OWN-01]
+    satisfies: [REQ-OSFI-E21-4.7-04, REQ-NISTPF-GVPO-01, REQ-DMBOK-DG-01]
+
+  - id: CTL-GOV-014
+    title: Control owners complete a self-assessment of their controls each cycle, and the second line challenges a sample
+    domain: GOV
+    type: detective
+    policy: POL-01
+    standard: STD-GOV-01
+    owner_role: Head of Data Governance
+    frequency: semi-annual
+    status: review
+    test: "Confirm the control self-assessment workbook (docs/generated/control-self-assessment.csv) was completed for the period for every control in scope, with design and operating ratings, evidence references and first-line sign-off. Confirm every rating other than Effective has an issue in the data issue log. Confirm Operational Risk reviewed a risk-based sample (every control rated Effective whose metric was red, plus at least 10% of the rest), recorded its own rating, and that disagreements were resolved and reported to the Data Owner Council."
+    evidence: ["Completed control self-assessment workbook", "Second-line sample and ratings", "Data issue log", "Council report"]
+    metrics: [MET-GOV-22, MET-GOV-23]
+    incident_types: [INC-OWN-01]
+    satisfies: [REQ-OSFI-E21-1.2-01, REQ-NISTCSF2-GVOV-01]

@@ -29,7 +29,7 @@ Paraphrased from the pre-published text and commentary; expect changes in the fi
 ## Switch-on checklist (when final regulations are published)
 1. Re-check the final regulations and Bank of Canada guidelines; record dates in `catalogue/frameworks.yaml` (`CDBA`), set `applicable: true`.
 2. Add `REQ-CDBA-` requirements for the provider duties that apply to [Institution] (sharing, authentication, records, history, breach reporting, service levels).
-3. Map them to CTL-SHR-007 and new controls where needed (for example interface availability under B-13), with metrics.
+3. Map them to CTL-SHR-007 and new controls where needed (for example interface availability under OSFI Guideline B-13), with metrics.
 4. Add the record classes and periods to the retention schedule, and check RC-CUS-001 (consent records, now 2 years after the relationship ends) against the five-year consent record duty.
 5. Update this note, the CHANGELOG and the project log.
 

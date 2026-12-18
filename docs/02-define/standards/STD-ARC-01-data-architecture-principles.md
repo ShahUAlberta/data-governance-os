@@ -30,6 +30,7 @@ This standard sets the principles that systems holding or moving critical data m
 2. Sign-off checks the change against A1 to A9, and confirms the CDE inventory and domain register are updated. The reviewer is a data architect (or the DGO, in the baseline tier where no data architect role exists) and the data owner.
 3. Gaps are either fixed before go-live or accepted as a time-bound exception under POL-01 §6, recorded with a risk ID.
 4. Change management records the sign-off; changes without it are reported to the Data Owner Council.
+5. [PRC-ARC-01](../../04-operate/PRC-ARC-01-data-change-control.md) sets the steps: a data impact assessment at initiation (G1) and this sign-off before go-live (G2).
 
 ## 3. Testing and metrics
-- CTL-ARC-001 samples changes that touched CDEs or critical operations' data and checks for sign-off against the principles (MET-ARC-01).
+- CTL-ARC-001 samples changes that touched CDEs or critical operations' data and checks for sign-off against the principles (MET-ARC-01), and tracks data incidents caused by recent changes (MET-ARC-02).

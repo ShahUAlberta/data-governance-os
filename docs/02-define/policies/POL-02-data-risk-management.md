@@ -23,7 +23,7 @@ This policy does not replace the enterprise operational risk policy. It adds the
 - **Data risk:** the risk of loss or harm (financial, customer, regulatory, operational or reputational) from data that is inaccurate, incomplete, late, unavailable, lost, corrupted, disclosed, misused or kept too long, at any point in its lifecycle.
 - **Data risk appetite:** the amount and type of data risk [Institution] is willing to accept to meet its objectives, set within the enterprise risk appetite framework.
 - **Key risk indicator (KRI):** a metric in `catalogue/metrics.yaml` with thresholds, used to show whether data risk is within appetite. Amber is the early warning trigger; red means outside appetite.
-- **Critical operation** and **disruption tolerance:** as defined in the institution's operational resilience framework under OSFI E-21.
+- **Critical operation** and **disruption tolerance:** as defined in the institution's operational resilience framework under OSFI Guideline E-21.
 
 ## 4. Data risk categories
 Every data risk assessment and the appetite statement use these categories. Each maps to an operational risk taxonomy entry chosen by Operational Risk.

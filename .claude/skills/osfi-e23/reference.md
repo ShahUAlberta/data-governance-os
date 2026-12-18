@@ -1,4 +1,4 @@
-# E-23 section map (paraphrased)
+# OSFI Guideline E-23 section map (paraphrased)
 
 A navigation aid, not the guideline. Summaries are DGOS's own paraphrase; read OSFI's text (URL in `catalogue/frameworks.yaml`, entry `OSFI-E23`) before relying on any point. Coverage is as of 2026-12-17; confirm with `python tools/dgos.py trace OSFI-E23`. `validate` fails if an ID here stops existing.
 
@@ -34,7 +34,7 @@ Scope key: **Mapped** = DGOS requirement and control exist. **Data side only** =
 | D.2 Model development (P3.3) | Repeatable development standards, including documentation of how development data is created, accessed and maintained, methodology and data selection guidance, explainability, selection and monitoring criteria. | Mapped for data: REQ-OSFI-E23-D-05 (CTL-AIM-002, model data card) |
 | D.2 Model review (P3.4) | Independent review of soundness and performance, scaled to rating; triggered by new models, changes, performance breaches, significant data changes and periodic schedule; covers data quality and third-party components including data and libraries. | Data side only: significant data change trigger in REQ-OSFI-E23-D-05; review independence out of scope |
 | D.2 Model approval | Decide suitability for production and affirm rating and residual risk; approval with known limits needs mitigants or justification. | Out of scope |
-| D.2 Model deployment (P3.5) | Controlled move to production: collaboration, development-production data consistency, production testing, documented procedures, related risk assessments (B-13, E-21), explainability communicated. | Mapped for data: REQ-OSFI-E23-D-06 (CTL-AIM-003) |
+| D.2 Model deployment (P3.5) | Controlled move to production: collaboration, development-production data consistency, production testing, documented procedures, related risk assessments (OSFI Guideline B-13, OSFI Guideline E-21), explainability communicated. | Mapped for data: REQ-OSFI-E23-D-06 (CTL-AIM-003) |
 | D.2 Model monitoring (P3.6) | Standards by rating and type, quantitative and qualitative criteria, tracking changes in performance, usage, input data and dependencies, breach thresholds, contingency for failure, AI-specific drift and autonomy handling, prompt escalation. | Mapped for data: REQ-OSFI-E23-D-07 (CTL-AIM-003); incidents INC-AIM-01, PB-AIM-01 |
 | D.2 Model decommission | Disciplined retirement: tell stakeholders, keep the model and documents for a set period, handle vendor model specifics, watch downstream effects. | Out of scope; retention of model records can follow STD-RET-01 |
 

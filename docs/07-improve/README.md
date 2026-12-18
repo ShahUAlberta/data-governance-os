@@ -20,7 +20,7 @@ All improvement actions go in one [improvement backlog](../../templates/improvem
 ## Horizon watch (as of 2026-12-17)
 | Item | Status | Impact |
 |---|---|---|
-| OSFI E-23 Model Risk Management | Effective May 1, 2027 (re-checked 2026-12-17) | Model data controls CTL-AIM-001 to CTL-AIM-004, CTL-MDL-002, CTL-SHR-001 (v0.4); run the self-check on them before the effective date |
+| OSFI Guideline E-23 Model Risk Management | Effective May 1, 2027 (re-checked 2026-12-17) | Model data controls CTL-AIM-001 to CTL-AIM-004, CTL-MDL-002, CTL-SHR-001 (v0.4); run the self-check on them before the effective date |
 | Bill C-36 Protecting Privacy and Consumer Data Act | Second reading (re-checked 2026-12-17) | Would replace PIPEDA Part 1; new Commission; cross-border transfer assessment. Delta table: [frameworks/bill-c36-delta.md](../../frameworks/bill-c36-delta.md) |
 | OSFI Credit Risk Management guideline | Draft expected Feb 2027 | Credit data requirements |
 | Consumer-Driven Banking Regulations | Proposed (Canada Gazette Part I, 2026-06-27); not final (re-checked 2026-12-17) | Switch-on checklist in [frameworks/consumer-driven-banking.md](../../frameworks/consumer-driven-banking.md); CTL-SHR-007 dormant |

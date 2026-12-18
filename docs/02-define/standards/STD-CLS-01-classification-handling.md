@@ -43,7 +43,7 @@ Rules:
 Information Security reviews cryptographic standards (algorithms, key lengths, key rotation) at least annually and plans for retiring weak algorithms.
 
 ## 4. Data store register
-The DGO keeps a register of data stores (databases, file shares, collaboration sites, cloud storage buckets, data platforms) with: owner, custodian, highest classification permitted, highest classification held, location, and the record classes it holds (STD-RET-01). It reconciles to the technology asset inventory (B-13 §2.2) at least quarterly.
+The DGO keeps a register of data stores (databases, file shares, collaboration sites, cloud storage buckets, data platforms) with: owner, custodian, highest classification permitted, highest classification held, location, and the record classes it holds (STD-RET-01). It reconciles to the technology asset inventory (OSFI Guideline B-13 §2.2) at least quarterly.
 
 ## 5. Discovery scans
 5.1 Information Security runs discovery scans for Restricted and Confidential patterns (for example government identifiers, card numbers, account numbers with names, credentials) on file shares, collaboration tools, email archives and cloud storage at least quarterly (enhanced: continuously).

@@ -6,7 +6,8 @@
 | Approver | Data Owner Council (endorsed), Executive Risk Committee (decision rights in §3, because they delegate its authority) |
 | Status | Draft v0.1 (2026-12-15) |
 | Review cycle | Annual, or when the operating model changes |
-| Controls | CTL-GOV-001, CTL-GOV-002, CTL-GOV-004 |
+| Controls | CTL-GOV-001, CTL-GOV-002, CTL-GOV-004, CTL-GOV-012, CTL-GOV-013, CTL-GOV-014 |
+| Procedures | [PRC-GOV-01](../../07-improve/PRC-GOV-01-regulatory-change.md), [PRC-GOV-02](../../04-operate/PRC-GOV-02-data-issue-management.md) (issues), [PRC-GOV-03](../../04-operate/PRC-GOV-03-policy-exceptions.md) (exceptions) |
 | Supports | REQ-OSFI-E21-1.2-01, REQ-OSFI-CG-II-01, REQ-OSFI-CG-II-02, REQ-BCBS239-P1-01, REQ-DMBOK-DG-01 |
 
 This standard sets the minimum requirements for the bodies that make data governance decisions, what each body may decide, and how decisions are recorded and escalated. The operating model choice behind it is recorded in the [operating model decision record](../../01-establish/operating-model-decision-record.md). How to stand up the council is in [data-owner-council.md](../../01-establish/data-owner-council.md).

@@ -83,7 +83,7 @@ Conventions for references that the validator does not force to agree:
 | Line | Role in data governance |
 |---|---|
 | 1st line: business and technology | Data owners (accountable), data stewards (operate), data custodians (technical) |
-| 2nd line: oversight | Data Governance Office (framework owner), Operational Risk (data risk oversight per E-21), Privacy Office, Information Security |
+| 2nd line: oversight | Data Governance Office (framework owner), Operational Risk (data risk oversight per OSFI Guideline E-21), Privacy Office, Information Security |
 | 3rd line: internal audit | Independent assurance over the framework and its operation |
 
 Where the Data Governance Office sits is a deliberate design choice (CDO in 1st line vs. 2nd-line oversight). [docs/01-establish/operating-model.md](docs/01-establish/operating-model.md) sets out the options and trade-offs.

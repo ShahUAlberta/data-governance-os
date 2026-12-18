@@ -8,7 +8,8 @@
 | Operating model (placement, three lines, funding) | draft | [operating-model.md](operating-model.md) |
 | Operating model decision record (choice, second-line independence) | draft | [operating-model-decision-record.md](operating-model-decision-record.md) |
 | Governance bodies and decision rights | draft | [STD-GOV-01](../02-define/standards/STD-GOV-01-bodies-decision-rights.md) |
-| Data Owner Council | draft | [data-owner-council.md](data-owner-council.md) |
+| Data Owner Council | draft | [data-owner-council.md](data-owner-council.md); [agenda and minutes](../../templates/council-agenda.md), [decision log](../../templates/council-decision-log.csv) |
+| Owner appointment, acceptance and vacancy | draft | [PRC-OWN-01](PRC-OWN-01-owner-appointment.md), [acceptance form](../../templates/data-owner-acceptance.md) |
 | Roles and RACI (all roles, all lifecycle stages) | draft | [raci.md](raci.md); role definitions in [STD-OWN-01](../02-define/standards/STD-OWN-01-ownership-stewardship.md) |
 | Accountability map per senior leader (enhanced) | draft | [raci.md §5](raci.md#5-accountability-map-enhanced-tier), [template](../../templates/accountability-map.csv) |
 | Programme scorecard and funding note | draft | [scorecard](../generated/scorecard.md) (generated), [funding note](operating-model.md#funding-note) |

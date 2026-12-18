@@ -14,7 +14,7 @@ capabilities:
   - id: GOV
     name: Governance and operating model
     domains: [GOV]
-    documents: [POL-01, POL-02, STD-GOV-01, STD-GOV-02, STD-GOV-03, PRC-GOV-01]
+    documents: [POL-01, POL-02, STD-GOV-01, STD-GOV-02, STD-GOV-03, PRC-GOV-01, PRC-GOV-02, PRC-GOV-03]
     foundation: "Charter, operating model decision record and RACI approved; Data Owner Council constituted"
     target: 4
     comparable: "Data management strategy and business case; Data management programme and funding; Data governance"
@@ -35,7 +35,7 @@ capabilities:
   - id: OWN
     name: Ownership and stewardship
     domains: [OWN]
-    documents: [STD-OWN-01]
+    documents: [STD-OWN-01, PRC-OWN-01, PRC-OWN-02]
     foundation: "Domain register lists every critical data domain with a named owner"
     target: 4
     comparable: "Data governance"
@@ -105,7 +105,7 @@ capabilities:
   - id: ARC
     name: Architecture and design
     domains: [ARC]
-    documents: [STD-ARC-01]
+    documents: [STD-ARC-01, PRC-ARC-01]
     foundation: "Architecture principles approved and used in design review"
     target: 3
     comparable: "Data and technology architecture"

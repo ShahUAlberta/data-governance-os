@@ -46,7 +46,20 @@ Keep policies short (principles, accountabilities, mandatory outcomes) and put t
 | [STD-OWN-01](standards/STD-OWN-01-ownership-stewardship.md) | Data Ownership and Stewardship Standard | draft |
 | [STD-DQ-01](standards/STD-DQ-01-data-quality-cde.md) | Data Quality Standard for CDEs | draft |
 
-The full list with status is in [catalogue/policies.yaml](../../catalogue/policies.yaml).
+Procedures sit with the stage where they are used:
+
+| ID | Title | Stage |
+|---|---|---|
+| [PRC-OWN-01](../01-establish/PRC-OWN-01-owner-appointment.md) | Data Owner Appointment, Acceptance and Vacancy Procedure | 01 Establish |
+| [PRC-OPS-01](../03-implement/PRC-OPS-01-critical-operations-data-mapping.md) | Critical Operations Data Mapping Procedure | 03 Implement |
+| [PRC-OWN-02](../03-implement/PRC-OWN-02-domain-onboarding.md) | Domain Onboarding Procedure | 03 Implement |
+| [PRC-PRV-01](../03-implement/PRC-PRV-01-rrosh-assessment.md) | Real Risk of Significant Harm Assessment Procedure | 03 Implement |
+| [PRC-GOV-02](../04-operate/PRC-GOV-02-data-issue-management.md) | Data Issue Management Procedure | 04 Operate |
+| [PRC-GOV-03](../04-operate/PRC-GOV-03-policy-exceptions.md) | Policy and Standard Exception Procedure | 04 Operate |
+| [PRC-ARC-01](../04-operate/PRC-ARC-01-data-change-control.md) | Data Change Control Procedure | 04 Operate |
+| [PRC-GOV-01](../07-improve/PRC-GOV-01-regulatory-change.md) | Regulatory Change Procedure | 07 Improve |
+
+New documents start from the [policy, standard and procedure shells](../../templates/policy-shell.md). The full list with status is in [catalogue/policies.yaml](../../catalogue/policies.yaml).
 
 ## Policy lifecycle
 

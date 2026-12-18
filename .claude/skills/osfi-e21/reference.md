@@ -1,4 +1,4 @@
-# E-21 section map (paraphrased)
+# OSFI Guideline E-21 section map (paraphrased)
 
 A navigation aid, not the guideline. Summaries are DGOS's own paraphrase; read OSFI's text (URL in `catalogue/frameworks.yaml`, entry `OSFI-E21`) before relying on any point. Coverage is as of 2026-12-17; confirm with `python tools/dgos.py trace OSFI-E21`. `validate` fails if an ID here stops existing.
 
@@ -42,11 +42,11 @@ Scope key: **Mapped** = DGOS requirement and control exist. **Data side only** =
 | Section | What it expects | DGOS |
 |---|---|---|
 | 4.1 Business continuity | Business impact analysis, continuity plans (invocation, roles, backups for people, safety, recovery targets, communications), staff training and testing that includes long, simultaneous and third-party disruptions. | Out of scope |
-| 4.2 Disaster recovery | Plans with roles and invocation; failover and backup plans developed and tested for technology behind critical operations (detail in B-13). | Out of scope, except data restore in CTL-OPS-001 |
+| 4.2 Disaster recovery | Plans with roles and invocation; failover and backup plans developed and tested for technology behind critical operations (detail in OSFI Guideline B-13). | Out of scope, except data restore in CTL-OPS-001 |
 | 4.3 Crisis management | Crisis plan with escalation, invocation criteria and communication; lessons learned; regular testing. | Out of scope; data incidents escalate under STD-GOV-03 |
 | 4.4 Change management | Significant changes (products, acquisitions, markets, systems, process redesign) get project discipline, appetite review, tested fallback, pre-release testing and post-implementation metrics. | Data side only: architecture sign-off for changes touching CDEs (CTL-ARC-001) |
 | 4.5 Technology and cyber | Points to B-13. | See B-13 entries in `catalogue/requirements.yaml` |
-| 4.6 Third parties | Critical third parties can disrupt operations or lose or corrupt critical data; points to B-10. | See the `osfi-b10` skill |
+| 4.6 Third parties | Critical third parties can disrupt operations or lose or corrupt critical data; points to OSFI Guideline B-10. | See the `osfi-b10` skill |
 | 4.7 Data risk management | See the next table. | Mapped in full |
 
 ## 4.7 Data risk management, element by element

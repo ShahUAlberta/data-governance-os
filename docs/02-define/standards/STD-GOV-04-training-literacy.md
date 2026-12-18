@@ -9,7 +9,7 @@
 | Controls | CTL-GOV-008; CTL-OWN-002 (stewards); CTL-GOV-011 (culture and literacy measures) |
 | Supports | REQ-OSFI-E21-4.7-07, REQ-OSFI-E21-4.7-02, REQ-NISTCSF2-GVRR-01, REQ-OSFI-E23-B.1-01, REQ-OSFI-IS-2-01 |
 
-This standard sets who must be trained on data governance and data risk, what they learn, and by when. It gives E-21 §4.7's expectation of training for people who manage or oversee data a concrete shape. Steward training timing is set in STD-OWN-01 and repeated here so there is one view.
+This standard sets who must be trained on data governance and data risk, what they learn, and by when. It gives OSFI Guideline E-21 §4.7's expectation of training for people who manage or oversee data a concrete shape. Steward training timing is set in STD-OWN-01 and repeated here so there is one view.
 
 ## 1. Curriculum by role
 

@@ -167,7 +167,9 @@ def export(c, outdir: str | None = None) -> int:
     for name, cols in TABLES.items():
         sheet(name.capitalize(), cols, _table_rows(c, name))
     for title, fname in (("Crosswalk", "crosswalk.csv"), ("Scorecard", "scorecard.csv"),
-                         ("Maturity assessment", "maturity-assessment.csv"), ("Self-check", "maturity-selfcheck.csv")):
+                         ("Maturity assessment", "maturity-assessment.csv"), ("Self-check", "maturity-selfcheck.csv"),
+                         ("Governance calendar", "governance-calendar.csv"),
+                         ("Control self-assessment", "control-self-assessment.csv")):
         cols, rows = _generated_csv(fname)
         if cols:
             sheet(title, cols, rows)

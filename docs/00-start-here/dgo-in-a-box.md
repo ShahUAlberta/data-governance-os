@@ -47,7 +47,7 @@ A practical route for a new Data Governance Office (DGO) at a Canadian federally
 
 ## Months 6 to 12: scale and prove
 1. Roll the pilot pattern out to all critical domains.
-2. Bring in the standards that matter most for your risk profile: privacy (POL-05), third parties (POL-08), models and AI (POL-09; E-23 applies from 2027-05-01), risk data aggregation and reporting (STD-RPT-01).
+2. Bring in the standards that matter most for your risk profile: privacy (POL-05), third parties (POL-08), models and AI (POL-09; OSFI Guideline E-23 applies from 2027-05-01), risk data aggregation and reporting (STD-RPT-01).
 3. First-line control self-assessment on the controls in scope, then second-line testing on a risk-based rotation (05 Monitor).
 4. Run the full [maturity assessment](../07-improve/maturity-model.md) with second-line challenge; agree targets with the Executive Risk Committee; put the gaps in the backlog.
 
