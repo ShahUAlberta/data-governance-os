@@ -7,6 +7,7 @@ Usage:
   python tools/dgos.py scorecard    # regenerate docs/generated/scorecard.md and .csv
   python tools/dgos.py selfcheck    # regenerate docs/generated/maturity-selfcheck.md and .csv
   python tools/dgos.py maturity     # regenerate docs/generated/maturity-assessment.md and .csv (full workbook)
+                                    # and docs/generated/maturity-tool.html (browser self-assessment)
   python tools/dgos.py horizon      # regenerate docs/generated/regulatory-horizon.md (framework review dates)
   python tools/dgos.py policypack   # regenerate docs/generated/policy-pack.md (policy pack index)
   python tools/dgos.py calendar     # regenerate docs/generated/governance-calendar.md and .csv
@@ -590,6 +591,7 @@ def maturity(c) -> None:
                 out.append(f"| {r['criterion_id']} | {r['level']} | {r['criterion']} | {r['evidence_to_look_for']} |")
     (GEN / "maturity-assessment.md").write_text("\n".join(out) + "\n", encoding="utf-8")
     print(f"Wrote {GEN.relative_to(ROOT)}/maturity-assessment.md and maturity-assessment.csv ({len(rows)} criteria)")
+    dgos_toolkit.maturity_tool(c, rows, GEN)
 
 
 def assess(c, path: str) -> int:

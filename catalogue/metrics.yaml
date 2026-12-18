@@ -740,3 +740,23 @@ metrics:
     thresholds: {green: "<=10%", amber: "<=20%", red: ">20%"}
     cadence: quarterly
     audience: Data Owner Council
+
+  # v1.2 (2026-12-18)
+  - id: MET-RPT-05
+    name: Climate exposure on reported (not proxied) data
+    kind: KPI
+    formula: "Gross exposure in scope of financed emissions and physical risk metrics whose figures use counterparty-reported or measured data / total gross exposure in scope"
+    target: "Rising each year, to a level the CRO sets"
+    thresholds: {green: ">=prior year", amber: "<prior year by up to 5 points", red: "<prior year by more than 5 points"}
+    cadence: annual
+    audience: Executive Risk Committee
+
+  - id: MET-RPT-06
+    name: Climate disclosure figures traced to source
+    kind: KPI
+    formula: "Disclosed climate figures in the sample traced to source with no unexplained difference / disclosed climate figures sampled"
+    target: "100%"
+    thresholds: {green: "100%", amber: ">=95%", red: "<95%"}
+    cadence: annual
+    audience: Executive Risk Committee
+

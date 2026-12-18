@@ -16,13 +16,12 @@ Revised 2026-12-06 after roadmap validation research and a piece-by-piece review
 | v0.8 ✅ | Third parties, sharing and open banking | POL-08; OSFI Guideline B-10 requirements (contract data provisions, records in Canada, subcontracting, exit and data return); data sharing agreement template; consumer-driven banking consent and records (switch on when final regulations set start dates) | B-10 (amended 2026-11); Consumer-Driven Banking regulations pending | Baseline: contract clauses. Enhanced: concentration and subcontractor data mapping |
 | v0.9 ✅ | Maturity and improvement | Full maturity model and assessment workbook (names DCAM components for orientation only; no alignment claimed); regulatory change procedure using `review_by`; culture and literacy measures | n/a | Baseline: short self-check (from v0.2). Enhanced: full assessment with evidence |
 | v1.0 ✅ | Usable toolkit | Generated policy pack; starter dashboard; web site (GitHub Pages); "DGO in a box" guide; Excel, CSV and Word exports | n/a | n/a |
-| v1.1 ✅ | Operating procedures | Owner appointment and vacancy (PRC-OWN-01); domain onboarding (PRC-OWN-02); data issue management (PRC-GOV-02); policy exceptions (PRC-GOV-03); data change control (PRC-ARC-01); generated governance calendar and control self-assessment workbook; policy shells, council agenda and decision log templates; five more incident types and playbooks (critical operation data loss, unauthorised access, misclassification, lineage break, master data); OSFI guideline naming sweep | OSFI Guideline E-21 §4.7 (issues, change, accountability) | Baseline: manual gates and logs. Enhanced: change-tool automation, HR-triggered vacancy alerts, standing onboarding team |
+| v1.1 ✅ | Operating procedures | Owner appointment and vacancy (PRC-OWN-01); domain onboarding (PRC-OWN-02); data issue management (PRC-GOV-02); policy exceptions (PRC-GOV-03); data change control (PRC-ARC-01); generated governance calendar and control self-assessment workbook; policy shells, council agenda and decision log templates; five more incident types and playbooks (critical operation data loss, unauthorised access, misclassification, lineage break, master data); OSFI guideline naming sweep | E-21 §4.7 (issues, change, accountability) | Baseline: manual gates and logs. Enhanced: change-tool automation, HR-triggered vacancy alerts, standing onboarding team |
+
+| v1.2 ✅ | Packs and mappings | Alberta PIPA jurisdiction pack (8 requirements, off by default); OSFI Guideline B-15 climate risk and disclosure data (STD-RPT-01 §9, CTL-RPT-005); mappings to ISO/IEC 42001, ISO/IEC 27701:2025, CDMC key controls and ISO 8000 (by clause or control name only); browser maturity self-assessment | B-15 (in force, phased disclosure); Alberta PIPA (reform consulted 2026) | Baseline: switch on the packs that apply. Enhanced: B-15 climate data, management system mappings |
 
 ## Ideas backlog
 
-- Alberta jurisdiction pack, scoped to provincially regulated private-sector institutions (not ATB Financial, which falls under ATIA).
-- Mappings: ISO/IEC 42001 (with v0.4), ISO/IEC 27701:2025, CDMC (by capability name), ISO 8000 (with the DQ standard).
-- Climate data quality guideline (OSFI Guideline B-15), enhanced tier.
-- Maturity self-assessment web tool.
+Empty after v1.2. New ideas go through PRC-GOV-01 (regulatory items) or the improvement backlog.
 
 Dropped on 2026-12-06: Ontario pack (unless a target institution needs it) and ISO/IEC 38505 mapping.

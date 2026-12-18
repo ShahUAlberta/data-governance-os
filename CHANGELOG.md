@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.2.0 (2026-12-18)
+Packs and mappings: the ideas backlog. Requirements 97 → 108, controls 57 → 58, metrics 82 → 84; framework entries 17 → 22.
+- Alberta jurisdiction pack (`frameworks/alberta-pack.md`): eight REQ-ABPIPA- requirements (compliance designate and policies, service providers outside Canada, 45-day access, accuracy, security, notice to the Commissioner, notice to individuals, retention), mapped to existing privacy, classification, DQ and retention controls. `AB-PIPA` stays `applicable: false` until an institution switches it on; the pack lists the playbook and register changes to make then. Breach duties checked against OIPC Alberta guidance (April 2024) and section numbers against the King's Printer consolidation; reform consultation tracked, no bill. OSFI Guideline B-15 is `applicable: true` by default because it applies to every bank and federally regulated insurer, DGOS's core audience; its controls sit in the enhanced tier.
+- OSFI Guideline B-15 climate data: register entry `OSFI-B15` (in force, phased disclosure); three requirements on climate data, aggregation and disclosure data; STD-RPT-01 §9; CTL-RPT-005 with MET-RPT-05 (exposure on reported, not proxied, data) and MET-RPT-06 (disclosed figures traced to source).
+- Mappings (register entries with `applicable: false`, no requirements, no text reproduced): ISO/IEC 42001:2023 (Annex A areas), ISO/IEC 27701:2025 (by topic), CDMC (14 key controls by name; cost metrics out of scope), ISO 8000 (by part).
+- Browser maturity self-assessment: `dgos.py maturity` also writes `docs/generated/maturity-tool.html`, a single page that scores capabilities as you answer (same rule as `assess`), keeps answers in the browser, and imports or exports the workbook CSV.
+- Horizon watch adds Alberta PIPA reform and the deferred B-15 AUM emissions disclosure. Ideas backlog now empty.
+
 ## v1.1.0 (2026-12-18)
 Operating procedures: the Implement, Operate and Monitor stages now have the procedures and templates the README promised. Requirements unchanged (97); controls 53 → 57, metrics 73 → 82, incident types 7 → 12.
 - Procedures: PRC-OWN-01 data owner appointment, acceptance and vacancy (was planned); PRC-OWN-02 domain onboarding (11 steps from kick-off to signed handover); PRC-GOV-02 data issue management (one log for every source, rating, due-date change approval, independent closure validation); PRC-GOV-03 policy and standard exceptions (no exceptions to legal obligations, 12-month limit, quarterly compensating control checks, second renewal to the ERC); PRC-ARC-01 data change control (data impact assessment at initiation, data sign-off before go-live, emergency changes, post-change incident tagging).

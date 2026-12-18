@@ -4,7 +4,7 @@
 
 DGOS takes a data governance specialist from *"we've been asked to start a data governance office"* to *"we run a measured, audit-ready programme that improves every quarter"*. Each policy statement traces down to the control that implements it, the metric that shows it works, the incident it prevents, and the playbook for when it fails. It also traces up to the regulatory or industry requirement it satisfies.
 
-> Status: **v1.1 (2026-12-18), operating procedures.** All seven lifecycle stages, 17 framework entries, 97 requirements, 57 controls, 82 metrics and 12 incident types, with domain onboarding, issue, exception and change control procedures, a generated governance calendar and control self-assessment, exports, a starter dashboard and a web site build. See [ROADMAP.md](ROADMAP.md) and [CHANGELOG.md](CHANGELOG.md).
+> Status: **v1.2 (2026-12-18), packs and mappings.** All seven lifecycle stages, 22 framework entries, 108 requirements, 58 controls, 84 metrics and 12 incident types, with operating procedures, an Alberta jurisdiction pack, OSFI Guideline B-15 climate data, ISO and CDMC mappings, a browser maturity self-assessment, exports, a starter dashboard and a web site build. See [ROADMAP.md](ROADMAP.md) and [CHANGELOG.md](CHANGELOG.md).
 
 ---
 
@@ -76,9 +76,11 @@ Run `python tools/dgos.py validate` and it fails on any requirement with no cont
 | PCMLTFA and Regulations: record keeping (FINTRAC) | Federal statute and regulations | Five-year record retention and 30-day production |
 | Bill C-36: Protecting Privacy and Consumer Data Act (before Parliament) | Proposed statute | Horizon scanning: replaces PIPEDA Part 1 if passed |
 | Consumer-Driven Banking Act and proposed regulations | Federal statute (regulations pending) | Horizon scanning: consent, data sharing and records for open banking |
-| Alberta PIPA | Provincial statute | Provincially regulated private-sector institutions, including Alberta credit unions |
+| Alberta PIPA | Provincial statute | Jurisdiction pack for provincially regulated private-sector institutions, including Alberta credit unions ([pack](frameworks/alberta-pack.md); off by default) |
 | NIST Cybersecurity Framework 2.0 | Voluntary framework | Govern / Identify / Protect / Detect / Respond / Recover |
 | NIST Privacy Framework 1.1 | Voluntary framework | Privacy risk engineering |
+| OSFI Guideline B-15: Climate Risk Management | Prudential guideline | Climate risk and disclosure data (enhanced tier, STD-RPT-01 §9) |
+| ISO/IEC 42001, ISO/IEC 27701:2025, CDMC, ISO 8000 | Voluntary standards and industry framework | Mappings only, by clause or control name ([frameworks/](frameworks/README.md)); no text reproduced, no conformity claimed |
 
 Full register with status, applicability and review dates: [catalogue/frameworks.yaml](catalogue/frameworks.yaml) and [frameworks/](frameworks/).
 

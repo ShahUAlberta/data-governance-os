@@ -6,8 +6,8 @@
 | Approver | Data Owner Council (endorsed), with Finance (regulatory reporting) and the Chief Risk Officer co-approving |
 | Status | Draft v0.1 (2026-12-17) |
 | Review cycle | Annual, after any restatement, or after a crisis reporting exercise that finds material gaps |
-| Controls | CTL-RPT-001, CTL-RPT-002, CTL-RPT-003, CTL-RPT-004, CTL-DQ-003 |
-| Supports | REQ-BCBS239-P1-01, -P1-02, -P3-01, -P3-02, -P5-01, -P6-01, -P7-01, -P8-01, -P9-01, -P10-01, -P11-01 |
+| Controls | CTL-RPT-001, CTL-RPT-002, CTL-RPT-003, CTL-RPT-004, CTL-RPT-005, CTL-DQ-003 |
+| Supports | REQ-BCBS239-P1-01, -P1-02, -P3-01, -P3-02, -P5-01, -P6-01, -P7-01, -P8-01, -P9-01, -P10-01, -P11-01; REQ-OSFI-B15-1.3-01, -1.3-02, -2.4-01 (s.9) |
 
 This standard sets how [Institution] governs the data behind regulatory returns and risk reports to the board and senior management, including the spreadsheets and other end-user computing (EUC) tools used to produce them. It turns BCBS 239 principles 3 to 11 into checkable rules. The [BCBS 239 pack](../../../frameworks/bcbs-239.md) maps each principle to these sections.
 
@@ -69,3 +69,12 @@ Each year the Chief Risk Officer, with the CDO, completes the BCBS 239 self-asse
 | Crisis exercise | Annual, from the request list | Semi-annual, including an unannounced new request and stressed frequency |
 | EUC | High-risk controls and annual replacement review | All EUCs on critical paths fully controlled; reduction target set by the ERC |
 | Validation | Internal Audit every 2 years | Annual independent validation |
+
+## 9. Climate risk and disclosure data (OSFI Guideline B-15)
+Applies to banks and federally regulated insurers in scope of B-15, as an enhanced-tier slice of this standard. B-15 itself, its disclosure timetable and the climate risk framework belong to the Chief Risk Officer and Finance; this section sets the data rules they rely on (CTL-RPT-005).
+
+9.1 **Inventory.** Climate data is in the CDE inventory with owners and stewards: physical risk data (for example asset and collateral locations, hazard scores), transition risk data (for example counterparty emissions by scope, sector classifications) and the exposures they attach to.
+9.2 **Sources and proxies.** Each climate CDE records its source: counterparty-reported, measured, vendor-estimated or proxy. Every proxy (for example sector-average emission factors) has a documented method, an owner's approval, the share of exposure it covers and a plan to replace it with reported data; the share on reported data is tracked each year (MET-RPT-05). External climate models and vendor data sets are recorded with their data, method, assumptions and limits (as for vendor models under STD-AIM-01).
+9.3 **Aggregation.** Climate exposure can be aggregated by geography, sector, product and counterparty within a target time set by the Chief Risk Officer; this request is on the ad hoc and crisis list in §6.
+9.4 **Disclosure data.** Disclosed climate figures use the same data as internal risk and investment decisions, reconcile to the general ledger or risk system for exposure totals, can be traced to source (MET-RPT-06), and explain data limits and year-on-year changes caused by data or method. Controls over disclosure data are designed and tested to a standard comparable to financial reporting controls; the disclosure is a critical report under §2.
+9.5 **Quality rules.** The STD-DQ-01 dimensions for "regulatory reporting" apply to climate disclosure CDEs, with thresholds set by the owner given the known data limits.
