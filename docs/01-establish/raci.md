@@ -30,6 +30,14 @@ A = accountable (exactly one per row), R = responsible (does the work), C = cons
 | MRM | Model Risk Management | 2nd |
 | IA | Internal Audit | 3rd |
 
+Other names used in the catalogue map to these roles:
+
+| Name in the catalogue | Where | Maps to |
+|---|---|---|
+| Business Owner of the arrangement | Owner of a third-party control (STD-SHR-01) | OWN: the data owner, or the business executive who owns the third-party arrangement |
+| Head of Open Banking | Owner of CTL-SHR-007 (dormant until the institution takes part in consumer-driven banking) | OWN for consumer-driven banking data sharing, with PRV and SEC consulted |
+| Model Risk Committee | Audience for the model and AI data metrics | The committee through which MRM reports; where there is none, ERC |
+
 ## 2. Baseline RACI (one page)
 
 For a smaller institution with a single council and no domain councils. Privacy, Information Security and Model Risk are consulted through Operational Risk unless a row involves them directly.

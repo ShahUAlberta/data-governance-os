@@ -55,6 +55,13 @@ controls.yaml     >──< incidents.yaml       (controls.incident_types[])
 incidents.yaml    1 ── playbook (docs/06-respond/playbooks/PB-*.md)
 ```
 
+Conventions for references that the validator does not force to agree:
+
+- A control's ID code names the policy domain that owns it; its `domain` field names the domain it mainly acts on. They usually match but may differ (for example CTL-DQ-003 is a data quality control applied to risk reporting, `domain: RPT`; CTL-PRV-006 is a privacy control on data sharing, `domain: SHR`).
+- A control's `policy` is the policy it gives effect to; its `standard` is the standard that sets the detail. The standard may sit under a different policy (for example CTL-PRV-001 gives effect to POL-05 through the incident standard STD-GOV-03, which sits under POL-01).
+- Incident types name the next severity up in their escalation key: `escalate_to_S2_if` for types that start at S3, `escalate_to_S1_if` for types that start at S2.
+- IDs never change once published, even when the ID's number or code no longer matches its content (for example REQ-NISTCSF2-IDAM-01 maps ID.AM-07); a comment in the catalogue says so.
+
 ### Validation rules (enforced by `tools/dgos.py validate`)
 
 | Rule | Severity |
@@ -84,7 +91,8 @@ Where the Data Governance Office sits is a deliberate design choice (CDO in 1st 
 ## 5. Conventions
 
 - Requirement summaries are paraphrased in our own words with a section reference. Never paste source text from copyrighted frameworks (DAMA-DMBOK, ISO).
-- Dates use ISO 8601. Canadian English spelling.
+- Dates use ISO 8601. Canadian English spelling, with these house choices: "-ise" verbs and nouns (organisation, authorise, anonymise), "programme" for a governance programme, "licence" as the noun, "behaviour". Keep a source's own defined term when quoting a name (for example the "Organizations in the Province of Alberta Exemption Order").
+- Name OSFI guidelines in full on first mention in a page ("OSFI Guideline E-21"), then by number ("E-21").
 - `status` values: `draft` → `review` → `approved` → `retired`.
 - Framework entries may carry `review_by` (ISO date): the date by which a tracked or changing framework must be checked again, typically a known trigger such as an effective date or the expected end of a consultation. The validator warns once it passes.
 - Decision records (`ODR-nn`, for example the operating model choice) are documents in `docs/01-establish/`, not catalogue entries.

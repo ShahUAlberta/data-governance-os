@@ -13,6 +13,8 @@ This standard sets who must be trained on data governance and data risk, what th
 
 ## 1. Curriculum by role
 
+The deadlines and refresh cycles below are DGOS defaults to calibrate to the institution's size and risk; no regulation sets them.
+
 | Role | Module (minimum content) | Format | Complete within | Refresh: baseline | Refresh: enhanced |
 |---|---|---|---|---|---|
 | Board Risk Committee and executives | Data risk briefing: data risk appetite and KRIs, accountabilities under POL-01 and POL-02, OSFI expectations (E-21 §4.7, Corporate Governance), recent incidents and findings | Briefing (30 to 60 minutes) | 6 months of joining the committee or role | Every 2 years | Annually |

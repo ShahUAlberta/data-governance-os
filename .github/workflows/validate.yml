@@ -6,8 +6,8 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
@@ -20,6 +20,10 @@ jobs:
         run: python tools/dgos.py export
       - name: Build the starter dashboard from the example values
         run: python tools/dgos.py dashboard examples/dashboard/metric-values-example.csv
+      - name: Build the web site (not published)
+        run: |
+          pip install -r requirements-site.txt
+          python tools/build_site.py
       - name: Check generated outputs are up to date
         run: |
           python tools/dgos.py generate

@@ -8,7 +8,7 @@ frameworks:
     applicable: true
     jurisdiction: global
     notes: "Organising taxonomy for DGOS. Copyrighted text: paraphrase only."
-    last_reviewed: 2026-12-05
+    last_reviewed: 2026-12-17
 
   - id: OSFI-E21
     name: "Guideline E-21: Operational Risk Management and Resilience"
@@ -19,7 +19,7 @@ frameworks:
     applicable: true
     jurisdiction: CA-federal
     url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/operational-risk-management
-    notes: "Phased adherence: sections 1-2 on publication (2024-08-22); section 4, including section 4.7 data risk management, by 2025-09-01; full guideline (critical operations mapped, disruption tolerances set, scenario testing started) by 2026-09-01; scenario testing completed for all critical operations by 2027-09-01. `effective` records the full-adherence date. Re-checked 2026-12-17: dates unchanged (implementation letter of 2024-08-22), no amendment. Section 4.7 sets data risk management expectations; defines data risk across collection, storage, processing, use, sharing and disposal."
+    notes: "Phased adherence: sections 1-2 on publication (2024-08-22); section 4, including section 4.7 data risk management, by 2025-09-01; full guideline (critical operations mapped, disruption tolerances set, scenario testing started) by 2026-09-01; scenario testing completed for all critical operations by 2027-09-01. `effective` records the full-adherence date. Re-checked 2026-12-17: dates unchanged (implementation letter of 2024-08-22), no amendment. s.A5 defines data risk across collection, storage, processing, use, sharing and disposal; s.4.7 sets data risk management expectations."
     last_reviewed: 2026-12-17
 
   - id: OSFI-B13
@@ -31,7 +31,7 @@ frameworks:
     applicable: true
     jurisdiction: CA-federal
     url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/technology-cyber-risk-management
-    notes: "Final July 2022. Data-relevant sections: technology asset inventory with criticality (s.2.2), backup and recovery (s.2.9), data identification and classification with discovery scans (s.3.1.4), cryptography (s.3.2.2), classification-driven data protection and loss prevention (s.3.2.5). E-21 s.4.7 points here for classification and protection. Re-checked 2026-12-17: no revision found (page modified 2026-10-15 with no stated change). Classification, protection, cryptography, disposal and backup requirements mapped in v0.7 (POL-04, STD-CLS-01, POL-06)."
+    notes: "Final July 2022. Data-relevant sections: technology asset inventory with criticality (s.2.2), disaster recovery, including backup and recovery (s.2.9), data identification and classification with discovery scans (s.3.1.4), cryptography (s.3.2.2), classification-driven data protection and loss prevention (s.3.2.5). E-21 s.4.7 points here for classification and protection. Re-checked 2026-12-17: no revision found (page body date modified 2024-02-20). Classification, protection, cryptography, disposal and backup requirements mapped in v0.7 (POL-04, STD-CLS-01, POL-06)."
     last_reviewed: 2026-12-17
 
   - id: OSFI-B10
@@ -67,9 +67,9 @@ frameworks:
     applicable: true
     jurisdiction: CA-federal
     url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/corporate-governance-guideline-2018
-    notes: "Published 2018-09-30. The board approves the risk appetite framework and significant policies; senior management runs operations within delegated authority and answers for the effectiveness of risk management. OSFI postponed a draft replacement (Corporate Governance and Accountability Guideline) in August 2025 and consulted on a Senior Leader Accountability regime from 2026-01-29 to 2026-10-31; watch for the final regime."
+    notes: "Published 2018-09-30. The board approves the risk appetite framework, internal control framework and significant capital and liquidity policies; senior management runs operations within delegated authority and answers for the effectiveness of risk management. OSFI postponed a draft replacement (Corporate Governance and Accountability Guideline) in August 2025 and consulted on a Senior Leader Accountability regime from 2026-01-29 to 2026-10-31; watch for the final regime. Re-checked 2026-12-17: unchanged."
     review_by: 2027-06-30
-    last_reviewed: 2026-12-15
+    last_reviewed: 2026-12-17
 
   - id: OSFI-IS
     name: "Integrity and Security Guideline"
@@ -102,8 +102,8 @@ frameworks:
     applicable: true
     jurisdiction: CA-federal
     url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/technology-cyber-security-incident-reporting
-    notes: "Replaced the 2019 advisory. FRFIs report a technology or cyber security incident with a material effect to OSFI's Technology Risk Division and their Lead Supervisor within 24 hours of confirming it (or sooner), using OSFI's incident form; then regular updates (for example daily) until contained or resolved, and a post-incident review with lessons learned. Signs of reportability include impact to customer data, outages, invoking disaster recovery and reporting to the Privacy Commissioner or police; when unsure, consult the Lead Supervisor. Not reporting can lead to more supervisory oversight. Re-checked 2026-12-15: no newer version found."
-    last_reviewed: 2026-12-15
+    notes: "Replaced the 2019 advisory. FRFIs report a technology or cyber security incident with a material effect to OSFI's Technology Risk Division and their Lead Supervisor within 24 hours of confirming it (or sooner), using OSFI's incident form; then regular updates (for example daily) until contained or resolved, and a post-incident review with lessons learned. Signs of reportability include impact to customer data, outages, invoking disaster recovery and reporting to the Privacy Commissioner or police; when unsure, consult the Lead Supervisor. Not reporting can lead to more supervisory oversight. Re-checked 2026-12-17: no newer version found."
+    last_reviewed: 2026-12-17
 
   - id: BCBS-239
     name: "Principles for effective risk data aggregation and risk reporting"
@@ -123,6 +123,7 @@ frameworks:
     status: in-force
     applicable: true
     jurisdiction: CA-federal
+    url: https://laws-lois.justice.gc.ca/eng/acts/P-8.6/
     notes: "Breach duties (s.10.1 to s.10.3 and the Breach of Security Safeguards Regulations, in force since 2018-11-01): report to the Privacy Commissioner and notify affected individuals as soon as feasible when a breach creates a real risk of significant harm; notify organisations that can reduce the harm; keep a record of every breach for 24 months. Re-checked 2026-12-15 against OPC guidance (modified 2025-08-11): no change. Bill C-36 would replace Part 1 (tracked separately). Re-checked 2026-12-17: no change in force. OPC draft guidance on assessing third-party service providers (2026-09-10, comments closed 2026-12-04) is best practice for principle 4.1.3; re-checked 2026-12-17, still the consultation version; reflected in STD-SHR-01 s.3; revisit when final. Ten principles mapped in v0.6 (POL-05, STD-PRV-01)."
     last_reviewed: 2026-12-17
 
@@ -146,9 +147,9 @@ frameworks:
     applicable: false
     jurisdiction: CA-federal
     url: https://laws-lois.justice.gc.ca/eng/acts/C-36.78/
-    notes: "Act enacted 2026. Regulations pre-published in Canada Gazette Part I on 2026-06-27; no final regulations (Part II) found at last review. Proposed duties include sharing consumer-authorised data with accredited participants, express consent records, at least 24 months of data on request, compliance records kept five years and breach reports to the Bank of Canada. Re-checked 2026-12-17: still no final regulations; Bank of Canada consulted on draft accreditation supervisory guidelines (2026-11-02 to 2026-12-08); OSFI amended B-10 for consumer-driven banking (2026-11-19). Switch on when final regulations set start dates (checklist in frameworks/consumer-driven-banking.md; STD-SHR-01 s.10, CTL-SHR-007 dormant)."
-    review_by: 2027-03-31
-    last_reviewed: 2026-12-17
+    notes: "Act: S.C. 2026, c. 3, s. 224, royal assent 2026-03-26; most operative provisions not yet in force. Regulations pre-published in Canada Gazette Part I on 2026-06-27 (60-day comment period); no final regulations (Part II) found at 2026-12-18. Act duties once in force include immediate breach reports to the Bank of Canada (and notice to consumers as soon as feasible where there is a real risk of significant harm) and complaint records kept at least five years; proposed regulations add express consent records and compliance records kept five years, at least 24 months of data on request and 99.5% monthly interface availability. Bank of Canada consultations: accreditation guidelines (2026-11-02 to 2026-12-08); complaint handling and data sharing guidelines (published 2026-12-14, comments to 2027-01-31). OSFI amended B-10 (s.2.2.1.2) on 2026-11-19. Switch on when the Act's provisions are in force and final regulations set start dates (checklist in frameworks/consumer-driven-banking.md; STD-SHR-01 s.10, CTL-SHR-007 dormant)."
+    review_by: 2027-02-15
+    last_reviewed: 2026-12-18
 
   - id: AB-PIPA
     name: "Alberta Personal Information Protection Act"
@@ -157,7 +158,8 @@ frameworks:
     status: in-force
     applicable: false
     jurisdiction: CA-AB
-    notes: "Jurisdiction pack: switch on for provincially regulated private-sector institutions. Not for ATB Financial, which as a provincial Crown corporation falls under Alberta's ATIA. Alberta credit unions are widely said to be under PIPA rather than PIPEDA (UNVERIFIED with a primary source). Government consultation on modernising PIPA ran 2026-02-02 to 2026-05-01; no amending bill found (re-checked 2026-12-17; Bill 44, assented 2026-12-03, amends election and other statutes, not PIPA)."
+    url: https://www.alberta.ca/personal-information-protection-act-overview
+    notes: "Jurisdiction pack: switch on for provincially regulated private-sector institutions. Not for ATB Financial, which as a provincial Crown corporation falls under Alberta's ATIA. Alberta (provincially incorporated) credit unions are subject to PIPA: OIPC Alberta exercises PIPA jurisdiction over them (for example breach decisions P2020-ND-009 and P2020-ND-139), and SOR/2004-219 exempts PIPA-covered organisations from PIPEDA Part 1 for activity within Alberta. Federal credit unions are under PIPEDA. Government consultation on modernising PIPA: the online survey ran 2026-02-02 to 2026-02-17 (a 2026-05-01 end date appears only in a secondary source); no amending bill found (re-checked 2026-12-17; Bill 44, assented 2026-12-03, amends election and other statutes, not PIPA)."
     review_by: 2027-06-30
     last_reviewed: 2026-12-17
 
@@ -168,7 +170,8 @@ frameworks:
     status: in-force
     applicable: true
     jurisdiction: global
-    notes: "Published 2024-02-26. Used as a control vocabulary: GV.RR, ID.AM-07, ID.AM-08, PR.DS-01, -02, -10, -11 mapped (frameworks/nist-csf-2.md)."
+    url: https://doi.org/10.6028/NIST.CSWP.29
+    notes: "Published 2024-02-26. Used as a control vocabulary: GV.OC-03, GV.OV-01, GV.RR, ID.AM-07, ID.AM-08, PR.DS-01, -02, -10, -11 mapped (frameworks/nist-csf-2.md)."
     last_reviewed: 2026-12-17
 
   - id: FINTRAC
