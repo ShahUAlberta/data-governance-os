@@ -28,7 +28,7 @@ DGOS's core is written for federally regulated institutions under PIPEDA. This p
 | REQ-ABPIPA-37.1-01 | s.37.1; Reg. s.19.1 | **Different trigger:** the Commissioner may require notice to individuals; notice is direct unless the Commissioner authorises otherwise; OIPC encourages notifying without waiting | CTL-PRV-001 |
 | REQ-ABPIPA-35-01 | s.35 | Similar: keep only as long as reasonably needed, then destroy or anonymise | CTL-RET-001 |
 
-Section numbers for s.28, s.33, s.34 and s.35 come from the Act and were not re-checked against the King's Printer consolidation in this release; check them before quoting.
+Section numbers and headings were confirmed against the King's Printer consolidation of the Act on 2026-12-18.
 
 ## 3. Document changes when the pack is on
 - **[PB-PRV-01](../docs/06-respond/playbooks/PB-PRV-01-privacy-breach.md) and [PRC-PRV-01](../docs/03-implement/PRC-PRV-01-rrosh-assessment.md):** in the notification check, add "Alberta PIPA: notify the OIPC Alberta (online form) if a reasonable person would consider there is a real risk of significant harm". Prepare the Regulation s.19 content (circumstances, date or period, information involved, risk assessment, number of people at risk, steps to reduce harm, steps to notify individuals, contact person). Notify individuals directly with the s.19.1 content unless the Commissioner authorises otherwise.
@@ -44,3 +44,4 @@ Alberta consulted in early 2026 on modernising PIPA, building on a 2025 legislat
 - Government of Alberta, PIPA overview and organisation responsibilities pages.
 - OIPC Alberta, *Guidance for Notifying the OIPC about a Privacy Breach under PIPA* (April 2024).
 - Government of Alberta, PIPA comparison document (2010) for s.5, s.6 and s.13.1.
+- Alberta King's Printer, consolidated *Personal Information Protection Act*, SA 2003, c P-6.5 (table of contents, checked 2026-12-18).
