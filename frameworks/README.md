@@ -15,4 +15,4 @@ One plain-language summary per framework is planned here: what it is, who it app
 
 Written: [bcbs-239.md](bcbs-239.md) (v0.5 pack with principle map and self-assessment); [bill-c36-delta.md](bill-c36-delta.md) (v0.6 tracking table); [nist-csf-2.md](nist-csf-2.md) (v0.7 data outcome mapping); [consumer-driven-banking.md](consumer-driven-banking.md) (v0.8 tracking note and switch-on checklist).
 
-Planned summaries: `dama-dmbok.md`, `osfi-e21.md`, `osfi-b13.md`, `osfi-b10.md`, `osfi-e23.md`, `osfi-corporate-governance.md`, `osfi-integrity-security.md`, `osfi-ai-bulletin.md`, `pipeda.md`, `bill-c36-ppcda.md`, `alberta-pipa.md`, `nist-privacy-framework.md`.
+Backlog (not written yet; the register in `catalogue/frameworks.yaml` and the requirements carry the detail for now): `dama-dmbok.md`, `osfi-e21.md`, `osfi-b13.md`, `osfi-b10.md`, `osfi-e23.md`, `osfi-corporate-governance.md`, `osfi-integrity-security.md`, `osfi-ai-bulletin.md`, `pipeda.md`, `bill-c36-ppcda.md`, `alberta-pipa.md`, `nist-privacy-framework.md`.

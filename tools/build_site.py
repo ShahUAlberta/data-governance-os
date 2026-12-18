@@ -6,6 +6,7 @@ relative links still work), then runs `mkdocs build`. Output: build/site. Needs 
 """
 from __future__ import annotations
 
+import re
 import shutil
 import subprocess
 import sys
@@ -26,7 +27,10 @@ def main() -> int:
     for f in INCLUDE_FILES:
         if (ROOT / f).exists():
             shutil.copy2(ROOT / f, SRC / f)
-    shutil.copy2(ROOT / "README.md", SRC / "index.md")
+    # Files outside the staged folders (Claude skills) are not on the site: keep their link text, drop the link.
+    index = (ROOT / "README.md").read_text(encoding="utf-8")
+    index = re.sub(r"\[([^\]]+)\]\(\.claude/[^)]*\)", r"\1", index)
+    (SRC / "index.md").write_text(index, encoding="utf-8")
     # README.md and index.md in the same folder clash in MkDocs; keep README.md as each folder's page.
     cmd = [sys.executable, "-m", "mkdocs", "build", "--clean", "-f", str(ROOT / "mkdocs.yml")]
     print("Running:", " ".join(cmd))

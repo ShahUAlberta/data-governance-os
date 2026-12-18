@@ -311,7 +311,8 @@ def scorecard(c) -> None:
         "",
         f"{len(rows)} metrics ({kpis} KPIs, {len(rows) - kpis} KRIs) from `catalogue/metrics.yaml`, grouped by the audience "
         "that receives them. Each metric shows the control it evidences. Copy `scorecard.csv` for each reporting period and "
-        "fill in value, RAG, trend and commentary; thresholds are starting points to calibrate to your risk appetite.",
+        "fill in value, RAG, trend and commentary; thresholds are starting points to calibrate to your risk appetite. "
+        "Target is the end state the programme aims for; green is the acceptable band for a period.",
         "",
     ]
     current = None
@@ -956,6 +957,8 @@ def main() -> int:
         return assess(catalogue(), sys.argv[2])
     if len(sys.argv) != 2 or sys.argv[1] not in {"validate", "crosswalk", "scorecard", "selfcheck", "maturity",
                                                   "horizon", "policypack", "generate", "coverage"}:
+        if len(sys.argv) > 1:
+            print(f"Unknown command or wrong number of arguments: {' '.join(sys.argv[1:])}")
         print(__doc__)
         return 2
     c = catalogue()

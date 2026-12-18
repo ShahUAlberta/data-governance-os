@@ -17,8 +17,8 @@ Rate on each impact dimension and take the **highest** rating.
 
 | Severity | Notify | Incident lead | Update cadence |
 |---|---|---|---|
-| S1 | CDO, CRO, Chief Compliance Officer, CPO (if personal info), operational resilience lead (if a critical operation is affected), within 2 hours | Data owner, with CDO oversight | Every 4 hours |
-| S2 | Data owner, DGO, Operational Risk, within 1 business day | Data owner | Daily |
+| S1 | CDO, CRO, Chief Compliance Officer, CPO (if personal info), operational resilience lead (if a critical operation is affected), within 2 hours (DGOS default; calibrate) | Data owner, with CDO oversight | Every 4 hours |
+| S2 | Data owner, DGO, Operational Risk, within 1 business day (DGOS default; calibrate) | Data owner | Daily |
 | S3 | Steward, DGO | Steward | Weekly |
 | S4 | Steward | Steward | At closure |
 

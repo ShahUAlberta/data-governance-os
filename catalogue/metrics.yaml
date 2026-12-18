@@ -1,4 +1,6 @@
 # KPIs measure programme performance; KRIs signal rising risk. RAG thresholds are starting points to calibrate.
+# `target` is the end state the programme aims for; the green threshold is the acceptable band for a reporting period.
+# A metric can be green while still short of its target (for example target 100%, green >=98%).
 metrics:
   - id: MET-GOV-01
     name: Policy currency

@@ -61,18 +61,18 @@ Tier 1 and 2 contracts secure the outcomes in the [third-party data clause check
 ## 8. Exit and data return
 8.1 Each tier 1 arrangement has an exit plan for planned exit (end of term, better provider) and stressed exit (provider failure, sudden termination, sanctions). The plan names: the data and records to come back, the format, the target time, who receives and reconciles them, how deletion at the provider and its subcontractors is confirmed, and the trigger events.
 8.2 For cloud services, the plan addresses portability: export formats, dependence on proprietary services, and the ability to run in another region or provider.
-8.3 Test tier 1 exit plans at least every 2 years: baseline a desktop walk-through; enhanced a full data export loaded and reconciled.
+8.3 Test tier 1 exit plans at least every 2 years (DGOS default; calibrate): baseline a desktop walk-through; enhanced a full data export loaded and reconciled.
 8.4 At exit, the business owner gets written confirmation of return and deletion, records it on the register, and keeps it with the retention evidence (STD-RET-01 §5).
 
 ## 9. Data sharing agreements
 9.1 Use a [data sharing agreement](../../../templates/data-sharing-agreement.md) for external data flows not covered by a service contract: outbound to partners, affiliates, industry bodies, researchers or buyers; inbound from data vendors or partners.
 9.2 The data owner approves; Privacy reviews any personal information (consent or another lawful basis under PIPEDA principle 4.3, and de-identification where it fits); Legal reviews terms; the CISO reviews transfer security for Confidential or Restricted data.
-9.3 Each agreement states the purpose, the data list (minimum needed), classification, permitted use and onward sharing, security, quality and timeliness expectations, retention and deletion, audit and breach notice, and an expiry date (no more than 3 years before review).
+9.3 Each agreement states the purpose, the data list (minimum needed), classification, permitted use and onward sharing, security, quality and timeliness expectations, retention and deletion, audit and breach notice, and an expiry date (no more than 3 years before review; DGOS default, calibrate).
 9.4 The DGO keeps a data sharing log. Outbound transfers and APIs are mapped to an agreement or a service contract; unmapped flows are investigated.
 9.5 Inbound data: confirm the provider's right to share it and any licence limits on use (including use in models, STD-AIM-01), and record its provenance (STD-MDL-02).
 
 ## 10. Consumer-driven banking
-The Consumer-Driven Banking Act is in force but its regulations are not final, so the start dates for participating are not yet set (see [the tracking note](../../../frameworks/consumer-driven-banking.md)). OSFI's November 2026 amendment to B-10 already applies: for sharing under the framework, institutions rely on federal accreditation of the receiving participant instead of their own due diligence and contract, but still manage residual risks such as data integrity and cyber risk. When [Institution] starts participating:
+The Consumer-Driven Banking Act received royal assent on 2026-03-26, but most of its operative provisions are not yet in force and its regulations are not final, so the start dates for participating are not yet set (see [the tracking note](../../../frameworks/consumer-driven-banking.md)). OSFI's November 2026 amendment to B-10 already applies: for sharing under the framework, institutions rely on federal accreditation of the receiving participant instead of their own due diligence and contract, but still manage residual risks such as data integrity and cyber risk. When [Institution] starts participating:
 10.1 Share only with participants that appear on the Bank of Canada's registry of accredited participants, checked at the time of sharing.
 10.2 Keep the records the final regulations require (the proposed regulations included consent and authentication records and a five-year retention of compliance records); add them to the retention schedule.
 10.3 Assess and monitor residual risks: integrity of data sent, API security and availability, customer authentication, and fraud.

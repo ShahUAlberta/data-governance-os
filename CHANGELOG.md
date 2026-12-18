@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.0.2 (2026-12-18)
+Remaining fixes from the v1.0 pre-public verification (F-007 to F-022, F-025 to F-048). Catalogue counts unchanged: 97 requirements, 53 controls, 73 metrics, 7 incident types.
+- Requirements: corrected section references and summaries for E-21 (s.A5 definitions, s.2.2 appetite, s.3.2 tolerances, s.2.3.3 event data, "timely" data), E-23 (C.1 Model identification, C.2 Model risk rating, Appendix 1 scope), the Corporate Governance Guideline (what the board approves), the AI bulletin heading, B-10 subcontracting (s.2.2.4.2, scaled to risk) and record keeping headings, and PIPEDA consent withdrawal limits. No IDs changed.
+- Register: Alberta credit unions are under PIPA (OIPC Alberta decisions; SOR/2004-219), UNVERIFIED tag removed; consumer-driven banking notes give royal assent (2026-03-26), the Act's own breach and complaint record duties, the 99.5% proposed availability level and the Bank of Canada consultation on complaint handling and data sharing (comments to 2027-01-31; `review_by` moved to 2027-02-15); URLs added for PIPEDA, Alberta PIPA and NIST CSF 2.0; E-21, B-13, Corporate Governance and NIST CSF 2.0 notes corrected; every entry `last_reviewed` 2026-12-17 or later.
+- Bill C-36 delta: bill clause column checked against the bill text; penalty and private right of action figures marked as reported, not yet checked.
+- Retention: FINTRAC report copies split by trigger (suspicious transaction and listed person or entity property reports from submission; large cash, large virtual currency and EFT reports from creation), STD-RET-01 and the retention schedule (new RC-AML-004).
+- Conventions: metrics header and scorecard explain target versus green band; incidents header and ARCHITECTURE §3 explain escalation keys, control ID code versus domain, policy versus standard parents and stable IDs; ARCHITECTURE §5 records the spelling and OSFI guideline naming choices; RACI maps three extra role names; DGOS default values labelled where they could read as regulatory.
+- Docs: README frameworks table adds the OSFI incident reporting advisory and FINTRAC record keeping, "audit-ready" replaces "regulator-ready"; ROADMAP says DCAM is named for orientation only; planned framework summaries marked as backlog.
+- Tools: `dashboard` exits 1 and writes nothing when a values file has unknown metric IDs; unknown commands are named; the dashboard notes that qualitative threshold conditions need `rag_override`; exports keep `escalate_to_S1_if`; the policy pack index marks planned documents.
+- Site and CI: README links to Claude skills become plain text on the site; CI now builds the site; GitHub Actions moved to Node 24 majors (checkout v7, setup-python v7, upload-pages-artifact v5, deploy-pages v5); `mkdocs<2` and `mkdocs-material<10` pinned (Material reaches end of life 2027-05-05).
+
 ## v1.0.1 (2026-12-17)
 Fixes from the v1.0 pre-public verification (top findings F-001 to F-006). Catalogue counts unchanged: 97 requirements, 53 controls, 73 metrics, 7 incident types.
 - REQ-DMBOK-DG-01 rewritten in DGOS's own words (it tracked the DAMA-DMBOK definition too closely).

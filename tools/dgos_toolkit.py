@@ -53,7 +53,7 @@ def policypack(c) -> None:
         f"{sum(d['kind'] == 'Procedure' for d in docs)} procedures from `catalogue/policies.yaml`. Each row shows the controls "
         "that put the document into practice and the requirements those controls satisfy. "
         "`python tools/dgos.py export` builds the same pack as one Word document (`dist/dgos-policy-pack.docx`) "
-        "for review and approval. Replace `[Institution]` before adoption.",
+        "for review and approval; documents marked planned are not in it. Replace `[Institution]` before adoption.",
         "",
     ]
     for kind in ("Policy", "Standard", "Procedure"):
@@ -61,7 +61,7 @@ def policypack(c) -> None:
                 "| ID | Title | Status | Parent or approver | Controls | Requirements satisfied |",
                 "|---|---|---|---|---|---|"]
         for d in [x for x in docs if x["kind"] == kind]:
-            title = f"[{d['title']}](../../{d['path']})" if d.get("path") else d["title"]
+            title = f"[{d['title']}](../../{d['path']})" if d.get("path") else f"{d['title']} (planned, not yet written)"
             if kind == "Policy":
                 up = f"Approver: {d.get('approver', '')}"
             elif kind == "Standard":
@@ -86,8 +86,8 @@ TABLES = {
     "controls": ["id", "title", "domain", "type", "policy", "standard", "procedure", "owner_role", "frequency",
                  "status", "test", "evidence", "metrics", "incident_types", "satisfies"],
     "metrics": ["id", "name", "kind", "formula", "target", "thresholds", "cadence", "audience"],
-    "incidents": ["id", "name", "description", "default_severity", "escalate_to_S2_if", "playbook", "reportable",
-                  "reporting_note"],
+    "incidents": ["id", "name", "description", "default_severity", "escalate_to_S2_if", "escalate_to_S1_if", "playbook",
+                  "reportable", "reporting_note"],
     "documents": ["id", "kind", "title", "status", "approver", "parent", "standards", "path"],
 }
 
@@ -334,7 +334,9 @@ def dashboard(c, values_path: str, out_path: str | None = None) -> int:
                      "period": r.get("period", ""), "control": owner.get(mid, ""),
                      "commentary": r.get("commentary", "")})
     if unknown:
-        print(f"WARN  {len(unknown)} metric IDs in {values_path} are not in the catalogue, e.g. {unknown[0]}")
+        print(f"ERROR {len(unknown)} metric IDs in {values_path} are not in the catalogue, e.g. {unknown[0]}. "
+              "Dashboard not written; fix the IDs or remove those rows.")
+        return 1
     missing = sorted(set(met) - {r["id"] for r in rows})
     period = sorted({r["period"] for r in rows if r["period"]})
     counts = {s: sum(r["status"] == s for r in rows) for s in STATUS}
@@ -394,7 +396,9 @@ built by <code>tools/dgos.py dashboard</code> from {html.escape(Path(values_path
 <table><thead><tr><th>Status</th><th>Metric</th><th>Name</th><th>Kind</th><th class="num">Value</th><th>Target</th>
 <th>Audience</th><th>Control</th><th>Commentary</th></tr></thead><tbody>{body_rows}</tbody></table>
 <p class="note">RAG is computed from the thresholds in catalogue/metrics.yaml unless the values file gives rag_override.
-Not rated means the value or threshold could not be compared automatically. {len(missing)} metrics have no value this
+Not rated means the value or threshold could not be compared automatically. Only the numeric part of a threshold is
+compared: a qualitative condition such as "or any Restricted" (MET-CLS-02, MET-CLS-05) must be set with rag_override.
+{len(missing)} metrics have no value this
 period. Starter dashboard: replace with the institution's BI tool once metrics are fed automatically.</p>
 </body></html>
 """
