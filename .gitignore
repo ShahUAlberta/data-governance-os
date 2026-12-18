@@ -4,3 +4,6 @@ __pycache__/
 .venv/
 dist/
 build/
+# Kept in the maintainers' Drive, not in the repository
+docs/research/
+docs/project-log.md

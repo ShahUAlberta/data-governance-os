@@ -112,7 +112,8 @@ frameworks:
     status: in-force
     applicable: true
     jurisdiction: global
-    notes: "Published 2013; principles 1 to 11 are for banks, 12 to 14 for supervisors. Latest formal progress report 2023-11-28 (G-SIBs); Newsletter 36 (2026-01-06, informational) names governance, lineage, ad hoc and crisis reporting and cross-border alignment as persistent difficulties, and accepts risk-based compensating controls where gaps remain. Re-checked 2026-12-17: no newer BCBS progress report found. Expected of D-SIBs; good practice for all deposit-taking institutions. UNVERIFIED: no current OSFI primary source confirming how OSFI applies the principles to D-SIBs and smaller institutions was found (searched again 2026-12-17; see docs/research/2026-12-06-roadmap-validation-report.md, A6). DGOS pack: frameworks/bcbs-239.md."
+    url: https://www.bis.org/publ/bcbs239.pdf
+    notes: "Published 2013-01-09; principles 1 to 11 are for banks, 12 to 14 for supervisors. The Basel text required G-SIBs to comply from January 2016 and strongly encouraged supervisors to apply the principles to D-SIBs three years after designation, and proportionately to other banks if they choose (paras 13 to 15). Since 2026-01-01 the Basel consolidated guidelines (RMA10) treat the principles as a minimum standard for systemically important banks and as guidelines for other banks. Canada: no OSFI guideline adopting BCBS 239 as a whole was found (osfi-bsif.gc.ca searched 2026-12-17). OSFI's 2022 implementation note on operational risk capital data expects banks using the standardized approach to apply the RDARR principles to that data, and encourages simplified-approach users to consider them; E-21 s.4.7 separately expects data architecture that supports aggregation, lineage and reporting of critical data. DGOS treats the full principles as enhanced-tier practice for D-SIBs and complex institutions and as good practice for others; confirm supervisory expectations with your Lead Supervisor. Latest formal progress report 2023-11-28 (G-SIBs); Newsletter 36 (2026-01-06, information only, not new guidance) names governance, lineage, ad hoc and crisis reporting and cross-border alignment as persistent difficulties and suggests banks consider compensating controls where gaps remain. DGOS pack: frameworks/bcbs-239.md."
     last_reviewed: 2026-12-17
 
   - id: PIPEDA
@@ -182,12 +183,12 @@ frameworks:
     last_reviewed: 2026-12-17
 
   - id: NIST-PF
-    name: "NIST Privacy Framework 1.0"
+    name: "NIST Privacy Framework 1.1"
     issuer: NIST
     type: voluntary-framework
     status: in-force
     applicable: true
     jurisdiction: global
     url: https://www.nist.gov/privacy-framework
-    notes: "Version 1.0 is final. Version 1.1 (realigned with CSF 2.0) is still an initial public draft (2025-04-14); remap when it is final."
-    last_reviewed: 2026-12-06
+    notes: "Version 1.1 (NIST CSWP 40), final 2026-12-08, realigned with CSF 2.0; it replaces 1.0 for DGOS mappings. GV.PO-P (Governance Policies, Processes, and Procedures) keeps its ID and title in 1.1; role subcategories moved to GV.RR-P. Remapped 2026-12-17."
+    last_reviewed: 2026-12-17

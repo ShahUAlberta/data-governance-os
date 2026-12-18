@@ -27,7 +27,7 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
-| REQ-DMBOK-DG-01 | Data Governance knowledge area | Exercise authority and control (planning, monitoring, enforcement) over data assets through defined decision rights and bodies. | CTL-GOV-001; CTL-GOV-002; CTL-GOV-004; CTL-GOV-010 | POL-01 | MET-GOV-01; MET-GOV-02; MET-GOV-04; MET-GOV-05; MET-GOV-13; MET-GOV-14 | INC-OWN-01 |
+| REQ-DMBOK-DG-01 | Data Governance knowledge area | Set who decides what about data and how, through named bodies and decision rights, and check that those decisions are followed and enforced. | CTL-GOV-001; CTL-GOV-002; CTL-GOV-004; CTL-GOV-010 | POL-01 | MET-GOV-01; MET-GOV-02; MET-GOV-04; MET-GOV-05; MET-GOV-13; MET-GOV-14 | INC-OWN-01 |
 | REQ-DMBOK-DII-01 | Data Integration and Interoperability; Data Security knowledge areas (data sharing agreements) | Share data with, and obtain data from, external parties under agreements that set purpose, permitted use, quality, security, retention and return or deletion. | CTL-SHR-006 | POL-08 | MET-SHR-07 | INC-PRV-01; INC-SHR-01 |
 | REQ-DMBOK-DQ-01 | Data Quality knowledge area | Define quality requirements by business need, measure against them, and run a continuous improvement cycle. | CTL-DQ-001; CTL-DQ-002 | POL-03 | MET-DQ-01; MET-DQ-02; MET-DQ-03 | INC-DQ-01; INC-DQ-02 |
 | REQ-DMBOK-MD-01 | Metadata Management knowledge area | Manage business, technical and operational metadata, including lineage, so data can be found, understood and trusted. | CTL-MDL-003 | POL-07 | MET-MDL-03; MET-MDL-04 | INC-DQ-02 |
@@ -52,11 +52,11 @@ Each row traces a paraphrased requirement to the controls, policies, metrics and
 | REQ-NISTCSF2-PRDS-01 | PR.DS-01, PR.DS-02, PR.DS-10 | Protect the confidentiality, integrity and availability of data at rest, in transit and in use. | CTL-CLS-004 | POL-04 | MET-CLS-06 | INC-PRV-01 |
 | REQ-NISTCSF2-PRDS-11 | PR.DS-11 | Create, protect, maintain and test backups of data. | CTL-OPS-001 | POL-02 | MET-OPS-01; MET-OPS-02 |  |
 
-## NIST Privacy Framework 1.0
+## NIST Privacy Framework 1.1
 
 | Requirement | Ref | Summary | Controls | Policy | Metrics | Incidents |
 |---|---|---|---|---|---|---|
-| REQ-NISTPF-GVPO-01 | GV.PO-P Governance Policies, Processes, and Procedures | Establish and maintain organizational policies, processes and procedures for managing privacy risk, with defined roles. | CTL-GOV-001 | POL-01 | MET-GOV-01 |  |
+| REQ-NISTPF-GVPO-01 | GV.PO-P Governance Policies, Processes, and Procedures (Privacy Framework 1.1) | Set, communicate and enforce organisational privacy policies, processes and procedures, and make sure governance and enterprise risk management address privacy risk. | CTL-GOV-001 | POL-01 | MET-GOV-01 |  |
 
 ## Technology Risk Bulletin: Generative and Agentic Artificial Intelligence
 

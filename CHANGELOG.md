@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.0.1 (2026-12-17)
+Fixes from the v1.0 pre-public verification (top findings F-001 to F-006). Catalogue counts unchanged: 97 requirements, 53 controls, 73 metrics, 7 incident types.
+- REQ-DMBOK-DG-01 rewritten in DGOS's own words (it tracked the DAMA-DMBOK definition too closely).
+- NIST Privacy Framework 1.1 is final (2026-12-08): register entry renamed and updated, REQ-NISTPF-GVPO-01 remapped to 1.1 (GV.PO-P keeps its ID and title), roadmap backlog item removed.
+- BCBS 239 in Canada: register notes, `frameworks/bcbs-239.md` and README now say what the sources support (no OSFI guideline adopts BCBS 239 as a whole; OSFI's 2022 operational risk capital data note expects standardized approach banks to apply the principles to that data; Basel RMA10 calls them a minimum standard for systemically important banks). UNVERIFIED tag removed. Newsletter 36 paraphrase softened.
+- Severity matrix aligned with INC-PRV-01: a reportable privacy breach is S1 only when many individuals or highly sensitive information are involved, otherwise S2.
+- README status line updated to v1.0.
+- Web site now includes `templates/` (MkDocs excludes that folder name by default).
+- Research notes (`docs/research/`) and the working project log (`docs/project-log.md`) moved out of the repository to the maintainers' Drive; `CLAUDE.md` and the DGOS skill now point sessions to the Drive log only (F-023, F-024).
+
 ## v1.0.0 (2026-12-17)
 Usable toolkit. DGOS now covers all seven lifecycle stages and can be handed to people who don't use Git.
 - Exports: `dgos.py export` builds `dist/dgos-catalogue.xlsx` (read-me sheet, the six catalogue tables, crosswalk, scorecard, maturity workbook and self-check), `dist/csv/` and `dist/dgos-policy-pack.docx` (every written policy, standard and procedure in one Word document for review). New dependencies: openpyxl, python-docx.

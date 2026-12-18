@@ -316,9 +316,9 @@ requirements:
   # --- NIST Privacy Framework ---
   - id: REQ-NISTPF-GVPO-01
     framework: NIST-PF
-    ref: "GV.PO-P Governance Policies, Processes, and Procedures"
+    ref: "GV.PO-P Governance Policies, Processes, and Procedures (Privacy Framework 1.1)"
     domain: GOV
-    summary: "Establish and maintain organizational policies, processes and procedures for managing privacy risk, with defined roles."
+    summary: "Set, communicate and enforce organisational privacy policies, processes and procedures, and make sure governance and enterprise risk management address privacy risk."
 
   # --- OSFI E-23 ---
   - id: REQ-OSFI-E23-D-01
@@ -414,7 +414,7 @@ requirements:
     framework: DAMA-DMBOK
     ref: "Data Governance knowledge area"
     domain: GOV
-    summary: "Exercise authority and control (planning, monitoring, enforcement) over data assets through defined decision rights and bodies."
+    summary: "Set who decides what about data and how, through named bodies and decision rights, and check that those decisions are followed and enforced."
   - id: REQ-DMBOK-DQ-01
     framework: DAMA-DMBOK
     ref: "Data Quality knowledge area"

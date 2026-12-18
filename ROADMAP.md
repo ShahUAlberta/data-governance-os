@@ -2,7 +2,7 @@
 
 Each release adds a vertical slice: requirements → policy/standard → controls → metrics → incidents → playbooks, all passing `dgos.py validate`.
 
-Revised 2026-12-06 after the [roadmap validation research](docs/research/2026-12-06-roadmap-validation-report.md) and the piece-by-piece review of v0.1 (see [project log](docs/project-log.md), session 4). Releases are ordered by regulatory deadline, then by dependency. Regulatory dates are as of last review; check `catalogue/frameworks.yaml` for current status.
+Revised 2026-12-06 after roadmap validation research and a piece-by-piece review of v0.1 (the research notes and project log are kept by the maintainers outside this repository). Releases are ordered by regulatory deadline, then by dependency. Regulatory dates are as of last review; check `catalogue/frameworks.yaml` for current status.
 
 | Release | Theme | Scope | Regulatory driver | Baseline vs enhanced |
 |---|---|---|---|---|
@@ -21,7 +21,6 @@ Revised 2026-12-06 after the [roadmap validation research](docs/research/2026-12
 
 - Alberta jurisdiction pack, scoped to provincially regulated private-sector institutions (not ATB Financial, which falls under ATIA).
 - Mappings: ISO/IEC 42001 (with v0.4), ISO/IEC 27701:2025, CDMC (by capability name), ISO 8000 (with the DQ standard).
-- NIST Privacy Framework: remap when version 1.1 is final.
 - Climate data quality guideline (OSFI B-15), enhanced tier.
 - Maturity self-assessment web tool.
 
