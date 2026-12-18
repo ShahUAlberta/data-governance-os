@@ -46,6 +46,7 @@ annual,CTL-PRV-006,Service providers processing personal information assessed an
 annual,CTL-RET-003,Records can be produced to regulators within the required time (FINTRAC 30 days),Chief Data Officer,STD-RET-01,MET-RET-04
 annual,CTL-RPT-003,Ad hoc and crisis risk reporting capability tested against target times,Chief Risk Officer,STD-RPT-01,MET-RPT-03
 annual,CTL-RPT-004,"Annual risk data aggregation and reporting self-assessment, independently validated and reported to the board",Chief Risk Officer,STD-RPT-01,MET-RPT-04
+annual,CTL-RPT-005,"Climate risk and disclosure data identified as CDEs, sourced and proxied under documented rules, aggregated on demand and controlled like financial reporting data",Chief Risk Officer,STD-RPT-01,MET-RPT-05; MET-RPT-06
 annual,CTL-SHR-001,"Vendor and third-party model and AI contracts include the model data clause, with vendor data documentation on file",Model Owner,STD-AIM-01,MET-SHR-01
 annual,CTL-SHR-003,"Contracts for tier 1 and 2 third parties contain the data provisions, and third-party data incidents are notified on time",Head of Third-Party Risk Management,STD-SHR-01,MET-SHR-04; MET-SHR-09
 annual,CTL-SHR-004,Records held by third parties are kept in permitted locations and can be produced to the institution and OSFI,Chief Compliance Officer,STD-SHR-01,MET-SHR-05

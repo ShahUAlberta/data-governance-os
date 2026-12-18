@@ -8,7 +8,6 @@ Each framework's next review is the earlier of its `review_by` date (if set) and
 | 2027-02-15 (review_by) | CDBA: Consumer-Driven Banking Act (S.C. 2026, c. 3, s. 224) and proposed Consumer-Driven Banking Regulations | enacted-regulations-pending | no |  | 2026-12-18 | 0 |
 | 2027-03-31 (review_by) | BILL-C36: Bill C-36: Protecting Privacy and Consumer Data Act (PPCDA) | before-parliament | no |  | 2026-12-17 | 0 |
 | 2027-05-01 (review_by) | OSFI-E23: Guideline E-23: Model Risk Management (2027) | issued-not-yet-effective | yes | 2027-05-01 | 2026-12-17 | 11 |
-| 2027-06-15 | AB-PIPA: Alberta Personal Information Protection Act | in-force | no |  | 2026-12-17 | 0 |
 | 2027-06-15 | BCBS-239: Principles for effective risk data aggregation and risk reporting | in-force | yes |  | 2026-12-17 | 14 |
 | 2027-06-15 | DAMA-DMBOK: DAMA-DMBOK: Data Management Body of Knowledge (2nd ed., revised) | in-force | yes |  | 2026-12-17 | 5 |
 | 2027-06-15 | FINTRAC: Proceeds of Crime (Money Laundering) and Terrorist Financing Act and Regulations: record keeping (FINTRAC guidance for financial entities) | in-force | yes |  | 2026-12-17 | 2 |
@@ -22,3 +21,9 @@ Each framework's next review is the earlier of its `review_by` date (if set) and
 | 2027-06-15 | OSFI-IS: Integrity and Security Guideline | in-force | yes |  | 2026-12-17 | 4 |
 | 2027-06-15 | OSFI-TCSIR: Technology and Cyber Security Incident Reporting (Advisory) | in-force | yes | 2021-08-13 | 2026-12-17 | 1 |
 | 2027-06-15 | PIPEDA: Personal Information Protection and Electronic Documents Act, Part 1 (incl. Schedule 1 principles and Breach of Security Safeguards Regulations) | in-force | yes |  | 2026-12-17 | 14 |
+| 2027-06-16 | AB-PIPA: Alberta Personal Information Protection Act | in-force | no |  | 2026-12-18 | 8 |
+| 2027-06-16 | CDMC: EDM Council Cloud Data Management Capabilities (CDMC) | in-force | no |  | 2026-12-18 | 0 |
+| 2027-06-16 | ISO-27701: ISO/IEC 27701:2025 Privacy information management system | in-force | no |  | 2026-12-18 | 0 |
+| 2027-06-16 | ISO-42001: ISO/IEC 42001:2023 Artificial intelligence management system | in-force | no |  | 2026-12-18 | 0 |
+| 2027-06-16 | ISO-8000: ISO 8000 series: Data quality | in-force | no |  | 2026-12-18 | 0 |
+| 2027-06-16 | OSFI-B15: Guideline B-15: Climate Risk Management | in-force | yes |  | 2026-12-18 | 3 |

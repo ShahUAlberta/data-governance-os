@@ -20,7 +20,7 @@ Then open the documents it names (paths are in `catalogue/policies.yaml`; playbo
 
 To run data quality rules kept as an ODCS data contract, use `python tools/dgos.py dqcheck <contract.yaml> <extract.csv> [object]` (worked example in `examples/`).
 
-To score a completed maturity assessment workbook (a copy of `docs/generated/maturity-assessment.csv`), use `python tools/dgos.py assess <file.csv>`; capabilities and targets live in `catalogue/maturity.yaml`. `docs/generated/regulatory-horizon.md` lists frameworks by next review date; follow PRC-GOV-01 for regulatory change. `docs/generated/governance-calendar.md` lists every control by frequency and every metric by cadence; `docs/generated/control-self-assessment.csv` is the workbook control owners fill in each cycle. Issues, exceptions and changes that touch data follow PRC-GOV-02, PRC-GOV-03 and PRC-ARC-01. For people who don't use Git, `python tools/dgos.py export` builds `dist/dgos-catalogue.xlsx`, `dist/csv/` and `dist/dgos-policy-pack.docx`; `python tools/dgos.py dashboard <values.csv>` builds `dist/dashboard.html`.
+To score a completed maturity assessment workbook (a copy of `docs/generated/maturity-assessment.csv`), use `python tools/dgos.py assess <file.csv>`; capabilities and targets live in `catalogue/maturity.yaml`. `docs/generated/maturity-tool.html` is the same assessment as a browser page. `docs/generated/regulatory-horizon.md` lists frameworks by next review date; follow PRC-GOV-01 for regulatory change. `docs/generated/governance-calendar.md` lists every control by frequency and every metric by cadence; `docs/generated/control-self-assessment.csv` is the workbook control owners fill in each cycle. Issues, exceptions and changes that touch data follow PRC-GOV-02, PRC-GOV-03 and PRC-ARC-01. For people who don't use Git, `python tools/dgos.py export` builds `dist/dgos-catalogue.xlsx`, `dist/csv/` and `dist/dgos-policy-pack.docx`; `python tools/dgos.py dashboard <values.csv>` builds `dist/dashboard.html`.
 
 ## Add or change a catalogue entry
 Follow `ARCHITECTURE.md` §2 (ID prefixes and domain codes) and §5 (conventions). In short:
@@ -39,6 +39,9 @@ For work on a specific OSFI guideline, also load its skill. Each has a SKILL.md 
 - `osfi-b10`: Third-Party Risk Management, third-party data.
 
 To add a skill for another framework, copy one of these, keep paraphrase only, and cite catalogue IDs exactly: `validate` fails on any ID cited in a skill that the catalogue doesn't have.
+
+## Jurisdiction packs and mappings
+Provincial packs (for example `frameworks/alberta-pack.md`) are framework entries with `applicable: false` whose requirements are already mapped; an institution switches one on by setting `applicable: true`. Mappings to copyrighted standards (ISO/IEC 42001, ISO/IEC 27701, ISO 8000) and industry frameworks (CDMC) are pages in `frameworks/` that cite clause or control names only; they have no `REQ-` entries.
 
 ## Proportionality
 Standards give a **baseline** tier (any institution) and an **enhanced** tier (D-SIBs and complex institutions). When you add requirements to a standard, say which tier they belong to.

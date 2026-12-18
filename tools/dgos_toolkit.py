@@ -410,3 +410,205 @@ period. Starter dashboard: replace with the institution's BI tool once metrics a
     print(f"Wrote {out}: {counts['red']} red, {counts['amber']} amber, {counts['green']} green, "
           f"{counts['unrated']} not rated; {len(missing)} metrics without a value")
     return 0
+
+
+MATURITY_TOOL_JS = r"""
+(function () {
+  "use strict";
+  var DATA = JSON.parse(document.getElementById("dgos-data").textContent);
+  var KEY = "dgos-maturity-v1";
+  var COLS = ["capability", "capability_name", "level", "criterion_id", "criterion", "links", "evidence_to_look_for",
+              "met_Y_P_N_NA", "evidence_reference", "assessor_note", "challenge_note"];
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { state = {}; }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+  function el(tag, attrs, text) {
+    var n = document.createElement(tag);
+    if (attrs) { Object.keys(attrs).forEach(function (k) { n.setAttribute(k, attrs[k]); }); }
+    if (text !== undefined) { n.textContent = text; }
+    return n;
+  }
+  function ok(id) { var v = (state[id] && state[id].met) || ""; return v === "Y" || v === "NA"; }
+  function score(cap) {
+    var level = 1, gap = "";
+    for (var lv = 2; lv <= 5; lv++) {
+      var crit = DATA.rows.filter(function (r) { return r.capability === cap.id && r.level === lv; });
+      var miss = crit.filter(function (r) { return !ok(r.criterion_id); });
+      if (miss.length) { gap = miss[0].criterion_id; break; }
+      level = lv;
+    }
+    return {level: level, gap: gap};
+  }
+  function renderSummary() {
+    var body = document.getElementById("summary-body");
+    body.textContent = "";
+    var at = 0, total = 0;
+    DATA.capabilities.forEach(function (cap) {
+      var s = score(cap); total += s.level; if (s.level >= cap.target) { at++; }
+      var tr = el("tr");
+      tr.appendChild(el("td", null, cap.id + " " + cap.name));
+      tr.appendChild(el("td", null, String(s.level)));
+      tr.appendChild(el("td", null, String(cap.target)));
+      var gap = Math.max(0, cap.target - s.level);
+      tr.appendChild(el("td", {"class": gap ? "gap" : "met"}, gap ? gap + " below target" : "At or above target"));
+      tr.appendChild(el("td", null, s.gap || "-"));
+      body.appendChild(tr);
+    });
+    var n = DATA.capabilities.length;
+    var answered = DATA.rows.filter(function (r) { return state[r.criterion_id] && state[r.criterion_id].met; }).length;
+    document.getElementById("headline").textContent = "Average level " + (total / n).toFixed(1) + "; " + at + " of " + n +
+      " capabilities at or above target (MET-GOV-13: " + Math.round(100 * at / n) + "%). " + answered + " of " +
+      DATA.rows.length + " criteria answered.";
+  }
+  function renderCriteria() {
+    var root = document.getElementById("criteria");
+    root.textContent = "";
+    DATA.capabilities.forEach(function (cap) {
+      var det = el("details");
+      det.appendChild(el("summary", null, cap.id + " · " + cap.name + " (target " + cap.target + ")"));
+      var tbl = el("table");
+      var head = el("tr");
+      ["Criterion", "Level", "Criterion text", "Evidence to look for", "Met", "Evidence reference"].forEach(function (h) {
+        head.appendChild(el("th", {scope: "col"}, h));
+      });
+      var thead = el("thead"); thead.appendChild(head); tbl.appendChild(thead);
+      var tb = el("tbody");
+      DATA.rows.filter(function (r) { return r.capability === cap.id; }).forEach(function (r) {
+        var tr = el("tr");
+        tr.appendChild(el("td", null, r.criterion_id));
+        tr.appendChild(el("td", null, String(r.level)));
+        tr.appendChild(el("td", null, r.criterion));
+        tr.appendChild(el("td", null, r.evidence_to_look_for));
+        var sel = el("select", {"aria-label": "Met for " + r.criterion_id});
+        ["", "Y", "P", "N", "NA"].forEach(function (v) { sel.appendChild(el("option", {value: v}, v || "-")); });
+        sel.value = (state[r.criterion_id] && state[r.criterion_id].met) || "";
+        sel.addEventListener("change", function () {
+          state[r.criterion_id] = state[r.criterion_id] || {}; state[r.criterion_id].met = sel.value; save(); renderSummary();
+        });
+        var td = el("td"); td.appendChild(sel); tr.appendChild(td);
+        var inp = el("input", {type: "text", "aria-label": "Evidence reference for " + r.criterion_id});
+        inp.value = (state[r.criterion_id] && state[r.criterion_id].ev) || "";
+        inp.addEventListener("input", function () {
+          state[r.criterion_id] = state[r.criterion_id] || {}; state[r.criterion_id].ev = inp.value; save();
+        });
+        var td2 = el("td"); td2.appendChild(inp); tr.appendChild(td2);
+        tb.appendChild(tr);
+      });
+      tbl.appendChild(tb); det.appendChild(tbl); root.appendChild(det);
+    });
+  }
+  function csvCell(v) { v = String(v === undefined ? "" : v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
+  function exportCsv() {
+    var lines = [COLS.join(",")];
+    DATA.rows.forEach(function (r) {
+      var s = state[r.criterion_id] || {};
+      var row = Object.assign({}, r, {met_Y_P_N_NA: s.met || "", evidence_reference: s.ev || "", assessor_note: "", challenge_note: ""});
+      lines.push(COLS.map(function (c) { return csvCell(row[c]); }).join(","));
+    });
+    var blob = new Blob([lines.join("\n") + "\n"], {type: "text/csv"});
+    var a = el("a", {href: URL.createObjectURL(blob), download: "maturity-assessment-completed.csv"});
+    document.body.appendChild(a); a.click(); a.remove();
+  }
+  function parseCsv(text) {
+    var rows = [], row = [], cell = "", q = false;
+    for (var i = 0; i < text.length; i++) {
+      var ch = text[i];
+      if (q) { if (ch === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else { q = false; } } else { cell += ch; } }
+      else if (ch === '"') { q = true; }
+      else if (ch === ",") { row.push(cell); cell = ""; }
+      else if (ch === "\n" || ch === "\r") { if (ch === "\r" && text[i + 1] === "\n") { i++; } row.push(cell); rows.push(row); row = []; cell = ""; }
+      else { cell += ch; }
+    }
+    if (cell || row.length) { row.push(cell); rows.push(row); }
+    return rows;
+  }
+  function importCsv(file) {
+    var reader = new FileReader();
+    reader.onload = function () {
+      var rows = parseCsv(String(reader.result));
+      var h = rows.shift() || [];
+      var iid = h.indexOf("criterion_id"), imet = h.indexOf("met_Y_P_N_NA"), iev = h.indexOf("evidence_reference");
+      if (iid < 0 || imet < 0) { document.getElementById("msg").textContent = "That file has no criterion_id and met_Y_P_N_NA columns."; return; }
+      var known = {}; DATA.rows.forEach(function (r) { known[r.criterion_id] = true; });
+      var n = 0;
+      rows.forEach(function (r) {
+        var id = r[iid]; if (!known[id]) { return; }
+        var met = (r[imet] || "").trim().toUpperCase();
+        state[id] = {met: ["Y", "P", "N", "NA"].indexOf(met) >= 0 ? met : "", ev: iev >= 0 ? (r[iev] || "") : ""}; n++;
+      });
+      save(); renderCriteria(); renderSummary();
+      document.getElementById("msg").textContent = "Loaded " + n + " criteria from " + file.name + ".";
+    };
+    reader.readAsText(file);
+  }
+  document.getElementById("export").addEventListener("click", exportCsv);
+  document.getElementById("import").addEventListener("change", function (e) { if (e.target.files[0]) { importCsv(e.target.files[0]); } });
+  document.getElementById("clear").addEventListener("click", function () {
+    state = {}; save(); renderCriteria(); renderSummary(); document.getElementById("msg").textContent = "Cleared.";
+  });
+  renderCriteria(); renderSummary();
+})();
+"""
+
+MATURITY_TOOL_CSS = """
+:root { color-scheme: light dark; --bg: #ffffff; --fg: #1b1f24; --muted: #57606a; --line: #d0d7de; --ok: #1a7f37; --gap: #9a6700; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0d1117; --fg: #e6edf3; --muted: #9da7b3; --line: #30363d; --ok: #3fb950; --gap: #d29922; } }
+body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--fg); margin: 0 auto; max-width: 1100px; padding: 1.5rem; line-height: 1.45; }
+h1 { font-size: 1.5rem; margin-bottom: .25rem; } p.lead { color: var(--muted); margin-top: 0; }
+table { border-collapse: collapse; width: 100%; margin: .5rem 0 1rem; font-size: .9rem; }
+th, td { border-bottom: 1px solid var(--line); padding: .35rem .5rem; text-align: left; vertical-align: top; }
+td.met { color: var(--ok); } td.gap { color: var(--gap); }
+details { border: 1px solid var(--line); border-radius: 6px; margin: .5rem 0; padding: .25rem .75rem; }
+summary { cursor: pointer; font-weight: 600; padding: .25rem 0; }
+.controls { display: flex; gap: .75rem; flex-wrap: wrap; align-items: center; margin: 1rem 0; }
+button, select, input { font: inherit; } input[type=text] { width: 100%; min-width: 8rem; }
+#headline { font-weight: 600; } #msg { color: var(--muted); }
+"""
+
+
+def maturity_tool(c, rows, gen_dir) -> None:
+    """Self-contained HTML maturity self-assessment that scores in the browser like `dgos.py assess`."""
+    import html as _html
+    import json as _json
+    caps = [{"id": cap["id"], "name": cap["name"], "target": int(cap.get("target", 3))}
+            for cap in c["maturity"]["capabilities"]]
+    data = {"capabilities": caps,
+            "rows": [{k: r[k] for k in ("capability", "capability_name", "level", "criterion_id", "criterion", "links",
+                                        "evidence_to_look_for")} for r in rows]}
+    payload = _json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    page = f"""<!DOCTYPE html>
+<!-- GENERATED by tools/dgos.py maturity. Do not edit by hand. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DGOS maturity self-assessment</title>
+<style>{MATURITY_TOOL_CSS}</style>
+</head>
+<body>
+<h1>DGOS maturity self-assessment</h1>
+<p class="lead">{len(caps)} capabilities, {len(rows)} criteria, generated from the DGOS catalogue. Mark each criterion Y (met, with evidence),
+P (partly), N (not met) or NA (not applicable). A capability is at the highest level for which every criterion at that level and below is
+Y or NA. Answers stay in this browser only (local storage); nothing is sent anywhere. Export the CSV to keep a record, have it challenged by
+the second line, and score it with <code>python tools/dgos.py assess</code>.</p>
+<div class="controls">
+<button id="export" type="button">Export CSV</button>
+<label>Import a completed CSV <input id="import" type="file" accept=".csv,text/csv"></label>
+<button id="clear" type="button">Clear answers</button>
+<span id="msg" role="status"></span>
+</div>
+<h2>Results</h2>
+<p id="headline" role="status"></p>
+<table>
+<thead><tr><th scope="col">Capability</th><th scope="col">Level</th><th scope="col">Target</th><th scope="col">Gap</th><th scope="col">First unmet criterion</th></tr></thead>
+<tbody id="summary-body"></tbody>
+</table>
+<h2>Criteria</h2>
+<div id="criteria"></div>
+<script type="application/json" id="dgos-data">{payload}</script>
+<script>{MATURITY_TOOL_JS}</script>
+</body>
+</html>
+"""
+    (gen_dir / "maturity-tool.html").write_text(page, encoding="utf-8")
+    print(f"Wrote {gen_dir.name}/maturity-tool.html ({len(rows)} criteria)")

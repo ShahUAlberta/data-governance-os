@@ -149,7 +149,7 @@ controls:
     evidence: ["DQ tool rule catalogue or data contracts (examples/data-contracts/)", "Run logs (for example dgos.py dqcheck output)", "Threshold approvals"]
     metrics: [MET-DQ-01, MET-DQ-02]
     incident_types: [INC-DQ-01]
-    satisfies: [REQ-OSFI-E21-4.7-03, REQ-BCBS239-P3-01, REQ-PIPEDA-4.6-01, REQ-DMBOK-DQ-01]
+    satisfies: [REQ-OSFI-E21-4.7-03, REQ-BCBS239-P3-01, REQ-PIPEDA-4.6-01, REQ-DMBOK-DQ-01, REQ-ABPIPA-33-01]
 
   - id: CTL-DQ-002
     title: Data quality issues logged, prioritised and remediated within SLA
@@ -361,7 +361,7 @@ controls:
     evidence: ["Privacy breach register", "Harm assessments", "OPC reports and notices to individuals", "Incident and complaint logs used for reconciliation"]
     metrics: [MET-PRV-01, MET-PRV-02]
     incident_types: [INC-PRV-01]
-    satisfies: [REQ-PIPEDA-10.1-01, REQ-PIPEDA-10.2-01, REQ-PIPEDA-10.3-01, REQ-OSFI-E21-4.7-06, REQ-PIPEDA-4.1-01]
+    satisfies: [REQ-PIPEDA-10.1-01, REQ-PIPEDA-10.2-01, REQ-PIPEDA-10.3-01, REQ-OSFI-E21-4.7-06, REQ-PIPEDA-4.1-01, REQ-ABPIPA-34.1-01, REQ-ABPIPA-37.1-01]
 
   - id: CTL-GOV-008
     title: Role-based data training completed on time by owners, custodians, model and AI roles, executives and data risk staff
@@ -511,7 +511,7 @@ controls:
     evidence: ["Personal information inventory", "Published privacy policy and notices", "Appropriateness assessments"]
     metrics: [MET-PRV-03]
     incident_types: [INC-PRV-01]
-    satisfies: [REQ-PIPEDA-4.1-01, REQ-PIPEDA-4.2-01, REQ-PIPEDA-4.8-01]
+    satisfies: [REQ-PIPEDA-4.1-01, REQ-PIPEDA-4.2-01, REQ-PIPEDA-4.8-01, REQ-ABPIPA-5-01]
 
   - id: CTL-PRV-003
     title: Consent captured in a form suited to sensitivity, recorded, and withdrawals honoured on time
@@ -556,7 +556,7 @@ controls:
     evidence: ["Access and correction request log", "Complaint log and outcomes", "Extension notices"]
     metrics: [MET-PRV-06, MET-PRV-07]
     incident_types: [INC-PRV-01]
-    satisfies: [REQ-PIPEDA-4.9-01, REQ-PIPEDA-4.10-01, REQ-PIPEDA-4.6-01]
+    satisfies: [REQ-PIPEDA-4.9-01, REQ-PIPEDA-4.10-01, REQ-PIPEDA-4.6-01, REQ-ABPIPA-28-01]
 
   - id: CTL-PRV-006
     title: Service providers processing personal information assessed and bound by contract to comparable protection
@@ -571,7 +571,7 @@ controls:
     evidence: ["Third-party register", "Privacy due diligence assessments", "Contract clause checklist"]
     metrics: [MET-PRV-08]
     incident_types: [INC-PRV-01]
-    satisfies: [REQ-PIPEDA-4.1.3-01, REQ-PIPEDA-4.7-01]
+    satisfies: [REQ-PIPEDA-4.1.3-01, REQ-PIPEDA-4.7-01, REQ-ABPIPA-13.1-01]
 
   - id: CTL-CLS-003
     title: Data stores classified, and discovery scans find and fix data held outside its classification controls
@@ -601,7 +601,7 @@ controls:
     evidence: ["Encryption configuration evidence", "Key management records", "DLP policy and coverage report", "Cryptographic standard review"]
     metrics: [MET-CLS-06]
     incident_types: [INC-PRV-01, INC-CLS-01]
-    satisfies: [REQ-OSFI-B13-3.2.2-01, REQ-OSFI-B13-3.2.5-01, REQ-NISTCSF2-PRDS-01, REQ-PIPEDA-4.7-01]
+    satisfies: [REQ-OSFI-B13-3.2.2-01, REQ-OSFI-B13-3.2.5-01, REQ-NISTCSF2-PRDS-01, REQ-PIPEDA-4.7-01, REQ-ABPIPA-34-01]
 
   - id: CTL-CLS-005
     title: Access to sensitive data limited to screened, approved people and systems, with unauthorised access detected and escalated
@@ -616,7 +616,7 @@ controls:
     evidence: ["Access lists and screening records", "Recertification records", "Access monitoring alerts and triage log"]
     metrics: [MET-CLS-07]
     incident_types: [INC-PRV-01, INC-CLS-01]
-    satisfies: [REQ-OSFI-IS-8-02]
+    satisfies: [REQ-OSFI-IS-8-02, REQ-ABPIPA-34-01]
 
   - id: CTL-RET-001
     title: Retention schedule covers every record class, including FINTRAC records, and is applied in data stores
@@ -631,7 +631,7 @@ controls:
     evidence: ["Retention schedule", "Store-to-schedule mapping", "Legal hold register", "Disposal run logs"]
     metrics: [MET-RET-01, MET-RET-02]
     incident_types: [INC-RET-01]
-    satisfies: [REQ-FINTRAC-REC-01, REQ-PIPEDA-4.5-01, REQ-NISTCSF2-IDAM-08]
+    satisfies: [REQ-FINTRAC-REC-01, REQ-PIPEDA-4.5-01, REQ-NISTCSF2-IDAM-08, REQ-ABPIPA-35-01]
 
   - id: CTL-RET-002
     title: Data and media disposed of securely, with evidence, and never under legal hold
@@ -863,3 +863,20 @@ controls:
     metrics: [MET-GOV-22, MET-GOV-23]
     incident_types: [INC-OWN-01]
     satisfies: [REQ-OSFI-E21-1.2-01, REQ-NISTCSF2-GVOV-01]
+
+  # v1.2 (2026-12-18): OSFI Guideline B-15 climate data (enhanced tier).
+  - id: CTL-RPT-005
+    title: Climate risk and disclosure data identified as CDEs, sourced and proxied under documented rules, aggregated on demand and controlled like financial reporting data
+    domain: RPT
+    type: detective
+    policy: POL-03
+    standard: STD-RPT-01
+    owner_role: Chief Risk Officer
+    frequency: annual
+    status: review
+    test: "Before each annual climate disclosure, confirm the climate data inventory (STD-RPT-01 s.9) lists the climate CDEs (asset locations, emissions by scope and category, exposures by sector and geography) with owners, sources, DQ rules and each proxy's method, approval and share of exposure covered. Reconcile disclosed exposure totals to the general ledger or risk system. Trace a sample of disclosed figures to source. Confirm a concentration report by geography, sector, product and counterparty can be produced within the target time, that year-on-year changes from data or method are explained, and that disclosure controls were tested on the same basis as financial reporting controls."
+    evidence: ["Climate data inventory", "Proxy register with approvals", "Reconciliation and trace-to-source workpapers", "Concentration report", "Disclosure control test results"]
+    metrics: [MET-RPT-05, MET-RPT-06]
+    incident_types: [INC-DQ-02]
+    satisfies: [REQ-OSFI-B15-1.3-01, REQ-OSFI-B15-1.3-02, REQ-OSFI-B15-2.4-01]
+
