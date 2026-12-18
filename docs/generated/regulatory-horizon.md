@@ -10,7 +10,6 @@ Each framework's next review is the earlier of its `review_by` date (if set) and
 | 2027-05-01 (review_by) | OSFI-E23: Guideline E-23: Model Risk Management (2027) | issued-not-yet-effective | yes | 2027-05-01 | 2026-12-17 | 11 |
 | 2027-06-03 | DAMA-DMBOK: DAMA-DMBOK: Data Management Body of Knowledge (2nd ed., revised) | in-force | yes |  | 2026-12-05 | 5 |
 | 2027-06-13 | OSFI-CG: Corporate Governance Guideline (2018) | in-force | yes |  | 2026-12-15 | 2 |
-| 2027-06-13 | OSFI-E21: Guideline E-21: Operational Risk Management and Resilience | in-force | yes | 2026-09-01 | 2026-12-15 | 13 |
 | 2027-06-13 | OSFI-TCSIR: Technology and Cyber Security Incident Reporting (Advisory) | in-force | yes | 2021-08-13 | 2026-12-15 | 1 |
 | 2027-06-15 | AB-PIPA: Alberta Personal Information Protection Act | in-force | no |  | 2026-12-17 | 0 |
 | 2027-06-15 | BCBS-239: Principles for effective risk data aggregation and risk reporting | in-force | yes |  | 2026-12-17 | 14 |
@@ -20,5 +19,6 @@ Each framework's next review is the earlier of its `review_by` date (if set) and
 | 2027-06-15 | OSFI-AI-BULLETIN: Technology Risk Bulletin: Generative and Agentic Artificial Intelligence | in-force | yes |  | 2026-12-17 | 6 |
 | 2027-06-15 | OSFI-B10: Guideline B-10: Third-Party Risk Management | in-force | yes | 2024-05-01 | 2026-12-17 | 11 |
 | 2027-06-15 | OSFI-B13: Guideline B-13: Technology and Cyber Risk Management | in-force | yes | 2024-01-01 | 2026-12-17 | 6 |
+| 2027-06-15 | OSFI-E21: Guideline E-21: Operational Risk Management and Resilience | in-force | yes | 2026-09-01 | 2026-12-17 | 13 |
 | 2027-06-15 | OSFI-IS: Integrity and Security Guideline | in-force | yes |  | 2026-12-17 | 4 |
 | 2027-06-15 | PIPEDA: Personal Information Protection and Electronic Documents Act, Part 1 (incl. Schedule 1 principles and Breach of Security Safeguards Regulations) | in-force | yes |  | 2026-12-17 | 14 |
