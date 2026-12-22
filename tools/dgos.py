@@ -436,26 +436,22 @@ def selfcheck(c) -> None:
     planned_pol = [p for p in c["policies"] if p.get("status") == "planned"]
     req_fw = {r["framework"] for r in c["requirements"]}
     unmapped = [f for f in c["frameworks"] if f.get("applicable") and f["id"] not in req_fw]
-    out += [
-        "",
-        "## Not yet assessable",
-        "",
-        "The catalogue does not yet have controls for these areas, so a high score above says nothing about them. "
-        "Rate them 0 to 1 by judgement and say so when you report.",
-        "",
-        "**Domains with no controls yet:** " + ", ".join(f"{k} ({v})" for k, v in DOMAINS.items() if k not in assessed) + ".",
-        "",
-        "**Planned policies:** " + ", ".join(f"{p['id']} {p['title']}" for p in planned_pol) + ".",
-        "",
-        "**Planned standards:** " + ", ".join(f"{s['id']} {s['title']}" for s in planned_std) + ".",
-        "",
-        "**Applicable frameworks with no requirements mapped:** "
-        + (", ".join(f"{f['id']}" for f in unmapped) if unmapped else "none") + ".",
-        "",
-        "POL-01 clauses 5.7 to 5.12 (data risk strategy, architecture and lineage, classification, incident escalation, "
-        "training for all data roles, critical data mapped to critical operations) are tagged with the release that brings "
-        "their controls.",
+    gaps = [
+        ("Domains with no controls yet", [f"{k} ({v})" for k, v in DOMAINS.items() if k not in assessed]),
+        ("Planned policies", [f"{p['id']} {p['title']}" for p in planned_pol]),
+        ("Planned standards", [f"{s['id']} {s['title']}" for s in planned_std]),
+        ("Applicable frameworks with no requirements mapped", [f["id"] for f in unmapped]),
     ]
+    out += ["", "## Not yet assessable", ""]
+    if any(items for _, items in gaps):
+        out.append("The catalogue does not yet have controls for these areas, so a high score above says nothing about them. "
+                   "Rate them 0 to 1 by judgement and say so when you report.")
+        for label, items in gaps:
+            if items:
+                out += ["", f"**{label}:** " + ", ".join(items) + "."]
+    else:
+        out.append("None. Every domain has controls, every policy and standard is written, and every applicable framework "
+                   "has requirements mapped.")
     (GEN / "maturity-selfcheck.md").write_text("\n".join(out) + "\n", encoding="utf-8")
     print(f"Wrote {GEN.relative_to(ROOT)}/maturity-selfcheck.md and maturity-selfcheck.csv ({len(rows)} questions)")
 

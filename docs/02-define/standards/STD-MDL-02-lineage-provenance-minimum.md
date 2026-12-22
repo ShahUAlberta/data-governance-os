@@ -9,7 +9,7 @@
 | Controls | CTL-MDL-002 |
 | Supports | REQ-OSFI-E23-D-03, REQ-OSFI-AI-BULLETIN-01 |
 
-This is a minimum standard. It sets the least lineage and provenance that must exist for data feeding models and AI uses, so that OSFI Guideline E-23 and the OSFI AI bulletin can be met before the full lineage and metadata standards arrive with BCBS 239 work in v0.5. It is written so the v0.5 standard can extend it without rework.
+This is a minimum standard. It sets the least lineage and provenance that must exist for data feeding models and AI uses, so that OSFI Guideline E-23 and the OSFI AI bulletin can be met without waiting for enterprise-wide lineage. [STD-MDL-03](STD-MDL-03-metadata-lineage.md) extends it to the full metadata and lineage standard.
 
 ## 1. Scope
 Every input data set of an in-scope model (STD-AIM-01) and every data source used by a registered AI use (STD-AIM-02), including sources used for training, fine-tuning, retrieval or grounding.

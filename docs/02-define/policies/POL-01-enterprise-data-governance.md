@@ -43,7 +43,7 @@ All data created, acquired, stored, processed, shared or disposed of by [Institu
 5.5 Data incidents are reported and managed per the data incident standard.
 5.6 Exceptions to this policy require a time-bound, documented exception approved per §6.
 5.7 A data risk management strategy and a programme to deliver it are approved, resourced and reviewed at least annually, alongside the board-approved data risk appetite (POL-02, CTL-GOV-005).
-5.8 Data architecture and infrastructure for critical data can collect, aggregate, trace the lineage of and report that data across the enterprise (STD-ARC-01, CTL-ARC-001). Full lineage standards follow in the lineage release.
+5.8 Data architecture and infrastructure for critical data can collect, aggregate, trace the lineage of and report that data across the enterprise (STD-ARC-01, CTL-ARC-001). Lineage and metadata standards are STD-MDL-02 and STD-MDL-03 (CTL-MDL-002, CTL-MDL-003).
 5.9 Data is classified by sensitivity and protected in line with its classification across its lifecycle (POL-04). The scheme and handling rules are in STD-CLS-01 (CTL-CLS-001, CTL-CLS-003 to CTL-CLS-005).
 5.10 Data incidents, including privacy breaches, are escalated and responded to under the data incident standard (STD-GOV-03), with severity-based timelines and external notification checks (CTL-GOV-007).
 5.11 Everyone who manages or oversees data, including owners, stewards and custodians, completes role-based training (STD-GOV-04, CTL-GOV-008; stewards CTL-OWN-002).
@@ -56,4 +56,4 @@ Exceptions are requested through the DGO, risk-assessed, approved by the data ow
 Data risk is measured against the approved appetite. The CDO reports programme KPIs and data KRIs quarterly to the Executive Risk Committee and annually to the Board Risk Committee (MET-GOV-01, MET-GOV-03, MET-GOV-04, MET-OWN-01, MET-DQ-01, MET-DQ-04).
 
 ## 8. Related documents
-POL-02 to POL-10; STD-GOV-01; STD-GOV-03; STD-GOV-04; STD-ARC-01; STD-OWN-01; STD-DQ-01; STD-MDL-01. Standards marked planned in [catalogue/policies.yaml](../../../catalogue/policies.yaml) are not yet written.
+POL-02 to POL-10; STD-GOV-01; STD-GOV-03; STD-GOV-04; STD-ARC-01; STD-OWN-01; STD-DQ-01; STD-MDL-01. The full list is in the [policy pack index](../../generated/policy-pack.md).
