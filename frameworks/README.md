@@ -1,6 +1,6 @@
 # Frameworks
 
-One plain-language summary per framework is planned here: what it is, who it applies to, its key data-related expectations (paraphrased), and how DGOS maps it. The machine-readable register is [catalogue/frameworks.yaml](../catalogue/frameworks.yaml).
+How DGOS aligns to external frameworks, with a page for each one that needs a pack, mapping or tracking note. The machine-readable register is [catalogue/frameworks.yaml](../catalogue/frameworks.yaml).
 
 ## Alignment logic
 
@@ -16,4 +16,4 @@ One plain-language summary per framework is planned here: what it is, who it app
 
 Written: [bcbs-239.md](bcbs-239.md) (v0.5 pack with principle map and self-assessment); [bill-c36-delta.md](bill-c36-delta.md) (v0.6 tracking table); [nist-csf-2.md](nist-csf-2.md) (v0.7 data outcome mapping); [consumer-driven-banking.md](consumer-driven-banking.md) (v0.8 tracking note and switch-on checklist); [alberta-pack.md](alberta-pack.md) (v1.2 Alberta PIPA jurisdiction pack); mappings [iso-iec-42001.md](iso-iec-42001.md), [iso-iec-27701.md](iso-iec-27701.md), [cdmc.md](cdmc.md) and [iso-8000.md](iso-8000.md) (v1.2). B-15 climate data is in [STD-RPT-01 §9](../docs/02-define/standards/STD-RPT-01-regulatory-reporting-euc.md#9-climate-risk-and-disclosure-data-osfi-guideline-b-15).
 
-Backlog (not written yet; the register in `catalogue/frameworks.yaml` and the requirements carry the detail for now): `dama-dmbok.md`, `osfi-e21.md`, `osfi-b13.md`, `osfi-b10.md`, `osfi-e23.md`, `osfi-corporate-governance.md`, `osfi-integrity-security.md`, `osfi-ai-bulletin.md`, `pipeda.md`, `bill-c36-ppcda.md`, `nist-privacy-framework.md`.
+Frameworks without a page here are covered by their register entry in `catalogue/frameworks.yaml`, their requirements and the [crosswalk](../docs/generated/crosswalk.md); OSFI Guidelines E-21, E-23 and B-10 also have section maps in `.claude/skills/`.

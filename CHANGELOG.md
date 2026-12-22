@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+Clean-up after the 2026-12-22 completeness check. Catalogue unchanged.
+- `frameworks/README.md`: dropped the backlog of 11 framework summaries; the register, requirements, crosswalk and guideline skills cover that ground.
+- Wording that described finished work as still to come corrected in POL-01, STD-MDL-02, the data risk appetite template (lineage and privacy KRIs now named) and the generated maturity self-check, which now lists only real gaps.
+- ROADMAP: the v1.2 row is back inside the table.
+
 ## v1.2.0 (2026-12-18)
 Packs and mappings: the ideas backlog. Requirements 97 → 108, controls 57 → 58, metrics 82 → 84; framework entries 17 → 22.
 - Alberta jurisdiction pack (`frameworks/alberta-pack.md`): eight REQ-ABPIPA- requirements (compliance designate and policies, service providers outside Canada, 45-day access, accuracy, security, notice to the Commissioner, notice to individuals, retention), mapped to existing privacy, classification, DQ and retention controls. `AB-PIPA` stays `applicable: false` until an institution switches it on; the pack lists the playbook and register changes to make then. Breach duties checked against OIPC Alberta guidance (April 2024) and section numbers against the King's Printer consolidation; reform consultation tracked, no bill. OSFI Guideline B-15 is `applicable: true` by default because it applies to every bank and federally regulated insurer, DGOS's core audience; its controls sit in the enhanced tier.

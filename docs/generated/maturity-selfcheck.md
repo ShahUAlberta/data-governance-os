@@ -150,14 +150,4 @@ Average the ratings in each domain, then read the level from this table. Report 
 
 ## Not yet assessable
 
-The catalogue does not yet have controls for these areas, so a high score above says nothing about them. Rate them 0 to 1 by judgement and say so when you report.
-
-**Domains with no controls yet:** .
-
-**Planned policies:** .
-
-**Planned standards:** .
-
-**Applicable frameworks with no requirements mapped:** none.
-
-POL-01 clauses 5.7 to 5.12 (data risk strategy, architecture and lineage, classification, incident escalation, training for all data roles, critical data mapped to critical operations) are tagged with the release that brings their controls.
+None. Every domain has controls, every policy and standard is written, and every applicable framework has requirements mapped.
