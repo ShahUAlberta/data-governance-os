@@ -1,0 +1,12 @@
+domain_id,step,step_name,standard,exit_check,responsible,planned_date,completed_date,evidence,status,notes
+DOM-03,1,Kick-off and scope,STD-OWN-01,Scope note agreed,DGO,2027-02-01,,,not started,
+DOM-03,2,Owner acceptance and stewards,STD-OWN-01; PRC-OWN-01,Signed acceptance; stewards in register,Data owner,2027-02-12,,,not started,
+DOM-03,3,Identify CDEs,STD-MDL-01,CDE list approved by owner,Lead steward,2027-02-26,,,not started,
+DOM-03,4,Define CDEs,STD-MDL-03,Definitions approved,Lead steward,2027-03-12,,,not started,
+DOM-03,5,Classify,STD-CLS-01,Classification recorded; access matches,Data owner,2027-03-12,,,not started,
+DOM-03,6,Trace lineage and map to critical operations,STD-MDL-02; STD-MDL-03; PRC-OPS-01,Lineage reviewed by owner,Lead steward,2027-03-26,,,not started,
+DOM-03,7,DQ rules and thresholds,STD-DQ-01,Rules running; thresholds approved,Lead steward,2027-04-02,,,not started,
+DOM-03,8,Personal information; retention; third parties,STD-PRV-01; STD-RET-01; STD-SHR-01,Registers updated,Lead steward,2027-04-09,,,not started,
+DOM-03,9,Data risk assessment,STD-GOV-02,Assessment recorded with second-line challenge,Data owner,2027-04-09,,,not started,
+DOM-03,10,Dashboard,STD-DQ-01,Domain on steward and Council dashboards,DGO,2027-04-16,,,not started,
+DOM-03,11,Handover to BAU,STD-GOV-01; PRC-GOV-02; PRC-GOV-03,Handover signed by owner and DGO,Data owner,2027-04-23,,,not started,

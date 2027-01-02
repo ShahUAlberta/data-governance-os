@@ -1,0 +1,174 @@
+# Policy architecture. One umbrella policy plus subordinate policies; each with standards.
+policies:
+  - id: POL-01
+    title: Enterprise Data Governance Policy
+    approver: Board Risk Committee
+    status: draft
+    path: docs/02-define/policies/POL-01-enterprise-data-governance.md
+    standards: [STD-GOV-01, STD-OWN-01, STD-GOV-03, STD-GOV-04]
+  - id: POL-02
+    title: Data Risk Management Policy
+    approver: Executive Risk Committee
+    status: draft
+    path: docs/02-define/policies/POL-02-data-risk-management.md
+    standards: [STD-GOV-02]
+  - id: POL-03
+    title: Data Quality Policy
+    approver: Executive Risk Committee
+    status: draft
+    path: docs/02-define/policies/POL-03-data-quality.md
+    standards: [STD-DQ-01, STD-RPT-01]
+  - id: POL-04
+    title: Data Classification and Handling Policy
+    approver: Executive Risk Committee
+    status: draft
+    path: docs/02-define/policies/POL-04-classification-handling.md
+    standards: [STD-CLS-01]
+  - id: POL-05
+    title: Privacy and Personal Information Policy
+    approver: Board Risk Committee
+    status: draft
+    path: docs/02-define/policies/POL-05-privacy-personal-information.md
+    standards: [STD-PRV-01]
+  - id: POL-06
+    title: Records and Data Retention Policy
+    approver: Executive Risk Committee
+    status: draft
+    path: docs/02-define/policies/POL-06-records-retention.md
+    standards: [STD-RET-01]
+  - id: POL-07
+    title: Metadata, Lineage and Critical Data Elements Policy
+    approver: Executive Risk Committee
+    status: draft
+    path: docs/02-define/policies/POL-07-metadata-lineage-cde.md
+    standards: [STD-MDL-01, STD-MDL-02, STD-MDL-03, STD-ARC-01]
+  - id: POL-08
+    title: Data Sharing and Third-Party Data Policy
+    approver: Executive Risk Committee
+    status: draft
+    path: docs/02-define/policies/POL-08-data-sharing-third-party.md
+    standards: [STD-SHR-01]
+  - id: POL-09
+    title: Data for Models and AI Policy
+    approver: Executive Risk Committee
+    status: draft
+    path: docs/02-define/policies/POL-09-data-for-models-ai.md
+    standards: [STD-AIM-01, STD-AIM-02]
+  - id: POL-10
+    title: Reference and Master Data Policy
+    approver: Executive Risk Committee
+    status: draft
+    path: docs/02-define/policies/POL-10-reference-master-data.md
+
+standards:
+  - id: STD-GOV-01
+    title: Data Governance Bodies and Decision Rights Standard
+    status: draft
+    path: docs/02-define/standards/STD-GOV-01-bodies-decision-rights.md
+  - id: STD-GOV-02
+    title: Data Risk Assessment Standard
+    status: draft
+    path: docs/02-define/standards/STD-GOV-02-data-risk-assessment.md
+  - id: STD-OWN-01
+    title: Data Ownership and Stewardship Standard
+    status: draft
+    path: docs/02-define/standards/STD-OWN-01-ownership-stewardship.md
+  - id: STD-DQ-01
+    title: Data Quality Standard for Critical Data Elements
+    status: draft
+    path: docs/02-define/standards/STD-DQ-01-data-quality-cde.md
+  - id: STD-MDL-01
+    title: Critical Data Element Identification and Inventory Standard
+    status: draft
+    path: docs/02-define/standards/STD-MDL-01-cde-identification.md
+  # Planned standards added 2026-12-06 from the roadmap validation review (gaps named in OSFI E-21 s.4.7, E-23, the OSFI AI bulletin and BCBS 239 findings).
+  - id: STD-GOV-03
+    title: Data Incident Management and Escalation Standard
+    status: draft
+    path: docs/02-define/standards/STD-GOV-03-data-incident-management.md
+  - id: STD-GOV-04
+    title: Data Training and Literacy Standard
+    status: draft
+    path: docs/02-define/standards/STD-GOV-04-training-literacy.md
+  - id: STD-ARC-01
+    title: Data Architecture Principles Standard
+    status: draft
+    path: docs/02-define/standards/STD-ARC-01-data-architecture-principles.md
+  - id: STD-RPT-01
+    title: Regulatory Reporting and End-User Computing Standard
+    status: draft
+    path: docs/02-define/standards/STD-RPT-01-regulatory-reporting-euc.md
+  - id: STD-AIM-01
+    title: Model Data Standard
+    status: draft
+    path: docs/02-define/standards/STD-AIM-01-model-data.md
+  - id: STD-AIM-02
+    title: AI Tool Data Use Standard
+    status: draft
+    path: docs/02-define/standards/STD-AIM-02-ai-tool-data-use.md
+  - id: STD-MDL-02
+    title: Minimum Lineage and Provenance Standard
+    status: draft
+    path: docs/02-define/standards/STD-MDL-02-lineage-provenance-minimum.md
+  - id: STD-MDL-03
+    title: Metadata and Lineage Standard
+    status: draft
+    path: docs/02-define/standards/STD-MDL-03-metadata-lineage.md
+  - id: STD-CLS-01
+    title: Data Classification and Handling Standard
+    status: draft
+    path: docs/02-define/standards/STD-CLS-01-classification-handling.md
+  - id: STD-RET-01
+    title: Retention Schedule and Disposal Standard
+    status: draft
+    path: docs/02-define/standards/STD-RET-01-retention-disposal.md
+  - id: STD-PRV-01
+    title: Personal Information Handling Standard
+    status: draft
+    path: docs/02-define/standards/STD-PRV-01-personal-information-handling.md
+  - id: STD-SHR-01
+    title: Third-Party Data and Data Sharing Standard
+    status: draft
+    path: docs/02-define/standards/STD-SHR-01-third-party-data-sharing.md
+
+procedures:
+  - id: PRC-OWN-01
+    title: Data Owner Appointment, Acceptance and Vacancy Procedure
+    parent: STD-OWN-01
+    status: draft
+    path: docs/01-establish/PRC-OWN-01-owner-appointment.md
+  - id: PRC-OPS-01
+    title: Critical Operations Data Mapping Procedure
+    parent: STD-GOV-02
+    status: draft
+    path: docs/03-implement/PRC-OPS-01-critical-operations-data-mapping.md
+  - id: PRC-PRV-01
+    title: Real Risk of Significant Harm Assessment Procedure
+    parent: STD-GOV-03
+    status: draft
+    path: docs/03-implement/PRC-PRV-01-rrosh-assessment.md
+  - id: PRC-GOV-01
+    title: Regulatory Change Procedure
+    parent: STD-GOV-01
+    status: draft
+    path: docs/07-improve/PRC-GOV-01-regulatory-change.md
+  - id: PRC-OWN-02
+    title: Domain Onboarding Procedure
+    parent: STD-OWN-01
+    status: draft
+    path: docs/03-implement/PRC-OWN-02-domain-onboarding.md
+  - id: PRC-GOV-02
+    title: Data Issue Management Procedure
+    parent: STD-GOV-01
+    status: draft
+    path: docs/04-operate/PRC-GOV-02-data-issue-management.md
+  - id: PRC-GOV-03
+    title: Policy and Standard Exception Procedure
+    parent: STD-GOV-01
+    status: draft
+    path: docs/04-operate/PRC-GOV-03-policy-exceptions.md
+  - id: PRC-ARC-01
+    title: Data Change Control Procedure
+    parent: STD-ARC-01
+    status: draft
+    path: docs/04-operate/PRC-ARC-01-data-change-control.md

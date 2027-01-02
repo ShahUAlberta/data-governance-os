@@ -1,0 +1,31 @@
+name: validate-catalogue
+on:
+  push:
+  pull_request:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python tools/dgos.py validate
+      - name: Run the example data contract checks
+        run: python tools/dgos.py dqcheck examples/data-contracts/loan-facility-balances.odcs.yaml examples/data/loan-facility-balances-sample.csv
+      - name: Score the example maturity assessment
+        run: python tools/dgos.py assess examples/maturity/assessment-example.csv
+      - name: Build the Excel, CSV and Word exports
+        run: python tools/dgos.py export
+      - name: Build the starter dashboard from the example values
+        run: python tools/dgos.py dashboard examples/dashboard/metric-values-example.csv
+      - name: Build the web site (not published)
+        run: |
+          pip install -r requirements-site.txt
+          python tools/build_site.py
+      - name: Check generated outputs are up to date
+        run: |
+          python tools/dgos.py generate
+          git status --porcelain docs/generated/
+          test -z "$(git status --porcelain docs/generated/)" || (echo "Run 'python tools/dgos.py generate' and commit the result" && exit 1)

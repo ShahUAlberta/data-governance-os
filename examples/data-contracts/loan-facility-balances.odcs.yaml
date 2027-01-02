@@ -1,0 +1,172 @@
+# Example data contract for one CDE interface, in Open Data Contract Standard (ODCS) v3.2.0 format.
+# Illustrative only: names, systems and thresholds are examples. Run it with:
+#   python tools/dgos.py dqcheck examples/data-contracts/loan-facility-balances.odcs.yaml examples/data/loan-facility-balances-sample.csv
+apiVersion: v3.2.0
+kind: DataContract
+id: dgos-example-loan-facility-balances
+name: loan_facility_balances
+version: 1.0.0
+status: draft
+domain: DOM-03 Commercial and Lending
+description:
+  purpose: "Month-end outstanding principal by loan facility, from the loan servicing system of record to the regulatory reporting and capital calculation platforms."
+  usage: "Capital adequacy returns, large exposures reporting, credit risk models (PD), financial statements."
+  limitations: "Excludes accrued interest and fees. Facilities in CAD and USD only. Legacy facilities migrated before 2015 may lack an origination date."
+tags: [dgos-example, cde, regulatory-reporting, bcbs-239]
+customProperties:
+  - property: dgosDataOwner
+    value: EVP Commercial and Lending
+  - property: dgosSteward
+    value: "[name]"
+  - property: dgosLineageRef
+    value: LIN-0031
+  - property: dgosStandards
+    value: "STD-DQ-01; STD-MDL-03; STD-RPT-01"
+schema:
+  - name: loan_facility_balance
+    physicalName: LNSVC.FACILITY_BALANCE_ME
+    physicalType: table
+    logicalType: object
+    description: "One row per active loan facility at the month-end reporting date."
+    dataGranularityDescription: "Facility by reporting date."
+    quality:
+      - id: lfb-row-count
+        metric: rowCount
+        mustBeGreaterThan: 0
+        dimension: completeness
+        description: "Extract is not empty."
+      - id: lfb-facility-date-unique
+        metric: duplicateValues
+        arguments:
+          properties: [facility_id, reporting_date]
+        mustBe: 0
+        dimension: uniqueness
+        description: "One row per facility per reporting date."
+      - id: lfb-reconciles-to-gl
+        type: sql
+        dimension: accuracy
+        description: "Total outstanding principal by currency reconciles to the general ledger loan control accounts within 0.01%. Runs in the reporting warehouse (CTL-DQ-003), not in dqcheck."
+        query: "SELECT ABS(SUM(f.outstanding_principal_balance) - g.balance) / g.balance * 100 FROM ${object} f JOIN gl_loan_control g ON g.currency_code = f.currency_code GROUP BY g.balance"
+        mustBeLessOrEqualTo: 0.01
+    properties:
+      - name: facility_id
+        businessName: Loan facility identifier
+        logicalType: string
+        physicalType: VARCHAR(20)
+        primaryKey: true
+        primaryKeyPosition: 1
+        required: true
+        classification: internal
+        quality:
+          - id: facility-id-format
+            metric: invalidValues
+            arguments:
+              pattern: "^FAC-[0-9]{6}$"
+            mustBe: 0
+            dimension: conformity
+      - name: reporting_date
+        businessName: Reporting date
+        logicalType: date
+        logicalTypeOptions:
+          format: yyyy-MM-dd
+        required: true
+        classification: internal
+      - name: counterparty_id
+        businessName: Enterprise counterparty identifier
+        description: "Enterprise identifier from the counterparty golden source (POL-10)."
+        logicalType: string
+        required: true
+        classification: confidential
+        quality:
+          - id: counterparty-id-format
+            metric: invalidValues
+            arguments:
+              pattern: "^CP-[0-9]{8}$"
+            mustBe: 0
+            dimension: conformity
+      - name: outstanding_principal_balance
+        businessName: Outstanding principal balance
+        description: "Principal owed on the facility at the reporting date, excluding accrued interest and fees (CDE-DOM03-001)."
+        logicalType: number
+        physicalType: DECIMAL(18,2)
+        required: true
+        criticalDataElement: true
+        classification: confidential
+        customProperties:
+          - property: dgosCdeId
+            value: CDE-DOM03-001
+          - property: dgosWeight
+            value: 3
+          - property: dgosRequiredDimensions
+            value: [completeness, validity, accuracy, consistency, timeliness]
+        quality:
+          - id: principal-no-nulls
+            metric: nullValues
+            mustBe: 0
+            dimension: completeness
+          - id: principal-non-negative-2dp
+            metric: invalidValues
+            arguments:
+              pattern: "^[0-9]+(\\.[0-9]{1,2})?$"
+            mustBe: 0
+            dimension: conformity
+            description: "Non-negative amount with at most two decimal places."
+          - id: principal-consistent-with-limit
+            type: sql
+            dimension: consistency
+            description: "Outstanding principal does not exceed the authorised limit by more than 10% (runs in the warehouse)."
+            query: "SELECT COUNT(*) FROM ${object} WHERE outstanding_principal_balance > authorised_limit * 1.1"
+            mustBe: 0
+      - name: authorised_limit
+        businessName: Authorised facility limit
+        logicalType: number
+        required: true
+        classification: confidential
+        quality:
+          - id: limit-positive
+            metric: invalidValues
+            arguments:
+              pattern: "^(?!0+(\\.0+)?$)[0-9]+(\\.[0-9]{1,2})?$"
+            mustBe: 0
+            dimension: conformity
+      - name: currency_code
+        businessName: Facility currency
+        description: "ISO 4217 code from the currency reference data set (POL-10)."
+        logicalType: string
+        required: true
+        classification: internal
+        quality:
+          - id: currency-valid
+            metric: invalidValues
+            arguments:
+              validValues: [CAD, USD]
+            mustBe: 0
+            dimension: conformity
+      - name: origination_date
+        businessName: Facility origination date
+        logicalType: date
+        logicalTypeOptions:
+          format: yyyy-MM-dd
+        required: false
+        classification: internal
+        quality:
+          - id: origination-date-mostly-present
+            metric: nullValues
+            unit: percent
+            mustBeLessOrEqualTo: 10
+            dimension: completeness
+            description: "Up to 10% missing tolerated for legacy migrated facilities (known limitation)."
+slaProperties:
+  - id: lfb-latency
+    property: latency
+    value: 2
+    unit: d
+    element: loan_facility_balance.reporting_date
+    driver: regulatory
+    description: "Available to regulatory reporting within 2 business days of month end."
+  - id: lfb-frequency
+    property: frequency
+    value: 1
+    unit: m
+    element: loan_facility_balance.reporting_date
+    driver: regulatory

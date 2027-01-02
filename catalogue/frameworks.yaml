@@ -1,0 +1,262 @@
+# Framework register. Status as of last_reviewed. Not legal advice.
+# Set `applicable` to false for any entry that does not apply to your institution (for example OSFI guidelines if you
+# are not a federally regulated financial institution). `effective_note` replaces `effective` in the regulatory horizon
+# when a framework has more than one start date.
+frameworks:
+  - id: DAMA-DMBOK
+    name: "DAMA-DMBOK: Data Management Body of Knowledge (2nd ed., revised)"
+    issuer: DAMA International
+    type: body-of-knowledge
+    status: in-force
+    applicable: true
+    jurisdiction: global
+    notes: "Organising taxonomy for DGOS. Copyrighted text: paraphrase only. Voluntary. Switched on by choice. Set `applicable` to false if you do not use it. DMBOK 3.0 is announced; `review_by` is a DGOS choice, because DAMA gives no date."
+    review_by: 2027-12-31
+    last_reviewed: 2027-01-01
+
+  - id: OSFI-E21
+    name: "Guideline E-21: Operational Risk Management and Resilience"
+    issuer: OSFI
+    type: prudential-guideline
+    status: in-force
+    effective: 2026-09-01
+    effective_note: "2024-08-22 (sections 1 and 2); section 4 by 2025-09-01; full adherence by 2026-09-01"
+    applicable: true
+    jurisdiction: CA-federal
+    url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/operational-risk-management-resilience-guideline
+    notes: "Phased adherence: sections 1-2 on publication (2024-08-22); section 4, including section 4.7 data risk management, by 2025-09-01; full guideline (critical operations mapped, disruption tolerances set, scenario testing started) by 2026-09-01; scenario testing completed for all critical operations by 2027-09-01. `effective` records the full-adherence date. Applies to federally regulated financial institutions. Re-checked 2026-12-31: dates unchanged (implementation letter of 2024-08-22), no notice of amendment found. s.A5 defines data risk across collection, storage, processing, use, sharing and disposal; s.4.7 sets data risk management expectations."
+    last_reviewed: 2026-12-31
+
+  - id: OSFI-B13
+    name: "Guideline B-13: Technology and Cyber Risk Management"
+    issuer: OSFI
+    type: prudential-guideline
+    status: in-force
+    effective: 2024-01-01
+    applicable: true
+    jurisdiction: CA-federal
+    url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/technology-cyber-risk-management
+    notes: "Final July 2022. Applies to federally regulated financial institutions. Main data-relevant sections: technology asset inventory with criticality or classification (s.2.2.2), secure disposal (s.2.2.4), disaster recovery, including backup and recovery (s.2.9), data identification and classification with discovery scans (s.3.1.4), cryptography (s.3.2.2), classification-driven data protection and loss prevention (s.3.2.5), access controls and background checks (s.3.2.7). E-21 s.4.7 points here for classification and protection. Amended 2024-02-22 to clarify how it applies to foreign branches; OSFI says no change in practice. Re-checked 2026-12-31: no notice of a later change found (page footer date 2024-02-20). Classification, protection, cryptography and disposal requirements mapped in v0.7 (POL-04, STD-CLS-01, POL-06). Backup is mapped to CTL-OPS-001 (POL-02, PRC-OPS-01). Applies to federally regulated financial institutions. Set `applicable` to false if yours is not one."
+    last_reviewed: 2026-12-31
+
+  - id: OSFI-B10
+    name: "Guideline B-10: Third-Party Risk Management"
+    issuer: OSFI
+    type: prudential-guideline
+    status: in-force
+    effective: 2024-05-01
+    applicable: true
+    jurisdiction: CA-federal
+    url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/third-party-risk-management-guideline
+    notes: "Final April 2023. In effect 2024-05-01 (`effective`); older contracts by that date or as soon as possible after. Amended 2024-02-22 to bring in foreign branches, which had until 2025-03-31. Amended 2026-11-19 (s.2.2.1.2, consumer-driven banking, in effect at once): institutions should rely on the federal accreditation of participating entities in place of the risk assessment and contracting they would otherwise do. They should still identify, assess and mitigate residual risks, such as data integrity and cyber risk. Applies to federally regulated financial institutions. Set `applicable` to false if yours is not one. Data-relevant content mapped in v0.8 (POL-08, STD-SHR-01): inventory, risk assessment, due diligence, concentration, subcontracting, contract data provisions, records location, information and audit rights, exit and data return, incident notice."
+    last_reviewed: 2027-01-02
+
+  - id: OSFI-E23
+    name: "Guideline E-23: Model Risk Management (2027)"
+    issuer: OSFI
+    type: prudential-guideline
+    status: issued-not-yet-effective
+    effective: 2027-05-01
+    applicable: true
+    jurisdiction: CA-federal
+    url: https://www.osfi-bsif.gc.ca/node/1893
+    notes: "Final 2025-09-11. Applies to all federally regulated financial institutions, on a risk basis, including AI and machine learning models (foreign branches as far as Guideline E-4 allows), but not to pension plans. Set `applicable` to false if yours is not one. Until 2027-05-01, OSFI's 2017 Guideline E-23 is still listed as current guidance for banks, bank holding companies, federally regulated trust and loan companies and cooperative retail associations. In the 2027 version, data inputs are in scope of the model lifecycle (s.D.2 Components of the model lifecycle, 'Model data'; data sources tracked per Appendix 1). Re-checked 2027-01-01: effective date unchanged (2027-05-01). No FAQ or postponement found in OSFI's guidance library. OSFI's letter of 2025-09-11 declined a grace period for validating third-party model updates. It allows an exceptions policy for limited and specific use before validation is complete. Data expectations mapped in v0.4 (STD-AIM-01, STD-MDL-02; staff skills in STD-GOV-04)."
+    review_by: 2027-05-01
+    last_reviewed: 2027-01-01
+
+  - id: OSFI-CG
+    name: "Corporate Governance Guideline (2018)"
+    issuer: OSFI
+    type: prudential-guideline
+    status: in-force
+    applicable: true
+    jurisdiction: CA-federal
+    url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/corporate-governance-guideline-2018
+    notes: "Dated September 2018 (OSFI letter of 2018-09-18). Applies to federally regulated financial institutions, but not to branches of foreign banks and foreign insurers (they use Guideline E-4). Set `applicable` to false if this leaves yours out. The board approves the risk appetite framework, internal control framework and significant capital and liquidity policies; senior management runs operations within delegated authority and answers for the effectiveness of risk management. In August 2025 OSFI put off releasing a draft Corporate Governance and Accountability Guideline and chose a narrower focus. It consulted on a proposed senior leader regime from 2026-01-29 to 2026-10-31; watch for the final regime. OSFI's statement of 2026-10-15 says this guideline also applies to the use of AI. Re-checked 2027-01-01."
+    review_by: 2027-06-30
+    last_reviewed: 2027-01-01
+
+  - id: OSFI-IS
+    name: "Integrity and Security Guideline"
+    issuer: OSFI
+    type: prudential-guideline
+    status: in-force
+    effective_note: "s.4.6 notice to OSFI from 2024-01-31; other new parts by 2025-01-31; background checks by 2025-07-31"
+    applicable: true
+    jurisdiction: CA-federal
+    url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/integrity-security-guideline
+    notes: "Published 2024-01-31; applies on a risk basis to all federally regulated financial institutions, and to foreign branches as far as their legal obligations allow. Set `applicable` to false if yours is not one. Principle 8 (s.4.4) expects data confidentiality, integrity and availability across the lifecycle; structured and unstructured data identified, classified and protected by access need, considering malicious activity, undue influence and foreign interference; defined access to sensitive data, with detection and escalation of unauthorised access. Re-checked 2027-01-01: principles unchanged as far as the page shows. OSFI added a link to its Culture Risk Management notice (2024-11-21) and its AI statement (2026-10-15). Principle 8 mapped in v0.7 (STD-CLS-01); principle 9 (s.4.5, third-party due diligence scaled to data access, with foreign interference factors) mapped in v0.8 (STD-SHR-01 s.3). Principle 2 (s.3.2, culture) mapped in v0.9 to the culture and literacy measures (STD-GOV-04 s.4)."
+    last_reviewed: 2027-01-01
+
+  - id: OSFI-AI-BULLETIN
+    name: "Technology Risk Bulletin: Generative and Agentic Artificial Intelligence"
+    issuer: OSFI
+    type: supervisory-bulletin
+    status: in-force
+    applicable: true
+    jurisdiction: CA-federal
+    url: https://www.osfi-bsif.gc.ca/en/risks/technology-cyber-risk-management/technology-risk-bulletin/generative-agentic-artificial-intelligence-implications-technology-cyber-security-operational
+    notes: "Issued July 2026 (posted 2026-07-13). Sound practice, not a guideline: sets out practices for generative and agentic AI that align with B-13, E-21 and B-10, and points to the Corporate Governance Guideline and E-23. OSFI's statement of 2026-10-15 says that its guidelines apply to the use of AI. Meant for federally regulated financial institutions. Set `applicable` to false if yours is not one. Data themes: classify data and track provenance and lineage; use only approved, trusted sources; keep sensitive data out of public or unapproved AI tools; guard against leakage through prompts, outputs, logs and vendors. Requirements mapped in v0.4 (STD-AIM-02, STD-MDL-02). Re-checked 2027-01-01: unchanged. OSFI also issued a Frontier AI technology risk bulletin (April 2026; cyber, third-party and resilience themes, no data practices) and a fall risk update on frontier AI (October 2026); neither adds data requirements, so neither has its own entry."
+    last_reviewed: 2027-01-01
+
+  - id: OSFI-TCSIR
+    name: "Technology and Cyber Security Incident Reporting (Advisory)"
+    issuer: OSFI
+    type: supervisory-advisory
+    status: in-force
+    effective: 2021-08-13
+    applicable: true
+    jurisdiction: CA-federal
+    url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/technology-cyber-security-incident-reporting
+    notes: "Replaced the 2019 advisory. FRFIs report a technology or cyber security incident that meets the advisory's definition and criteria, including one that could have an impact, in writing to OSFI's Technology Risk Division and their Lead Supervisor within 24 hours, or sooner if possible, using OSFI's incident form; then regular updates (for example daily) until contained or resolved, and a report on the post-incident review and lessons learned. OSFI's English text does not say when the 24 hours start. Its French text counts from the incident. DGOS default: report as soon as possible, and no later than 24 hours after the institution first detects the incident or is first told about it. OSFI's criteria include impact to customer data, outages, invoking disaster recovery, a report to the Privacy Commissioner or police, and a high or critical rating by the institution itself. Any one of them can make an incident reportable. When unsure, consult the Lead Supervisor or report as a precaution. Not reporting can lead to more supervisory oversight. Re-checked 2027-01-02: no newer version found. OSFI's detailed instructions for the incident form are dated 2025-01-15. Applies to federally regulated financial institutions. Set `applicable` to false if yours is not one."
+    last_reviewed: 2027-01-02
+
+  - id: BCBS-239
+    name: "Principles for effective risk data aggregation and risk reporting"
+    issuer: Basel Committee on Banking Supervision
+    type: international-standard
+    status: in-force
+    applicable: true
+    jurisdiction: global
+    url: https://www.bis.org/publ/bcbs239.pdf
+    notes: "Published 2013-01-09; principles 1 to 11 are for banks, 12 to 14 for supervisors. The Basel text asked G-SIBs to comply from January 2016. G-SIBs named in 2016 or later have three years from being named (SRP90.1): RBC was named in 2017 and TD in 2019. It strongly suggests that supervisors apply the principles to D-SIBs three years after they are named (SRP90.2). For other banks it is the national supervisor's choice (RMA10.2). The Basel consolidated guidelines (RMA10, launched in 2026) say the principles are a minimum standard for systemically important banks and guidelines for other banks. The first part is not new: SRP36 has applied to systemically important banks since 2019-12-15. Canada: no OSFI guideline adopting BCBS 239 as a whole was found (osfi-bsif.gc.ca searched 2027-01-01). OSFI has said, in its 2024 report with FCAC on AI, that it directs financial institutions to adopt the principles. OSFI's 2022 implementation note on operational risk capital data expects institutions using the standardized approach to apply the RDARR principles to that data, and encourages simplified-approach users to consider them; E-21 s.4.7 separately expects data architecture that supports aggregation, lineage and reporting of critical data. DGOS puts principles 1 to 11 in the enhanced tier for D-SIBs and complex institutions, and principles 1 to 5 and 7 also in the baseline, for critical reports; confirm supervisory expectations with your Lead Supervisor. Basel writes these principles for systemically important banks. Set `applicable` to false if your institution does not use them. Latest formal progress report 2023-11-28 (G-SIBs); Newsletter 36 (2026-01-06, information only, not new guidance) names governance, lineage, ad hoc and crisis reporting and cross-border alignment as persistent difficulties and suggests banks consider compensating controls where gaps remain. DGOS pack: frameworks/bcbs-239.md."
+    last_reviewed: 2027-01-01
+
+  - id: PIPEDA
+    name: "Personal Information Protection and Electronic Documents Act, Part 1 (incl. Schedule 1 principles and Breach of Security Safeguards Regulations)"
+    issuer: "Parliament of Canada (Regulations: Governor in Council); overseen by the Office of the Privacy Commissioner of Canada"
+    type: statute
+    status: in-force
+    applicable: true
+    jurisdiction: CA-federal
+    url: https://laws-lois.justice.gc.ca/eng/acts/P-8.6/
+    notes: "Breach duties (s.10.1 to s.10.3 and the Breach of Security Safeguards Regulations, in force since 2018-11-01): report to the Privacy Commissioner and notify affected individuals (unless another law prohibits it) as soon as feasible after determining that the breach occurred, when it is reasonable to believe that it creates a real risk of significant harm; notify other organisations and government institutions that it believes may be able to reduce the harm; keep a record of every breach for 24 months after the day the breach is determined to have occurred. Regulations: https://laws-lois.justice.gc.ca/eng/regulations/SOR-2018-64/. Applies to banks in every province. Other organizations in Alberta, British Columbia and Quebec are exempt for collection, use and disclosure inside the province, where the provincial law applies. Insurers and trust companies: ask Legal. Re-checked 2026-12-15 against OPC guidance (modified 2025-08-11): no change. Bill C-36 would replace Part 1 (tracked separately). Data mobility amendment (S.C. 2026, c. 3, s.389 to 397) passed, not in force. Re-checked 2026-12-31 (Act current to 2026-12-07). OPC guidance on assessing third-party service providers (published for comment 2026-09-10; comments closed 2026-12-04; a final version may follow) is best practice for principle 4.1.3; STD-SHR-01 s.3 reflects its main steps; revisit when final. Ten principles mapped in v0.6 (POL-05, STD-PRV-01)."
+    last_reviewed: 2026-12-31
+
+  - id: BILL-C36
+    name: "Bill C-36: Protecting Privacy and Consumer Data Act (PPCDA)"
+    issuer: Parliament of Canada
+    type: proposed-statute
+    status: before-parliament
+    applicable: false
+    jurisdiction: CA-federal
+    url: https://www.parl.ca/legisinfo/en/bill/45-1/c-36
+    notes: "Bill before the Parliament of Canada (PPCDA is a DGOS short form). First reading 2026-06-15. At House of Commons second reading (last debated 2026-11-30); not referred to committee; no royal assent. If passed, would replace PIPEDA Part 1 (and repeal Parts 3 to 5) and move the OPC's private-sector role to a new Commission, which Bill C-34 would create. Tracked for horizon scanning; requirements not yet enforced by the validator. Re-checked 2027-01-02: no change. Delta against DGOS: frameworks/bill-c36-delta.md."
+    review_by: 2027-03-31
+    last_reviewed: 2027-01-02
+
+  - id: CDBA
+    name: "Consumer-Driven Banking Act (S.C. 2026, c. 3, s. 224) and proposed Consumer-Driven Banking Regulations"
+    issuer: "Parliament of Canada (Act); Governor in Council, sponsored by the Department of Finance (Regulations)"
+    type: statute
+    status: enacted-regulations-pending
+    applicable: false
+    jurisdiction: CA-federal
+    url: https://laws-lois.justice.gc.ca/eng/acts/C-36.78/
+    notes: "Act: S.C. 2026, c. 3, s. 224, royal assent 2026-03-26; most operative provisions not yet in force. Regulations pre-published in Canada Gazette Part I on 2026-06-27 (https://gazette.gc.ca/rp-pr/p1/2026/2026-06-27/html/reg3-eng.html, 60-day comment period); no final regulations (Part II) and no order bringing s.76 into force found at 2027-01-02. Act duties once in force include reporting a breach of the safeguards that involves consumer data to the Bank of Canada immediately after the breach is determined, whatever the harm (s.82(1), (2)), and telling consumers as soon as feasible where there is a real risk of significant harm (s.82(3), (6)), and complaint records kept at least five years; the proposed Regulations would ask for consent records kept until five years after the consent stops being valid (s.43(1); the Act itself asks for the record, s.85(8)), compliance records kept until five years after they stop showing current compliance (s.51(2)), data going back 24 months on request (no duty for older data, s.35(2)), and an interface up at least 99.5% of each calendar month, planned outages apart (s.36(1)(b)). Bank of Canada consultations: accreditation guidelines (2026-11-02 to 2026-12-08); complaint handling and data sharing guidelines (published 2026-12-14, comments to 2027-01-31). OSFI amended B-10 (s.2.2.1.2) on 2026-11-19. Prepare when the final Regulations, or an order in council for the Act, are published, whichever is first. Switch on (applicable: true, CTL-SHR-007 live) when an order brings s.76 of the Act into force and [Institution] is a participating entity (checklist in frameworks/consumer-driven-banking.md; STD-SHR-01 s.10)."
+    review_by: 2027-02-15
+    last_reviewed: 2027-01-02
+
+  - id: AB-PIPA
+    name: "Alberta Personal Information Protection Act"
+    issuer: Province of Alberta
+    type: statute
+    status: in-force
+    applicable: false
+    jurisdiction: CA-AB
+    url: https://www.alberta.ca/personal-information-protection-act-overview
+    notes: "Jurisdiction pack (frameworks/alberta-pack.md): switch on (applicable: true) for provincially regulated private-sector institutions, chiefly Alberta credit unions. Also for ATB Financial and its subsidiaries (PIPA Regulation s.2(1), read 2027-01-02). Some ATB records can stay under Alberta's public-sector access and privacy laws (s.2(2)); ask Legal. Alberta (provincially incorporated) credit unions are subject to PIPA: OIPC Alberta exercises PIPA jurisdiction over them (for example breach decisions P2020-ND-009 and P2020-ND-139), and SOR/2004-219 exempts PIPA-covered organisations from PIPEDA Part 1 for activity within Alberta. Federal credit unions are under PIPEDA. Breach duties (s.34.1 notice to the Commissioner without unreasonable delay where a reasonable person would consider there is a real risk of significant harm, even for one individual; s.37.1 Commissioner may require notice to individuals; PIPA Regulation s.19 and s.19.1 notice content, direct notice by default) checked against OIPC Alberta guidance (April 2024) on 2026-12-18. Policies (s.6), service providers outside Canada (s.13.1) and the compliance designate (s.5(3)) checked against the Government of Alberta's 2010 comparison of PIPA; access within 45 days, accuracy, security and retention checked against Alberta's organisation guidance; section numbers and headings (s.28 Time limit for responding, s.33 Accuracy, s.34 Protection, s.34.1 Notification of loss or unauthorized access or disclosure, s.35 Retention and destruction) confirmed against the King's Printer consolidation (P06P5.pdf) on 2026-12-18. Reform: government consultation in early 2026 built on the 2025 Standing Committee on Resource Stewardship recommendations (administrative penalties, minors, service provider contracts, de-identified data, automated decision notice); no amending bill found (re-checked 2027-01-02 in the text of all 64 public bills of the 31st Legislature, 2nd Session)."
+    last_reviewed: 2027-01-02
+    review_by: 2027-06-30
+
+  - id: NIST-CSF2
+    name: "NIST Cybersecurity Framework 2.0"
+    issuer: NIST
+    type: voluntary-framework
+    status: in-force
+    applicable: true
+    jurisdiction: global
+    url: https://doi.org/10.6028/NIST.CSWP.29
+    notes: "Published 2024-02-26. Used as a control vocabulary: GV.OC-03, GV.OV-01, GV.RR, ID.AM-07, ID.AM-08, PR.DS-01, -02, -10, -11 mapped (frameworks/nist-csf-2.md). Voluntary. Switched on by choice. Set `applicable` to false if you do not use it."
+    last_reviewed: 2026-12-17
+
+  - id: FINTRAC
+    name: "Proceeds of Crime (Money Laundering) and Terrorist Financing Act and Regulations: record keeping (FINTRAC guidance for financial entities)"
+    issuer: "Parliament of Canada (Act); Governor in Council (Regulations); FINTRAC (guidance)"
+    type: statute
+    status: in-force
+    applicable: true
+    jurisdiction: CA-federal
+    url: https://fintrac-canafe.canada.ca/guidance-directives/recordkeeping-document/record/fin-eng
+    notes: "Record keeping only (DGOS does not cover AML programme design). Written for financial entities (banks, credit unions, caisses populaires, trust and loan companies). Life insurers have their own FINTRAC record rules. Set applicable to false if the Act does not cover you. Financial entities keep prescribed records (account, transaction, large cash and virtual currency, EFT, reports to FINTRAC and others) for at least five years, from the date created, the report date, the account closing date or the last business transaction, depending on the record; electronic or machine-readable form is fine if a paper copy can easily be produced; records must be kept so that they can be provided to FINTRAC within 30 days of a request to examine them; FINTRAC can set a different time in a notice (Act s.63.1). Some passed amendments to the Act are not in force (S.C. 2026, c. 3, s.602 and 603; parts of S.C. 2026, c. 4). None changes the five years or the 30 days. Sources: https://laws-lois.justice.gc.ca/eng/acts/P-24.501/ , https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-184/ and https://laws-lois.justice.gc.ca/eng/regulations/SOR-2001-317/ . Guidance page published April 2022; re-checked 2026-12-31 against the Act, both Regulations and the guidance."
+    last_reviewed: 2026-12-31
+
+  - id: NIST-PF
+    name: "NIST Privacy Framework 1.1"
+    issuer: NIST
+    type: voluntary-framework
+    status: in-force
+    applicable: true
+    jurisdiction: global
+    url: https://www.nist.gov/privacy-framework
+    notes: "Version 1.1 (NIST CSWP 40), final 2026-12-08, realigned with CSF 2.0; it replaces 1.0 for DGOS mappings. GV.PO-P (Governance Policies, Processes, and Procedures) keeps its ID and title in 1.1; role subcategories moved to GV.RR-P. Remapped 2026-12-17. Voluntary. Switched on by choice. Set `applicable` to false if you do not use it."
+    last_reviewed: 2026-12-17
+
+  # v1.2 (2026-12-18)
+  - id: OSFI-B15
+    name: "Guideline B-15: Climate Risk Management"
+    issuer: OSFI
+    type: prudential-guideline
+    status: in-force
+    applicable: true
+    jurisdiction: CA-federal
+    url: https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/climate-risk-management
+    notes: "Applies to all federally regulated financial institutions except foreign bank branches (branches of foreign insurers in part). The disclosure chapter leaves out subsidiaries that report consolidated results to OSFI. Set `applicable` to false if this leaves yours out. In effect from fiscal year-end 2024 for D-SIBs and for internationally active insurance groups with their head office in Canada, and 2025 for all others in scope. Some disclosure items start later. Revised version dated 2025-03-07, to align disclosure with the CSSB standards; Chapter 1 (risk management) and Chapter 2 (disclosure) in force, with disclosure phased by fiscal year end (D-SIBs and IAIGs from 2024, others from 2025; cross-industry metrics 2025/2026; all Scope 3 emissions (financed and insurance-associated emissions too) and industry metrics 2028; disclosure of off-balance sheet AUM emissions deferred to a future date by OSFI's letter of 2026-01-29; transition plan and strategy resilience with no date yet). Data content mapped in STD-RPT-01 s.9, baseline for every institution B-15 covers: reliable climate data with documented proxies (Ch.1 Principle 3), aggregation by geography, sector, product and counterparty, and disclosure data that is verifiable, traceable and under controls the same as, or substantially like, those for financial reporting (Ch.2 Principles 2 and 4). Re-checked 2027-01-02 (page last modified 2026-01-08)."
+    last_reviewed: 2027-01-02
+    review_by: 2027-06-30
+
+  - id: ISO-42001
+    name: "ISO/IEC 42001:2023 Artificial intelligence management system"
+    issuer: ISO/IEC
+    type: voluntary-standard
+    status: in-force
+    applicable: false
+    jurisdiction: global
+    url: https://www.iso.org/standard/81230.html
+    notes: "Mapping only (frameworks/iso-iec-42001.md), by Annex A area (A.2 to A.10) and DGOS's own description; no standard text reproduced and no conformity claimed. Edition 2023 is current (a 2026 European adoption exists; no ISO revision found, checked 2027-01-01)."
+    last_reviewed: 2027-01-01
+
+  - id: ISO-27701
+    name: "ISO/IEC 27701:2025 Privacy information management system"
+    issuer: ISO/IEC
+    type: voluntary-standard
+    status: in-force
+    applicable: false
+    jurisdiction: global
+    url: https://www.iso.org/standard/85819.html
+    notes: "Mapping only (frameworks/iso-iec-27701.md), by topic; no standard text reproduced. The 2025 edition (published October 2025) is a standalone management system standard, no longer an extension of ISO/IEC 27001; accreditation bodies set the transition period for the 2019 edition (in Canada, the Standards Council of Canada: certified organisations move by 2028-10-31), and certification bodies plan their clients' moves within it. Checked 2027-01-01."
+    review_by: 2028-10-31
+    last_reviewed: 2027-01-01
+
+  - id: CDMC
+    name: "EDM Council Cloud Data Management Capabilities (CDMC)"
+    issuer: EDM Council
+    type: industry-framework
+    status: in-force
+    applicable: false
+    jurisdiction: global
+    url: https://edmcouncil.org/cdmc
+    notes: "Mapping only (frameworks/cdmc.md), by key control name; framework content is licensed by the EDM Council and is not reproduced. Useful where sensitive or critical data sits on cloud platforms. Checked 2027-01-01: the 2021 framework and its 14 key controls remain the published baseline."
+    last_reviewed: 2027-01-01
+
+  - id: ISO-8000
+    name: "ISO 8000 series: Data quality"
+    issuer: ISO
+    type: voluntary-standard
+    status: in-force
+    applicable: false
+    jurisdiction: global
+    url: https://www.iso.org/standard/81745.html
+    notes: "Mapping only (frameworks/iso-8000.md), by part number and topic: part 1 overview (2022), part 8 quality concepts and measurement (2015), parts 61 to 63 data quality management process, maturity and measurement, parts 110 and 115 master data exchange and quality identifiers. Re-checked 2026-12-18."
+    review_by: 2027-06-30
+    last_reviewed: 2027-01-01
